@@ -26,17 +26,14 @@ Total de tiempo empleado en reuniones virtuales: TTRP
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 ## ACTA 2020-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
-
-* Asistentes: A, B, C
+* Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
-  * Acuerdo 2020-01-01: redacción del acuerdo
-  *  ..
-  * Acuerdo 2020-01-02: redacción del acuerdo
+  * Acuerdo 2020-01-01: Redacción del acuerdo de la estructura de organización del equipo. Se acuerdan los diferentes cargos aprobados dentro del equipo, que constarán de un Project Manager, un Secretario y un Coordinador de Reuniones.
+  * Acuerdo 2020-01-02: Redacción del acuerdo que recoge las medidas a tomar a la hora de aparecer un problema en el desarrollo del proyecto. Se establecen las sanciones a tomar ante los diferentes problemas que pueden aparecer en el desarrollo del proyecto.
 
 ## ACTA 2020-02
-* Asistentes: A, B, C
+* Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo
 * Acuerdos tomados:
-  * Acuerdo 2020-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2020-02-NN: redacción del acuerdo
+  * Acuerdo 2020-02-01: Establecemos la forma de trabajar a la hora de implementar nuevas funcionalidades en Decide.
+  * Acuerdo 2020-02-02: Formalizamos el reparto de tareas para trabajar en los cambios de la plataforma, aunque ya se han trabajado con anterioridad a esta reunión.
+  * Acuerdo 2020-02-03: Se realiza el reparto equitativo de la documentación del proyecto.
