@@ -33,8 +33,8 @@ Total de tiempo empleado en reuniones virtuales: TTRP
 1. ..
 1. Acuerdo 2019-01-NN: redacción del acuerdo
 ## ACTA 2019-02
-Asistentes: A, B, C
-Acuerdos tomados:
-Acuerdo 2019-02-01: redacción del acuerdo
-..
-Acuerdo 2019-02-NN: redacción del acuerdo
+* Asistentes: A, B, C
+* Acuerdos tomados:
+1. Acuerdo 2019-02-01: redacción del acuerdo
+1. ..
+1. Acuerdo 2019-02-NN: redacción del acuerdo
