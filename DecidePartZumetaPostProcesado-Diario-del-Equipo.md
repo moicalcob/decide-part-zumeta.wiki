@@ -29,3 +29,6 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
   * Acuerdo 02-01: Establecemos la forma de trabajar a la hora de implementar nuevas funcionalidades en Decide.
   * Acuerdo 02-02: Formalizamos el reparto de tareas para trabajar en los cambios de la plataforma, aunque ya se han trabajado con anterioridad a esta reunión.
   * Acuerdo 02-03: Se realiza el reparto equitativo de la documentación del proyecto.
+
+# Enlaces de interés:
+* [Documento del proyecto](https://github.com/marcascal2/decide-part-zumeta/wiki/DecidePartZumetaPostProcesado-Documento-del-proyecto)
