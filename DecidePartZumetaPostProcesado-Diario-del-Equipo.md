@@ -16,12 +16,16 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
 * Asistentes: Amine Chaghir Chikhaou, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
-* Acuerdos tomados:
-  * Acuerdo 2020-01-01: Redacción del acuerdo de la estructura de organización del equipo. Se acuerdan los diferentes cargos aprobados dentro del equipo, que constarán de un Project Manager, un Secretario y un Coordinador de Reuniones.
-  * Acuerdo 2020-01-02: Redacción del acuerdo que recoge las medidas a tomar a la hora de aparecer un problema en el desarrollo del proyecto. Se establecen las sanciones a tomar ante los diferentes problemas que pueden aparecer en el desarrollo del proyecto.
+* Resumen: Discusión sobre lo aumentos a realizar sobre decide y gestión de cargos del equipo.
+* Conclusiones:
+  * Acuerdo 01-01: Redacción del acuerdo de la estructura de organización del equipo. Se acuerdan los diferentes cargos aprobados dentro del equipo, que constarán de un Project Manager, un Secretario y un Coordinador de Reuniones.
+  * Acuerdo 01-02: Tras una szesión de "Brainstorming" dejamos constancia de que los aumentos a realizar por el grupo son:
+    * La ley de D'hondt .
+    * Simple mediante porcentaje de votos.
+    * Paridad.
 ## ACTA 2020-02
 * Asistentes: Amine Chaghir Chikhaou, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
 * Acuerdos tomados:
-  * Acuerdo 2020-02-01: Establecemos la forma de trabajar a la hora de implementar nuevas funcionalidades en Decide.
-  * Acuerdo 2020-02-02: Formalizamos el reparto de tareas para trabajar en los cambios de la plataforma, aunque ya se han trabajado con anterioridad a esta reunión.
-  * Acuerdo 2020-02-03: Se realiza el reparto equitativo de la documentación del proyecto.
+  * Acuerdo 02-01: Establecemos la forma de trabajar a la hora de implementar nuevas funcionalidades en Decide.
+  * Acuerdo 02-02: Formalizamos el reparto de tareas para trabajar en los cambios de la plataforma, aunque ya se han trabajado con anterioridad a esta reunión.
+  * Acuerdo 02-03: Se realiza el reparto equitativo de la documentación del proyecto.
