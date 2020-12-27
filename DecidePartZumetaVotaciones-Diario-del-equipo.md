@@ -1,9 +1,5 @@
 ### Decide-Part-Zumeta-Votaciones
-*Grupo 1
-*ID de opera: el número asignado al proyecto (el de la URL)
-*Curso escolar: 2020/2021
-*Asignatura: Evolución y gestión de la configuración
-*Milestone en el que se entrega la documentación: M3/M4
+
 
 
 ### Miembros del grupo
