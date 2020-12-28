@@ -28,3 +28,30 @@ Una vez tenemos este sistema funcionando tenemos que instalar los distintos comp
 * coverage==4.5.2
 * django-nose==1.4.6
 * jsonnet==0.12.1
+
+Para instalar los componentes tenemos que crear un entorno virtual de python y activarlo. Para ello tendremos que ejecutar el comando:
+`python3 -m venv nombre_entorno`
+
+Tras ejecutar el comando tendremos que dirigirnos al directorio raíz de nuestro proyecto y ejecutar el comando `pip3 install requeriments.txt`
+
+Una vez ejecutado se nos instalarán todos los componentes, aún es necesario instalar postgresSQL y crear el super usuario "decide" junto con la base de datos "decide". Para ello solo tenemos que seguir los pasos descritos en el siguiente enlace: instalación de postgresSQL Luego creamos el superusuario y la base de datos:
+
+`sudo su - postgres`
+
+`psql -c "create user decide with password 'decide'"`
+
+`psql -c "create database decide owner decide"`
+
+`psql -c "ALTER USER decide CREATEDB"`
+
+Una vez ejecutado los comandos nos desplazamos al directorio "/decide", y ejecutamos los siguientes comandos:
+
+`python3 ./manage.py migrate`
+
+`python3 ./manage.py createsuperuser`
+
+Cuando ejecutamos este último comando nos pedirá un usuario y contraseña, el usuario será decide y la contraseña será de uso personal. Una vez tenemos esto hecho ya podemos ejecutar el proyecto decide con el siguiente comando:
+
+`python3 ./manage.py runserver`
+
+o bien correr los test con ./manage.py test
