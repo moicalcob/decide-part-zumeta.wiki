@@ -54,4 +54,4 @@ Cuando ejecutamos este último comando nos pedirá un usuario y contraseña, el 
 
 `python3 ./manage.py runserver`
 
-o bien correr los test con ./manage.py test
+o bien correr los test con `./manage.py test`
