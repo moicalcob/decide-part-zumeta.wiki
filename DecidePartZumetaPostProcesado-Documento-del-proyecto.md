@@ -9,6 +9,11 @@ En resumen, al módulo de postprocesado le llegan dos datos: el número de votos
 
 # Entorno de desarrollo
 ## Herramientas utilizadas
+[VirtualBox](https://www.virtualbox.org/)
+[Visual Studio Code](https://code.visualstudio.com/)
+
+
+## Descripción del entorno de desarrollo
 Para el entorno de desarrollo algunos miembros de nuestro equipo han utilizado maquinas virtuales con la última versión de  Ubuntu 20.04.1 LTS gracias a la herramienta de VirtualBox en su versión 6.1.16., y otros han utilizado una partición directa de Ubuntu. Dentro de estas máquinas virtuales nos encontramos con que tenemos creado un entorno virtual en Python, concretamente la versión 3.6, en los cuales tenemos de manera aislada instalados todos los componentes necesarios para ejecutar el proyecto de decide. Y como IDE hemos utilizado Visual Studio Code, ya que nos ofrece muchas extensiones para python.
 
 Una vez tenemos este sistema funcionando tenemos que instalar los distintos componentes de decide para poder ejecutarlo y probarlo. La lista de los  componentes a instalar están en el archivo requeriments.txt, que se encuentra en la carpeta raíz de nuestro proyecto. En este documento aparecen los siguientes componentes:
