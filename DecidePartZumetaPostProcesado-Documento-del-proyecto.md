@@ -65,7 +65,7 @@ En cuanto a la forma de gestionar las incidencias de nuestro equipo de desarroll
      * 1.1 Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
 
      * 1.2 Crear una Issue de la siguiente forma: el título será "Problema PostProcesado" seguido de un comentario significativo para poder identificarla 
-       facilmente a la hora de buscar en el repositorio.
+       fácilmente a la hora de buscar en el repositorio.
 
      * 1.3 En la descripción de este se explicará el problema encontrado y el error que muestra. Aparte de una posible solución, si la hubiese.
 
@@ -81,14 +81,17 @@ Por otro lado, en nuestro grupo de trabajo hemos decidido, que al tener un mismo
 
 Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de nuestro subsistema, sino de otro grupo. Lo que tendrá que hacer será:
 
-1.Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
-     * 1.1 Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el de censo, seguido de algún comentario significativo.
+1. Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
 
-     * 1.2 En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
+     * 1.1 Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el 
+       de censo, seguido de algún comentario significativo.
 
-     * 1.3 El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
+     * 1.2 En la descripción de este se explicará el problema encontrado y el error que muestra. Aparte de una posible solución, si la hubiese.
 
-3. Una vez arreglado, nos notificarán para comprobar si se ha solucionado o no el error.
+     * 1.3 El equipo asignado será avisado por el grupo de WhatsApp y verá la Issue, en este momento realizará los cambios oportunos para solucionar el 
+       problema.
+
+3. Una vez arreglado, nos notificarán para comprobar si se ha solucionado el error.
 
 4. Por último, si el problema se ha solucionado con éxito, se cerrará la Issue, escribiendo un comentario que describa la solución al problema.
 
