@@ -56,6 +56,31 @@ Cuando ejecutamos este último comando nos pedirá un usuario y contraseña, el 
 
 o bien correr los test con `./manage.py test`
 
+
+
+# Gestión de la construcción e integración continua
+## Herramientas utilizadas para la integración y construcción
+
+* Travis, su misión es construir y prorbar el código.
+* Codacy, mide la calidad de código con Travis. 
+* Heroku, despliega en la nube.
+
+## Proceso de integración continua.
+Comenzando con el commit de un miebro del equipo al proyecto, el cual tiene un archivo '.travis.yml' que se encarga de que Travis realice una build del proyecto, definiendo los servicios, los lenguajes y las versiones de esto. A continuación este archivo instala los requisitos del proyecto y la librería 'Codacy-coverage' ejecutando los módulos del sistema, para posteriormente enviarlo a Codacy. Una vez en Travis, ya marcado como 'passed' el proyecto se despliega en Heroku.
+
+## Métricas de calidad de código
+
+* Código sin uso: Eliminar dicho código.
+* Código duplicado: Eliminar completamente el código.
+* Cobertura del código por tests: Mantener, como mínimo, la cobertura inicial.
+* Complejidad ciclomática: Intentar que sea el valor inicial.
+* Errores de indentación: Procurar que no sucedan de nuevo.
+
+
+
+
+
+
 # Gestión de incidencias
 ## Forma de gestionar incidencias internas
 En cuanto a la forma de gestionar las incidencias de nuestro equipo de desarrollo, en el caso de que el problema sea por algún fallo de un miembro, se creará una Issue donde se adjuntará el miembro o los miembros relacionados con ese error. El proceso será el siguiente:
