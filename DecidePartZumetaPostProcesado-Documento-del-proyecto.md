@@ -83,11 +83,11 @@ Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de 
 
 1.Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
 
-    * 1.1Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el de censo, seguido de algún comentario significativo.
+     * 1.1 Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el de censo, seguido de algún comentario significativo.
 
-    * 1.2En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
+     * 1.2 En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
 
-    * 1.3 El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
+     * 1.3 El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
 
 3. Una vez arreglado, nos notificarán para comprobar si se ha solucionado o no el error.
 
