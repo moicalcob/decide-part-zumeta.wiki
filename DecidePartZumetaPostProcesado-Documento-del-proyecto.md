@@ -55,3 +55,40 @@ Cuando ejecutamos este último comando nos pedirá un usuario y contraseña, el 
 `python3 ./manage.py runserver`
 
 o bien correr los test con `./manage.py test`
+
+# Gestión de incidencias
+## Forma de gestionar incidencias internas
+En cuanto a la forma de gestionar las incidencias de nuestro equipo de desarrollo, en el caso de que el problema sea por algún fallo de un miembro, se creará una Issue donde se adjuntará el miembro o los miembros relacionados con ese error. El proceso será el siguiente:
+
+1. Un miembro del equipo descubre un fallo en la aplicación o al pasar los tests de Travis, dicho fallo es de nuestro propio subsistema. Lo que se debe hacer:
+
+     * 1.1 Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
+
+     * 1.2 Crear una Issue de la siguiente forma: el título será "Problema PostProcesado" seguido de un comentario significativo para poder identificarla facilmente a la hora de buscar en el repositorio.
+
+     *1.3 En la descripción de este se explicará el problema encontrado y el error que muestra. Aparte de una posible solución, si la hubiese.
+
+2. El miembro o miembros asignados para resolver la Issue serán notificados por el grupo de WhatsApp y discord, y además verán la Issue para obtener más información acerca del problema, en este momento realizará los cambios oportunos para acatar con el problema.
+
+3. Una vez arreglado, se avisará al resto de miembros del equipo de desarrollo para comprobar si el problema ha sido resuelto.
+
+4. Por último, si el problema se ha solucionado con éxito, se cerrará la Issue, escribiendo un comentario que describa la solución al problema.
+
+
+# Forma de gestionar incidencias externas
+Por otro lado, en nuestro grupo de trabajo hemos decidido, que al tener un mismo repositorio "decide-part-zumeta" podemos crear Issues y adjuntar a los miembros del grupo con los que tenemos conflictos para que así vean el problema entre ambos subsistemas para poder solucionarlos. El proceso sería el siguiente:
+
+Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de nuestro subsistema, sino de otro grupo. Lo que tendrá que hacer será:
+
+1.Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
+
+  *1.1Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el de censo, seguido de algún comentario significativo.
+
+  *1.2En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
+
+  *1.3 El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
+
+3. Una vez arreglado, nos notificarán para comprobar si se ha solucionado o no el error.
+
+4. Por último, si el problema se ha solucionado con éxito, se cerrará la Issue, escribiendo un comentario que describa la solución al problema.
+
