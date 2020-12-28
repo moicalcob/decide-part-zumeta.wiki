@@ -82,7 +82,6 @@ Por otro lado, en nuestro grupo de trabajo hemos decidido, que al tener un mismo
 Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de nuestro subsistema, sino de otro grupo. Lo que tendrá que hacer será:
 
 1.Ir a GitHub, concretamente al repositorio "/decide-part-zumeta".
-
      * 1.1 Crear una Issue con el siguiente formato: el título será “Problema PostProcesado-Censo” si existiera un problema entre nuestro subsistema y el de censo, seguido de algún comentario significativo.
 
      * 1.2 En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
