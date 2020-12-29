@@ -1,4 +1,33 @@
 # Descripción del sistema
+El sistema está desarrollado sobre el proyecto Decide basado en "agora-voting" a partir del proyecto en GitHub https://github.com/wadobo/decide/.
+Decide es una plataforma electrónica de voto con voto seguro y criptográficamente seguro punto a punto. La funcionalidad principal del sistema general es que una serie de usuarios sean registrados en este y puedan realizar su voto en las votaciones que han sido creadas y están censados, posteriormente estos votos serán tratados de forma que se reflejen los resultados de cada una de estas votaciones de manera anónima.
+
+Todas las acciones son desarrolladas en cada uno de los ocho subsistemas de los que se compone (autenticación, censo, votaciones, cabina de votación, almacenamiento de votos, recuento, post-procesado y visualización de resultados). Los subsistemas son más o menos independientes entre sí y estos se interconectan a través de una API general.
+Decide está desarrollado en Django sobre un entorno virtual de Python, lenguaje utilizado en el sistema, utilizando para la gestión de la base de datos PostgreSQL.
+Los módulos de los que se compone Decide y con los que trabajan los subsistemas son:
+* base: contiene las funcionalidades básicas
+* auth: gestiona la autenticación de los usuarios (votantes) a través de un login.
+* census: almacena qué usuario puede votar en una determinada votación.
+* voting: define las votaciones con sus respectivas preguntas.
+* booth: es la cabina donde el votante censado emite su voto.
+* mixnet: es el módulo encargado de la anonimación (encriptación) del voto emitido.
+* store: almacenamiento de los votos una vez cifrados.
+* postproc: encargado del recuento de los resultados de los votos almacenados aplicando a su vez las reglas necesarias para el procesado de estos.
+* visualizer: es el módulo que ofrece la visualización de los resultados de las votaciones.
+
+El equipo "decide-part-zumeta" está compuesto por tres subgrupos los cuales trabajan el incremento funcional de los subsistemas votaciones, censo y postprocesado. El objetivo que se ha de conseguir con el desarrollo de este proyecto es realizar una serie de incrementos funcionales sobbre cada uno de los sistemas, que finalmente serán integrados entre ellos permitiendo así la comunicacion entre estos tres subsistemas.
+
+Se ha elegido esta integración debido a que los tres sistemas se complementan a la hora de la utilización del sistema por parte de los usuarios. En primer lugar, el subsistema de votaciones permitirá al administrador crear las respectivas votaciones con las preguntas pertinentes para cada una de ellas, posteriormente los votantes son censados de manera que se les permita realizar un voto sobre ellas, una vez son censados y han realizado los votos, el subsistema de postprocesado se encarga de procesar los votos de todos los usuarios y aplicar las reglas pertinentes para conseguir un reultado que permita valorar el resultado de esta votación.
+Cada uno de los subgrupos se encarga del incremento de funcionalidades de su subsistema. En este documento en concreto, se detallará el trabajo realizado por parte del subgrupo "decide-part-zumeta-censo" en el subsistema de censo de la plataforma.
+El subsistema del censo se encarga de almacenar quién puede votar o ha votado en las votaciones existenes en la base de datos del sistema de manera que se pueda así controlar el acceso de los usuarios de la plataforma a cada una de las votaciones trabajando con los datos proporcionados tanto por la votación como por los de los usuarios que se les permite votar. Es decir, un usuario que no esté censado en la votación, aunque tenga acceso al sistema, no podrá realizar ninguna accion sobre dicha votación.
+Sobre el subsistema de censo ha realizado los siguientes cambios:
+* Frontend de administración de censo: ...
+* Grupos de censo para filtrado y agrupar: para este incremento funcional, ha sido necesario añadir dos propiedades al modelo de censo las cuales son mostradas tanto en el listado como en los detalles del censo: fecha en la que se ha creado el censo y la adcripción de este. En este cambio se ha modificado el único filtro con el que contaba el censo en el proyecto base, en vez de utilizar los id de las votaciones se utilizan los nombres de estas de manera que el filtrado es mucho más visual y no es necesario conocer cada uno de los id de las votaciones. Además se ha añadido filtrados a partir del nombre del votante, por la pregunta de la votación, por la fecha de creación del censo y por la adscripción. En cuanto al agrupado, los censos forman grupos según los votantes y según las votaciones que lo componen. Es decir, se formarán grupos de censos que compartan un mismo votante o votación además de grupos en los que se almacenan censos que han sido realizados en un mismo centro de adscripción o en un determinado periodo de tiempo. De esta manera, los censos creados pueden ser diferenciados de una manera más fácil para el administrador.
+* Importación de censo desde excel: ...
+* Exportación de censo: ...
+* Reutilización de censo entre diferentes votaciones:...
+
+Todos los cambios detallados anteriormente se encuentran en el módulo de censo, ninguno de los otros módulos han sido modificados.
 
 # Visión global del proceso de desarrollo
 
