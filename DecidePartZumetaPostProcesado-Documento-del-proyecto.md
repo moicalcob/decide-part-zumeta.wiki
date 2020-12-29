@@ -7,6 +7,26 @@ El algoritmo basado en la Ley Simple divide entre un mismo divisor los votos de 
 
 En resumen, al módulo de postprocesado le llegan dos datos: el número de votos por partido y el número total de escaños para la asignación, junto con el algoritmo a utilizar, nombrados anteriormente. 
 
+# Visión global del proceso de desarrollo
+
+Para explicar la idea de como es nuestro proceso de desarrollo vamos a poner como ejemplo como se ha desarrollado el incremento funcional de la votación con la ley d'hondt. Esta funcionalidad consiste en que la asignación de escaños de las distintas votaciones se hagan por medio de la ley d'hondt, para consultar más sobre ella acceder aquí: [d'hondt](https://es.wikipedia.org/wiki/Sistema_D'Hondt)
+
+Para el proceso de desarrollo hemos utilizado Github para definir las tareas que ha realizar y asignarlas a los distintos miembros del equipo. Definir las tareas y asignarlas a los miembros del equipo es lo primero que se hace, poniendose de acuerdo entre los miembros del equipo a la hora de asignarselas. En la implementación de la ley d'hondt definimos las tareas en GitHub, en la sección Projects en el proyecto creado para el grupo de postprocesado:
+
+* Aplicar la ley d'Hont.
+
+Ademas habría mas tareas dedicadas a esta implementación, pero esta sería la más importante. Las otras tareas son correcciones de bugs, e integraciones con los otros algoritmos.
+
+Una vez hecho esto hay que realizar la tarea. Para ello hemos usado el editor Visual Studio Code y todas las herramientas descritas en el apartado entorno de desarrollo. Para la completa realización de la tarea se tendrá que implementar tanto la funcionalidad del algoritmo como los test correspondientes. Tanto lo uno como lo otro sera realizado por el mismo miembro del equipo al que se le asignó la tarea, por lo que no hay ninguna dependencia de que un miembro del equipo deba esperar a que el otro termine. Será ademas este miembro del equipo el que crea la nueva rama de trabajo task/d'Hont. Cabe destacar que si más adelante surgen problemas relacionados con esta funcionalidad pueden resolverse en esta rama o en la principal, y el que lleve a cabo la resolución podría ser otro miembro del equipo que no tuviera relación previa con esta funcionalidad.
+
+Cuando uno de los miembros ha terminado una jornada de trabajo hace un commit a su rama de trabajo, en este caso task/d'Hont. Este commit se realiza siempre que no se causen problemas a otros miembros del equipo, como por ejemplo que con el código nuevo dejen de funcionar otras funcionalidades o que no se pueda ejecutar el proyecto, o situaciones parecidas. Todas acumulación de commits será lo que produzca el desarrollo final de la tarea.
+
+Una vez están realizadas las tareas se cierran las issues y se mueven en a la columna de 'hecho'. Después, se mergea lo desarrollado a la rama decide-part-zumeta-postproc, solucionando los conflictos. Por último se hace la integración con otras funcionalidades si fuera necesario.
+
+En el caso expuesto era necesario integrar el algoritmo d'hondt con la ley de paridad y con la asignación de escaños sin paridad. TODO:( La primera integración fue llevada acabo en la rama postproc-feature/paridad, ya que necesitabamos el algoritmo d'hondt para testear la ley de paridad. Y en cuanto a la otra fue hecha en la rama postproc-principal.)
+
+Una vez hecho esto ya tenemos completado el nuevo incremento funcional de la ley d'hondt.
+
 # Entorno de desarrollo
 ## Herramientas utilizadas
 [VirtualBox](https://www.virtualbox.org/)
