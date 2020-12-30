@@ -140,3 +140,17 @@ Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de 
 
 4. Por último, si el problema se ha solucionado con éxito, se cerrará la Issue, escribiendo un comentario que describa la solución al problema.
 
+# Propuesta de cambio
+
+La propuesta del cambio que se va a explicar es como realizar la implementación del algoritmo simple. Comenzamos yendo a nuestro repositorio de "/decide-part-zumeta" y cogiendo la URL de este para realizar un _git clone_ en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta. Lo siguiente que debemos hacer será ajustar los archivos LocalSettings, Dockerfile y cualquier otro archivo en el que haya que poner información más concreta y dependiente de nuestro sistema.
+
+Después nos creamos una rama según el patrón establecido por el equipo, para ello usamos el comando `git branch task/simple` que creará la rama, para cambiar a esa rama hacemos `git checkout task/simple`. Una vez en la rama, comenzaremos a trabajar, usando por ejemplo Visual Studio Code para realizar la implementación del algoritmo.
+
+Recordemos que el algoritmo simple trata de dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no se puede asignar un número decimal de escaños. Para evitar este problema hemos asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente mediante la realización de unos tests para poder saber realmente si el algoritmo funciona como se espera. Por cada cambio que hagamos debemos usar los comandos _git commit_ y _git push_ para subirlo a nuestra rama y no perder el progreso que hayamos hecho.
+
+Finalmente para comprobar que los tests corroboran que el algoritmo funciona correctamente debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se actualiza el repositorio de GitHub con los comandos _commit_ y _push_. Luego travis también pasará las pruebas automáticamente. Para poder usar Travis tenemos que ponerle la clave, que sacaremos del repositorio, en la aplicación de Codacy.
+
+Una vez hecho todo esto correctamente, podremos usa el comando _git merge_ a nuestra rama con la principal para unirlo con el resto de algoritmos implementados.
+
