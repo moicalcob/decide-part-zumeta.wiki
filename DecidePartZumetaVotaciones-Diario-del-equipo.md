@@ -23,3 +23,10 @@ Asistencia de todos lo miembros, Alejandro asiste a las 17:30.
 Asignación de las tareas de documentación y su correspondiente creación de issues en zenhub.
 Corrección de dudas.
 Cerramos acta a las 18:30
+
+
+## Reunión del día 31/12/2020 a las 11:00.
+Asistencia de todos lo miembros a excepción de Chao, Luis asiste a las 11:30.
+Revisión de los trabajos de cada uno.
+Establecimiento de nuevas milstones.
+Cerramos acta a las 12:10
