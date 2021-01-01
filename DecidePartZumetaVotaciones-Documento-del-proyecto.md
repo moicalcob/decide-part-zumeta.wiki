@@ -1,1 +1,61 @@
-Documento del proyecto
+# Decide-part-zumeta-Votaciones
+
+    grupo 2 
+    Curso escolar: 2020/2021
+    Asignatura: Evolución y gestión de la configuración
+    Milestone en el que se entrega la documentación: M3/M4
+
+##  Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+
+    Delgado Serrano, Jose
+    Fernández Manzano, Antonio
+    González Díaz, Alejandro
+    Hu, Chao
+    Padilla Molina, Pedro
+    Rodríguez Vidosa, Luis
+
+**### Enlaces de interés:**
+    sistema desplegado
+
+
+
+
+##  **Gestión del código fuente** 
+
+### **Gestión global**
+El equipo decide-part-zumeta decidió en consensos realizar un repositorio común para los tres grupos que trabajarán juntos. El código se gestionará utilizando metodología GitFlow de la siguiente forma:
+* Se creará una rama develop a partir de la cual se usará para las distintas modificaciones e incrementos que cada grupo crea necesario realizar.
+* Se creará una rama principal para cada grupo a partir de la rama develop, como una rama develop secundaria. Esta rama llevará el nombre del equipo en cuestión. En nuestro caso, la rama se llama decide-part-zumeta-votaciones.
+* Se crearán las distintas ramas que cada grupo necesite a partir de la rama principal de cada proyecto. El formato a utilizar para las ramas lo decide cada equipo.
+
+Una vez todos los equipos terminen sus tareas, se mergeará todo el código a las ramas principales de cada equipo y se comprobará que no aparentan fallos. Desde cada rama, se mergeará a la rama develop previa subida a la rama master como código final. En caso de necesitar arreglar algún fallo, se creará una rama para cada bug encontrado que presente una magnitud elevada, dejando a cada equipo su manejo y control.
+
+### **Gestión interna**
+En cuanto al equipo de Votaciones en cuestión, se trabará utilizando en la medida de lo posible _pair programming_, es decir, programación en parejas. Se ha utilizado una metodología de nombramiento de ramas que sigue la siguiente estructura:
+* task/XXX/personasimplicadas.
+
+Siendo _XXX _el número de la tarea, y _personasimplicadas_ las iniciales de las personas que realizarán dichas tareas. El nombre de la rama debe coincidir con las issues creadas para un mejor control y conocimiento sobre qué se esta realizando en dicha rama. 
+
+Como hemos comentado anteriormente, para cada funcionalidad se creará una rama. **¿Cuándo realizar un commit en esa rama?**
+
+El equipo de Votaciones ha fijado que, para realizar un commit, el incremento que desee subir debe estar al 80% de su implementación y no debe tener fallos que puedan afectar al proyecto.
+En el caso de las tareas que hayan sido asignadas a una pareja, los commit quedan a disposición de dicha pareja que organizará y gestionará su uso.
+Se utilizará una plantilla de commits definida y subida al repositorio que muestra la siguiente estructura:
+* (TIPO)Título descriptivo (no más de 50 palabras)
+* Cuerpo del commit donde se explica por qué y para qué se realiza el commit. Conveniente también indicar qué partes del código se ha modificado.
+
+Finalmente, para cada rama debe haber una Issue previamente creada que seguirá la misma metodología de nombramiento que las ramas. Cada Issue debe estar asignada a un milestone y al proyecto del equipo correspondiente.
+Una Issue creada correctamente debe incorporar también una estimación acorde a su dificultad, una etiqueta acorde a su funcionalidad y las personas asignadas que coincidirá con las personas que realicen commits a dichas ramas.
+Las Issues deberán estar en Sprint Backlog inicialmente, y se deberán mover a la columna In progress para un mejor control de las implementaciones.
+
+### **Gestión de integración con otros equipos**
+Para integrar una funcionalidad que dependa de otra funcionalidad de otro equipo, se gestionará siguiendo los pasos siguientes:
+1. Acuerdo entre ambos equipos sobre qué tarea tiene prioridad
+2. Creación de Issue y rama para la primera tarea. Esta rama e Issue seguirá la nomenclatura fijada por el equipo que la cree.
+3. Realización de la tarea en el tiempo fijado por el equipo dependiente.
+4. Los miembros del equipo dependiente crearán una rama a partir de la rama de la tarea finalizada. Esta rama se utilizará para realizar la implementación necesaria que complemente la integración.
+5. Una vez terminada la integración, se mergeará todo a una sola rama, y cada equipo hará un merge a la rama principal de cada uno.
+6. Se cierran las Issues creadas.
+
+### **Ejemplos**
+Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit https://github.com/marcascal2/decide-part-zumeta/commit/1ee193deec3126ad70f0c516a1fb770b81bc4c8b donde Jose Delgado Serrano realizó un commit utilizando la plantilla especificando el tipo de commit que realizaba (BUG) y una breve descripción del mismo. Como vemos también, este commit se realizó en la rama task/009/josAnt, una rama para la tarea por parejas de Jose Delgado y Antonio Fernández, en la que ambos realizaron commits. La Issue task/009/josAnt describe la funcionalidad que se implementa en esta rama.
