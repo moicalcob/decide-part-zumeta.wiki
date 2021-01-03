@@ -50,7 +50,7 @@ Finalmente con todo listo hacemos la migración para preparar la base datos, par
 ### **Maquina virtual básica con putty**
 Este entorno de desarollo ha sido usado por el miembro Pedro Padilla.
 
-Para este entorno hemos requerido de maquinas virtuales, que en nuestro caso a sido gracias VirtualBox, con putty y una carpeta compartida. Primero instalamos [VirtualBox](https://www.virtualbox.org/)
+Para este entorno hemos requerido de maquinas virtuales, que en nuestro caso a sido gracias VirtualBox, con putty y una carpeta compartida. Primero instalamos [VirtualBox](https://www.virtualbox.org/) con la versión 6.0, también necesitaremos la imagen del sistema que en este caso sera [Ubuntu 20.04 server](https://ubuntu.com/download/server) s
 
 ## **Gestión de incidencias**
 Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
