@@ -18,7 +18,7 @@
     sistema desplegado
 
 
-**### Entorno de desarrollo**
+**## Entorno de desarrollo**
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente. Por ello usamos : WSL2, Linux nativo y maquina virtual básica : putty. 
 
 -WSL2
