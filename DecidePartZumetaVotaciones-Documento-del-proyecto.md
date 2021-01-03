@@ -26,7 +26,7 @@ Es un entorno que usan los miembros Jose Delgado y Chao Hu.
 
 Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft https://docs.microsoft.com/es-es/windows/wsl/install-win10. También deberemos descargarnos desde la tienda de Microsoft la versión de Ubuntu deseada, en este caso hemos elegido Ubuntu 20.04 LTS, desde aquí https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab. Todo esto también nos lo explican en el primer post de Microsoft 
 
-Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualCode, que también podremos instalar de manera sencilla desde este link https://code.visualstudio.com/download. Una vez lo tengamos, instalamos la extensiones como el interprete de python además de aquellas que suelas utilizar por comodidad. En la esquina derecha de VsCode nos saldrá la opción de abrir el entorno de WSL2 y VsCode prepara el entorno para su correcto funcionamiento.
+Lo primero que tendremos que hacer es descargar [VisualCode](https://code.visualstudio.com/download). Una vez lo tengamos, instalamos la extensiones como el interprete de python además de aquellas que suelas utilizar por comodidad. En la esquina derecha de VsCode nos saldrá la opción de abrir el entorno de WSL2 y VsCode prepara el entorno para su correcto funcionamiento.
 
 Nos dirigimos al directorio raíz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
 
