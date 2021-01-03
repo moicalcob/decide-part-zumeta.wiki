@@ -24,7 +24,17 @@ Debido a que cada miembro del equipo trabaja con sus propios medios tenemos vari
 ### **WSL2**
 Es un entorno que usan los miembros Jose Delgado y Chao Hu.
 
-Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft https://docs.microsoft.com/es-es/windows/wsl/install-win10 . Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualCode y hacer un git clone
+Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft https://docs.microsoft.com/es-es/windows/wsl/install-win10. También deberemos descargarnos desde la tienda de Microsoft la versión de Ubuntu deseada, en este caso hemos elegido Ubuntu 20.04 LTS, desde aquí https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab. Todo esto también nos lo explican en el primer post de Microsoft 
+
+Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualCode, que también podremos instalar de manera sencilla desde este link https://code.visualstudio.com/download. Una vez lo tengamos instalamos la extensiones como el interprete de python, además de aquellos que suelas utilizar por comodidad. En la esquina derecha de VsCode nos saldrá la opción de abrir el entorno de WSL2 y VsCode prepara el entorno para su correcto funcionamiento.
+
+Nos dirigimos al directorio raiz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
+
+Una vez aquí podemos crear el entorno virtual en Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
+
+Una vez el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`.
+
+Una vez tengamos todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y finalmente lanzamos el proyecto con `./manage.py runserver`.
 
 ### **Linux Nativo**
 Es un entorno que usan los miembros Antonio Fernández.
@@ -33,7 +43,9 @@ Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la 
 
  Una vez aquí podemos crear el entorno virtual en Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
 
-Una vez el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`
+Una vez el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`.
+
+Una vez tengamos todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y finalmente lanzamos el proyecto con `./manage.py runserver`.
 
 ## **Gestión de incidencias**
 Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
