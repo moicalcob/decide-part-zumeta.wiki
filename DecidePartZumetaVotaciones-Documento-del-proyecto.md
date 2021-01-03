@@ -32,16 +32,16 @@ Es un entorno que usan los miembros Antonio Fernández.
 Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git` , 
 
 ## **Gestión de incidencias**
-Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas.
+Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación.
 
 [Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
 
 ### **Incidencias internas**
-En este tablero añadimos las tareas tanto de documentación como de programación. Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. A continuación se detalla el proceso que se debe seguir:
+Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. A continuación se detalla el proceso que se debe seguir:
 * Primero: un miembro descubre un fallo que afecta a nuestro subsistema, independientemente de si es un fallo en la aplicación o los test de Travis, el usuario creará una "Issue" en el Zenhub del repositorio "decide-part-zumeta" con el título "Problema Votaciones" seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
-* Segundo: se les notificará por el grupo de WhatsApp y por el Discord a las personas encargadas de resolver este fallo, contarán con la "Issue" en Zenhub para guiarse.
-* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al resto del equipo para que revisen si se ha solucionado correctamente. Una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema.
-
+* Segundo: se les notificará por el grupo de WhatsApp y por el Discord a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo).
+* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al resto del equipo para que revisen si se ha solucionado correctamente. Si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al equipo por WhatsApp o Discord y se les buscará ayuda.
+* Cuarto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. También se notificará al resto del subgrupo por WhatsApp o Discord que el problema ya ha sido solucionado.
 ### **Incidencias externas**
 
 
