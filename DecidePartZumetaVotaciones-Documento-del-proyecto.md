@@ -24,6 +24,8 @@ Debido a que cada miembro del equipo trabaja con sus propios medios tenemos vari
 -WSL2
 Es un entorno que usan los miembros Jose Delgado y Chao Hu
 
+### **Gestión de incidencias**
+
 
 ##  **Gestión del código fuente** 
 
