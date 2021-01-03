@@ -21,7 +21,7 @@
 ##  **Entorno de desarollo** 
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente, todos ellos cuenta con Python. Por ello usamos : WSL2, Linux nativo y maquina virtual básica con putty. 
 
-### **WSL2**
+### **-WSL2**
 Es un entorno que usan los miembros Jose Delgado y Chao Hu.
 
 Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft https://docs.microsoft.com/es-es/windows/wsl/install-win10. También deberemos descargarnos desde la tienda de Microsoft la versión de Ubuntu deseada, en este caso hemos elegido Ubuntu 20.04 LTS, desde aquí https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab. Todo esto también nos lo explican en el primer post de Microsoft 
@@ -36,7 +36,7 @@ Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello
 
 Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
-### **Linux Nativo**
+### **-Linux Nativo**
 Es un entorno que usan los miembros Antonio Fernández.
 
 Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
@@ -47,7 +47,7 @@ Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello
 
 Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
-### **Maquina virtual básica con putty**
+### **-Maquina virtual básica con putty**
 Este entorno de desarrollo ha sido usado por el miembro Pedro Padilla.
 
 Para este entorno hemos requerido de maquinas virtuales, que en nuestro caso a sido gracias VirtualBox, con putty y una carpeta compartida. Primero instalamos [VirtualBox](https://www.virtualbox.org/) con la versión 6.0, también necesitaremos la imagen del sistema que en este caso será [Ubuntu 20.04 server](https://ubuntu.com/download/server). Con todo esto preparado creamos una máquina virtual en VirtualBox con al menos un 1GB de RAM y 20GB de almacenamiento, pasamos a añadirle la unidad óptica de Ubuntu y dejamos marcada la opción de instalar un servidor openSHH.
