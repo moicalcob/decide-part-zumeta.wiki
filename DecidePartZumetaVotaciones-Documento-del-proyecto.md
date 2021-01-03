@@ -32,7 +32,7 @@ Es un entorno que usan los miembros Antonio Fernández.
 Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git` , 
 
 ## **Gestión de incidencias**
-Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación.
+Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
 
 [Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
 
