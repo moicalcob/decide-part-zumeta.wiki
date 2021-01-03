@@ -39,14 +39,23 @@ Para la gestión de incidencias distinguimos entre dos apartados: incidencias in
 ### **Incidencias internas**
 Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. 
 
-A continuación se detalla el proceso que se debe seguir:
+A continuación se detalla el proceso que se debe seguir para una incidencia que afecte a nuestro subsistema:
 
 * Primero: un miembro descubre un fallo que afecta a nuestro subsistema, independientemente de si es un fallo en la aplicación o los test de Travis, el usuario creará una "Issue" en el Zenhub del repositorio "decide-part-zumeta" con el título "Problema Votaciones" seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
 * Segundo: se les notificará por el grupo de WhatsApp (el del subgrupo) y por el Discord (en el canal de texto del subgrupo votaciones) a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido o descubierto el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
 * Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al resto del equipo para que revisen si se ha solucionado correctamente.
-* Cuarto: Si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al equipo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras)
+* Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras)
 * Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. 
-* Sexto: Se notificará al resto del subgrupo por WhatsApp o Discord de que el problema ya ha sido solucionado.
+* Sexto: se notificará al resto del subgrupo por WhatsApp o Discord de que el problema ya ha sido solucionado.
+
+A continuación se detalla el proceso que se debe seguir para una incidencia que afecte a nuestro subsistema que nos haya derivado otro subgrupo:
+
+* Primero: un miembro de otro subgrupo descubre un fallo que afecta a nuestro subsistema, independientemente de si es un fallo en la aplicación o los test de Travis, el usuario creará una "Issue" en el Zenhub del repositorio "decide-part-zumeta" con el título "Problema Votaciones" seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
+* Segundo: se les notificará por el grupo de WhatsApp (el del subgrupo) y por el Discord (en el canal de texto del subgrupo votaciones) a nuestro subgrupo y seleccionaremos de nuestro subgrupo a la/s persona/s que serán las encargadas de solucionar el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
+* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán a su subgrupo para que revisen si se ha solucionado correctamente, también avisarán al subgrupo que encontró el fallo para que revisen si les continua ocurriendo.
+* Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras)
+* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. 
+* Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
 ### **Incidencias externas**
 La forma de gestionar las incidencias externas no difiere mucho de la anterior. Teniendo en cuenta que compartimos repositorio con el resto de grupos "decide-part-zumeta", podemos crear "Issues" que afecten a varias personas de grupos distintos. De esta forma se puede conocer los miembros del grupo con los que hay problemas y, de la misma manera, los subgrupos afectados en estos. 
@@ -63,7 +72,7 @@ A continuación se detalla el proceso a seguir para una incidencia relativa a ot
 
 * Primero: un miembro descubre un fallo que involucra a otro subgrupo, este miembro creará una "Issue" en el Zenhub del respositorio "decide-part-zumeta" con el título "Problema XXXX", siendo XXXX el subgrupo afectado por el problema (Censo o Postprocesado), seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
 * Segundo: se les notificará por el grupo de WhatsApp (el general, no el del subgrupo) y por el Discord (en el canal de texto general) al subgrupo involucrado en este fallo, el subgrupo en cuestión seleccionará a la/s persona/s que se encargarán de solucionar el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
-* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al su subgrupo para que revisen si se ha solucionado correctamente, también avisarán al subgrupo que encontró el fallo para que revisen si les continua ocurriendo el fallo encontrado. 
+* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán a su subgrupo para que revisen si se ha solucionado correctamente, también avisarán al subgrupo que encontró el fallo para que revisen si les continua ocurriendo el fallo encontrado. 
 * Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras).
 * Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. * Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
