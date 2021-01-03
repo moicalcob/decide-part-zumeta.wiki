@@ -21,7 +21,7 @@
 ##  **Entorno de desarollo** 
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente. Por ello usamos : WSL2, Linux nativo y maquina virtual básica : putty. 
 
--WSL2
+## **WSL2**
 Es un entorno que usan los miembros Jose Delgado y Chao Hu
 
 ## **Gestión de incidencias**
