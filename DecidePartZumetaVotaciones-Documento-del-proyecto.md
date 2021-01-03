@@ -30,7 +30,7 @@ Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualC
 
 Nos dirigimos al directorio raiz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
 
-Una vez aquí podemos crear el entorno virtual en Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
+Una vez aquí podemos crear el entorno virtual de Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
 
 Una vez el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`.
 
@@ -41,7 +41,7 @@ Es un entorno que usan los miembros Antonio Fernández.
 
 Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
 
- Una vez aquí podemos crear el entorno virtual en Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
+ Una vez aquí podemos crear el entorno virtual de  Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
 
 Una vez el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`.
 
