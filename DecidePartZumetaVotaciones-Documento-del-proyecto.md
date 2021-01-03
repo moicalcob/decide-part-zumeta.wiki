@@ -24,7 +24,16 @@ Debido a que cada miembro del equipo trabaja con sus propios medios tenemos vari
 -WSL2
 Es un entorno que usan los miembros Jose Delgado y Chao Hu
 
-### **Gestión de incidencias**
+## **Gestión de incidencias**
+Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas)
+
+### **Incidencias internas**
+Para gestionar nuestras incidencias internas hemos usado varias herramientas. El tablero de Zenhub es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas.
+
+[Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
+
+
+### **Incidencias externas**
 
 
 ##  **Gestión del código fuente** 
