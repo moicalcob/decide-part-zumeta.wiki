@@ -25,13 +25,10 @@ Debido a que cada miembro del equipo trabaja con sus propios medios tenemos vari
 Es un entorno que usan los miembros Jose Delgado y Chao Hu
 
 ## **Gestión de incidencias**
-Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas)
-
-### **Incidencias internas**
-Para gestionar nuestras incidencias internas hemos usaremos Zenhub. El tablero de Zenhub es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas.
-
+Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas.
 [Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
 
+### **Incidencias internas**
 En este tablero añadimos las tareas tanto de documentación como de programación. Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. A continuación se detalla el proceso que se debe seguir:
 * Primero,
 
