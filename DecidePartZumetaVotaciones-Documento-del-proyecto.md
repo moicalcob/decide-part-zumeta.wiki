@@ -28,7 +28,7 @@ Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft htt
 
 Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualCode, que también podremos instalar de manera sencilla desde este link https://code.visualstudio.com/download. Una vez lo tengamos, instalamos la extensiones como el interprete de python además de aquellas que suelas utilizar por comodidad. En la esquina derecha de VsCode nos saldrá la opción de abrir el entorno de WSL2 y VsCode prepara el entorno para su correcto funcionamiento.
 
-Nos dirigimos al directorio raiz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
+Nos dirigimos al directorio raíz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
 
 Una vez aquí podemos crear el entorno virtual de Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
 
@@ -48,9 +48,23 @@ Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello
 Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
 ### **Maquina virtual básica con putty**
-Este entorno de desarollo ha sido usado por el miembro Pedro Padilla.
+Este entorno de desarrollo ha sido usado por el miembro Pedro Padilla.
 
-Para este entorno hemos requerido de maquinas virtuales, que en nuestro caso a sido gracias VirtualBox, con putty y una carpeta compartida. Primero instalamos [VirtualBox](https://www.virtualbox.org/) con la versión 6.0, también necesitaremos la imagen del sistema que en este caso sera [Ubuntu 20.04 server](https://ubuntu.com/download/server) s
+Para este entorno hemos requerido de maquinas virtuales, que en nuestro caso a sido gracias VirtualBox, con putty y una carpeta compartida. Primero instalamos [VirtualBox](https://www.virtualbox.org/) con la versión 6.0, también necesitaremos la imagen del sistema que en este caso será [Ubuntu 20.04 server](https://ubuntu.com/download/server). Con todo esto preparado creamos una máquina virtual en VirtualBox con al menos un 1GB de RAM y 20GB de almacenamiento, pasamos a añadirle la unidad óptica de Ubuntu y dejamos marcada la opción de instalar un servidor openSHH.
+
+A continuación descargamos [Putty](https://www.putty.org/), abrimos la configuración de puertos de VirtualBox donde abriremos el puerto SHH y el 8000 para posteriormente desplegar decide. Desde Putty ingresamos la configuración Host: localhost y Port:"pondremos el puerto SHH".
+
+Por último pasamos a compartir una carpeta con la máquina virtual. Desde VirtualBox habilitamos esta opción y creamos esa carpeta, despues desde la maquina con SHH ejecutamos los siguientes comandos `sudo apt-get update`, `sudo apt-get install virtualbox-guest-dkms`, `sudo apt-get install virtualbox-guest-utils` y añadimos el usuario `usermod -aG vboxsf username`. Finalmente reiniciamos y ya todo debería funcionar, ahora todo cambio realizado se verá reflejado en ambos lados.
+
+Ahora pasamos a usar [VisualCode](https://code.visualstudio.com/download) donde abriremos la carpeta compartida con la maquina virtual donde ya podremos realizar nuestras modificaciones.
+
+Una veza ahí nos dirigimos al directorio raíz y creamos una carpeta para meter el proyecto. Dentro de esa carpeta hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
+
+Una vez aquí podemos crear el entorno virtual de Python, version-3.6, con el comando `python3 -m venv enviorement_name` y posteriormente lo lanzamos con `source enviorement_name/bin/activate`. A continuación buscamos el archivo requeriments.txt y pasamos a instalarlo con `pip3 install -r requeriments.txt`.
+
+Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello usaremos postgresSQ. Primero iniciamos el servidor con `sudo service postgresql start`, entramos en él con `sudo -su postgres` y creamos tanto la base de datos,`psql -c "create database decide owner decide"`, como el super usuario `psql -c "create user decide with password 'decide'"`.
+
+Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
 ## **Gestión de incidencias**
 Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
