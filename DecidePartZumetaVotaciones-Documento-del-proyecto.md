@@ -31,8 +31,9 @@ Para la gestión de incidencias distinguimos entre dos apartados: incidencias in
 
 ### **Incidencias internas**
 En este tablero añadimos las tareas tanto de documentación como de programación. Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. A continuación se detalla el proceso que se debe seguir:
-* Primero,
-
+* Primero: un miembro descubre un fallo que afecta a nuestro subsistema, independientemente de si es un fallo en la aplicación o los test de Travis, el usuario creará una "Issue" en el Zenhub del repositorio "decide-part-zumeta" con el título "Problema Votaciones" seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
+* Segundo: se les notificará por el grupo de WhatsApp y por el Discord a las personas encargadas de resolver este fallo, contarán con la "Issue" en Zenhub para guiarse.
+* Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al resto del equipo para que revisen si se ha solucionado correctamente. Una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema.
 
 ### **Incidencias externas**
 
