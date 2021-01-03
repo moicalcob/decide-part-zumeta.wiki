@@ -161,3 +161,26 @@ Para integrar una funcionalidad que dependa de otra funcionalidad de otro equipo
 
 ### **Ejemplos**
 Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit https://github.com/marcascal2/decide-part-zumeta/commit/1ee193deec3126ad70f0c516a1fb770b81bc4c8b donde Jose Delgado Serrano realizó un commit utilizando la plantilla especificando el tipo de commit que realizaba (BUG) y una breve descripción del mismo. Como vemos también, este commit se realizó en la rama task/009/josAnt, una rama para la tarea por parejas de Jose Delgado y Antonio Fernández, en la que ambos realizaron commits. La Issue task/009/josAnt describe la funcionalidad que se implementa en esta rama.
+
+# Gestión de liberaciones, despliegue y entregas
+En este apartado se detallan los procesos a seguir para la gestión de las liberaciones, despliegues y entregas que se realizarán en el proyecto.
+
+## Gestión de liberaciones
+
+
+## Gestión de despliegue
+
+
+## Gestión de entregas
+El equipo en su conjunto será el encargado de llevar las entregas al día, será el Project Manager el encargado de realizarlas a través de la Enseñanza virtual en las fechas que serán detalladas más abajo. Las entregas deben tener el avance que ha realizado el equipo para el proyecto junto con la documentación, que incluyen las actas de reuniones. Estos documentos vienen especificados en la "Wiki" del repositorio de "Github" llamado "decide-part-zumeta".
+
+[Enseñanza Virtual Universidad de Sevilla](https://ev.us.es/)
+
+[Github - Wiki - decide-parte-zumeta](https://github.com/marcascal2/decide-part-zumeta/wiki)
+
+Se han de realizar cinco entregas detalladas a continuación:
+* Milestone cero (M0): la fecha es el 30 de octubre de 2020. En esta primera entrega los miembros del equipo se registran en la plataforma de la asignatura como grupo para que se les asigne un tutor de proyecto así como para empezar a concretar que trabajaríamos en la parte de decide de votaciones.
+* Milestone uno (M1): la fecha es el 6 de noviembre de 2020. En esta segunda entrega se creará el "Acta fundacional" donde el equipo pone las condiciones que se acuerdan entre los desarrolladores de cara al proyecto. También se crea un vídeo donde se muestra el proyecto instalado en el equipo, en nuestro caso el sistema Decide desplegado y pasando las pruebas. El equipo debe decidir finalmente la parte de Decide sobre la que va a trabajar, en nuestro caso desde el "Milestone cero" ya teníamos más o menos claro que sería sobre la parte de "Votaciones". Para terminar, planificamos y realizamos los incrementos correspondientes.
+* Milestone dos (M2): la fecha es el 7 de enero de 2021. Este milestone es un seguimiento del trabajo realizado y este no debe estar completo pero si se debe haber desarrollado el ochenta por ciento del trabajo final de los incrementos. Con este seguimiento el equipo conocerá cuáles deben ser los cambios que deben realizar y las partes que deben mejorar de cara al entregable final. También el equipo sabrá si el avance es el adecuado o van retrasados.
+* Milestone tres (M3): la fecha es entre el 18 y el 29 de enero de 2021. Entre el 11 de enero hasta el 14 de enero, se realiza la defensa final del proyecto que debe estar terminado y desplegado en la nube, el día de la defensa será en un horario disponible del tutor asignado al proyecto. Cuando se entregue el proyecto no se podrá modificar nada hasta la defensa. Esta defensa consistirá en una prueba en la que el tutor podrá realizar cualquier preguntar sobre el sistema a la que los desarrolladores deben contestar de manera correcta. Todos los integrantes tendrán en su máquina el sistema funcionando y preparado para realizar cualquier tipo de prueba.
+* Milestone cuatro (M4): la fecha es el 5 de febrero de 2021. Es el día de la convocatoria oficial de febrero de la asignatura en la cual tienen lugar las mejoras del proyecto. Si no se superan los requisitos mínimos del desarrollo del proyecto en la entrega anterior o querer mejorarlo se realizan cambios en él para que los miembros del equipo entreguen un proyecto y, por lo tanto, un producto de mejor calidad que el que se entregó en el "Milestone tres".
