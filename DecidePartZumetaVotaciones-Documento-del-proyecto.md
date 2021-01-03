@@ -38,6 +38,7 @@ Para la gestión de incidencias distinguimos entre dos apartados: incidencias in
 
 ### **Incidencias internas**
 Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. 
+
 A continuación se detalla el proceso que se debe seguir:
 * Primero: un miembro descubre un fallo que afecta a nuestro subsistema, independientemente de si es un fallo en la aplicación o los test de Travis, el usuario creará una "Issue" en el Zenhub del repositorio "decide-part-zumeta" con el título "Problema Votaciones" seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
 * Segundo: se les notificará por el grupo de WhatsApp (el del subgrupo) y por el Discord (en el canal de texto del subgrupo votaciones) a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido o descubierto el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
@@ -46,6 +47,7 @@ A continuación se detalla el proceso que se debe seguir:
 
 ### **Incidencias externas**
 La forma de gestionar las incidencias externas no difiere mucho de la anterior. Teniendo en cuenta que compartimos repositorio con el resto de grupos "decide-part-zumeta", podemos crear "Issues" que afecten a varias personas de grupos distintos. De esta forma se puede conocer los miembros del grupo con los que hay problemas y, de la misma manera, los subgrupos afectados en estos. 
+
 A continuación se detalla el proceso que se debe seguir para una incidencia que involucra a varios subgrupos:
 * Primero: un miembro descubre un fallo que involucra a varios subgrupos, este miembro creará una "Issue" en el Zenhub del respositorio "decide-part-zumeta" con el título "Problema Votaciones-XXXX", siendo XXXX el otro subgrupo afectado por el problema (Censo o Postprocesado), seguido de una breve descripción del problema ocurrido. Esta descripción vendrá seguida del error que aparece y, si la hubiese, una posible solución al problema.
 * Segundo: se les notificará por el grupo de WhatsApp (el general, no el del subgrupo) y por el Discord (en el canal de texto general) a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido o descubierto el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
