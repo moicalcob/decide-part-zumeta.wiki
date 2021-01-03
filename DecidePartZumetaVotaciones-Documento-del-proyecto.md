@@ -22,7 +22,14 @@
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente. Por ello usamos : WSL2, Linux nativo y maquina virtual básica : putty. 
 
 ### **WSL2**
-Es un entorno que usan los miembros Jose Delgado y Chao Hu
+Es un entorno que usan los miembros Jose Delgado y Chao Hu.
+
+Para instalarlo tenemos que seguir los pasos del siguiente post de Microsoft https://docs.microsoft.com/es-es/windows/wsl/install-win10 . Una vez lo tengamos lo primero que tendremos que hacer es lanzarlo desde VisualCode y hacer un git clone
+
+### **Linux Nativo**
+Es un entorno que usan los miembros Antonio Fernández.
+
+Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git` , 
 
 ## **Gestión de incidencias**
 Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas.
