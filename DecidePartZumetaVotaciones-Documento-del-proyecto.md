@@ -17,6 +17,17 @@
 **### Enlaces de interés:**
     sistema desplegado
 
+##  **Resumen ejecutivo** 
+
+
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incremento|
+| ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
+| Delgado Serrano, Jose |X | X  | X  | X | X  |X  |
+| Fernández Manzano, Antonio | X  | X  | X  | X | X  |X |
+|  González Díaz, Alejandro | X  |X | X | X | X |X  |
+|   Hu, Chao  | X  |X | X  | X  | X  |X  |
+| Padilla Molina, Pedro | X | X | X  | X  |X |X  |
+| Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
 
 ##  **Entorno de desarollo** 
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente, todos ellos cuenta con Python. Por ello usamos : WSL2, Linux nativo y maquina virtual básica con putty. 
