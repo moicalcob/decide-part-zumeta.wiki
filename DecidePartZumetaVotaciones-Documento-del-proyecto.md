@@ -33,7 +33,7 @@ Para gestionar nuestras incidencias internas hemos usaremos Zenhub. El tablero d
 [Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
 
 En este tablero añadimos las tareas tanto de documentación como de programación. Cuando tengamos que gestionar una incidencia, si el fallo es debido a algún miembro del equipo de desarrollo, crearemos una nueva "Issue" donde se especificarán los miembros relacionados con la incidencia. A continuación se detalla el proceso que se debe seguir:
-*
+* Primero,
 
 
 ### **Incidencias externas**
