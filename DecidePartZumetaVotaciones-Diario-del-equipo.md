@@ -37,15 +37,16 @@ El grupo de postprocesado indicó a ambos miembros la necesidad de modificar la 
 La reunión termina a las 12:30 con la conformidad de ambos grupos.
 
 ## Reunión del día 04/01/2021 a las 16:30.
-Reunión realizada para controlar los trabajos de documentación. Asisten todos los miembros.
-* Comienza Pedro enseñando la gestión de entregas y la gestión de incidencias.
-* Continua Chao explicando el documento de visión global del proceso de desarrollo y el documento de gestión de la construcción e integración continua.
-* Antonio explica la gestión interna del equipo, la gestión de integración con otros equipos.
-* Luis enseña las actas del diario del equipo.
-* Alejandro enseña su progreso en el documento de gestión del sistema y explica que el documento de conclusiones aún no lo ha podido realizar ya no se ha terminado el trabajo.
-* Jose explica su documentación sobre los entornos de desarrollo, que trata sobre los trabajos realizados con Wsl2, Linux nativo y máquinas virtuales. También explicó como está desarrollando el resumen ejecutivo pero no lo tiene terminado porque se debe actualizar con las horas utilizadas una vez concluya el proyecto.
+Reunión realizada para controlar los trabajos de documentación. La reunión se realiza por Discord y asisten todos los miembros.
+* Comienza Pedro Padilla enseñando la gestión de entregas y la gestión de incidencias.
+* Continua Chao Hu explicando el documento de visión global del proceso de desarrollo y el documento de gestión de la construcción e integración continua.
+* Antonio Fernández explica la gestión interna del equipo, la gestión de integración con otros equipos.
+* Luis Rodríguez enseña las actas del diario del equipo, el equipo concuerda en la necesidad de Luis de explayarse más a la hora de realizar las actas.
+* Alejandro González enseña su progreso en el documento de gestión del sistema y explica que el documento de conclusiones aún no lo ha podido realizar ya no se ha terminado el trabajo.
+* Jose Delgado explica su documentación sobre los entornos de desarrollo, que trata sobre los trabajos realizados con Wsl2, Linux nativo y máquinas virtuales. También explicó como está desarrollando el resumen ejecutivo pero no lo tiene terminado porque se debe actualizar con las horas utilizadas una vez concluya el proyecto.
 
 Pedro explica que intentó hacer una nueva integración con el grupo de postprocesado pero que le rechazaron porque quieren integrar con censo ya que tienen actualmente una implementación con el grupo de votaciones.
+Se acuerda en hacer una reunión el día 5 de Enero para hacer merge de los trabajos en una misma rama. Se insiste en que los miembros con los trabajos atrasados se den prisa.
 
 ### Conclusión: 
 Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes. 
