@@ -63,7 +63,7 @@ Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello
 Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
 ### **-Linux Nativo**
-Es un entorno que usan los miembros Antonio Fernández.
+Es un entorno que usan los miembros Antonio Fernández, Luis Rodríguez Vidosa, Alejandro González Díaz
 
 Para ello contamos con el sistema por defecto es Linux, en este caso ha sido la versión 20.04.1 LTS. Creamos una carpeta donde mejor nos convenga y dentro hacemos `git clone https://github.com/marcascal2/decide-part-zumeta.git`.
 
