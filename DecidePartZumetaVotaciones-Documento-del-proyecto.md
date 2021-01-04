@@ -165,11 +165,8 @@ Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit ht
 ## Gestión de liberaciones, despliegue y entregas
 En este apartado se detallan los procesos a seguir para la gestión de las liberaciones, despliegue y entregas que se realizarán en el proyecto.
 
-### Gestión de liberaciones
-
-
-### Gestión de despliegue
-Para la gestión del despliegue se usará la herramienta Heroku, la cual nos ofrece "Plataformas como servicios" y es bastante intuitiva permitiéndonos despreocuparnos de cualquier tarea de mantenimiento de infraestructura.
+### Gestión de liberaciones y despliegue
+Para la gestión de las liberaciones y despliegue se usará la herramienta Heroku, la cual nos ofrece "Plataformas como servicios" y es bastante intuitiva permitiéndonos despreocuparnos de cualquier tarea de mantenimiento de infraestructura.
 
 [Información Heroku](https://www.heroku.com/about)
 
@@ -208,4 +205,4 @@ Se han de realizar cinco entregas detalladas a continuación:
 * Milestone tres (M3): la fecha es entre el 18 y el 29 de enero de 2021. Entre el 11 de enero hasta el 14 de enero, se realiza la defensa final del proyecto que debe estar terminado y desplegado en la nube, el día de la defensa será en un horario disponible del tutor asignado al proyecto. Cuando se entregue el proyecto no se podrá modificar nada hasta la defensa. Esta defensa consistirá en una prueba en la que el tutor podrá realizar cualquier preguntar sobre el sistema a la que los desarrolladores deben contestar de manera correcta. Todos los integrantes tendrán en su máquina el sistema funcionando y preparado para realizar cualquier tipo de prueba.
 * Milestone cuatro (M4): la fecha es el 5 de febrero de 2021. Es el día de la convocatoria oficial de febrero de la asignatura en la cual tienen lugar las mejoras del proyecto. Si no se superan los requisitos mínimos del desarrollo del proyecto en la entrega anterior o querer mejorarlo se realizan cambios en él para que los miembros del equipo entreguen un proyecto y, por lo tanto, un producto de mejor calidad que el que se entregó en el "Milestone tres".
 
-Usaremos la nomenclatura "vX.Y.Z", donde X, Y, Z son tres números que identifican la versión en la que se encuentra el proyecto.
+Usaremos la nomenclatura "vX.Y.Z" en GitHub, donde X, Y, Z son tres números que identifican la versión en la que se encuentra el proyecto.
