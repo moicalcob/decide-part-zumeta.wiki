@@ -48,5 +48,7 @@ Reunión realizada para controlar los trabajos de documentación. La reunión se
 Pedro explica que intentó hacer una nueva integración con el grupo de postprocesado pero que le rechazaron porque quieren integrar con censo ya que tienen actualmente una implementación con el grupo de votaciones.
 Se acuerda en hacer una reunión el día 5 de Enero para hacer merge de los trabajos en una misma rama. Se insiste en que los miembros con los trabajos atrasados se den prisa.
 
+Cerramos acta a las 17:50.
+
 ### Conclusión: 
 Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes. 
