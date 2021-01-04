@@ -170,7 +170,7 @@ Para la gestión de las liberaciones y despliegue se usará la herramienta Herok
 
 [Información Heroku](https://www.heroku.com/about)
 
-Licencia de Heroku: usa el sistema operativo Debian o, en la nueva plataforma, el sistema basado en Debian Ubuntu. Soporta PHP, Java, Python y otros lenguajes de programación. Para desplegar nuestro proyecto funcionando correctamente, la herramienta nos da "piezas fundamentales" para el modelo llamadas "Dynos". Cada "dyno" se aisla del resto por lo que los comandos que se ejecutan no afectan a otros. Todo esto se almacena en un archivo denominado "_Procfile _". Usaremos para nuestro proyecto una gama de productos que nos ayudarán en el despliegue, en concreto nosotros usaremos "Heroku Postgres" que es necesario para nuestra base de datos.
+Licencia de Heroku: usa el sistema operativo basado en Debian Ubuntu. Soporta PHP, Java, Python y otros lenguajes de programación. Para desplegar nuestro proyecto funcionando correctamente, la herramienta nos da "piezas fundamentales" para el modelo llamadas "Dynos". Cada "dyno" se aisla del resto por lo que los comandos que se ejecutan no afectan a otros. Todo esto se almacena en un archivo denominado "_Procfile _". Usaremos para nuestro proyecto una gama de productos que nos ayudarán en el despliegue, en concreto nosotros usaremos "Heroku Postgres" que es necesario para nuestra base de datos.
 
 Fases para el despliegue en Heroku:
 
