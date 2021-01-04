@@ -1,4 +1,4 @@
-### Decide-Part-Zumeta-Votaciones
+# Decide-Part-Zumeta-Votaciones
 
 
 
@@ -47,5 +47,5 @@ Reunión realizada para controlar los trabajos de documentación. Asisten todos 
 
 Pedro explica que intentó hacer una nueva integración con el grupo de postprocesado pero que le rechazaron porque quieren integrar con censo ya que tienen actualmente una implementación con el grupo de votaciones.
 
-# Conclusión: 
-Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes.
+### Conclusión: 
+Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes. 
