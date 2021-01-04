@@ -46,5 +46,6 @@ Reunión realizada para controlar los trabajos de documentación. Asisten todos 
 * Jose explica su documentación sobre los entornos de desarrollo, que trata sobre los trabajos realizados con Wsl2, Linux nativo y máquinas virtuales. También explicó como está desarrollando el resumen ejecutivo pero no lo tiene terminado porque se debe actualizar con las horas utilizadas una vez concluya el proyecto.
 
 Pedro explica que intentó hacer una nueva integración con el grupo de postprocesado pero que le rechazaron porque quieren integrar con censo ya que tienen actualmente una implementación con el grupo de votaciones.
-#Conclusión: 
+
+# Conclusión: 
 Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes.
