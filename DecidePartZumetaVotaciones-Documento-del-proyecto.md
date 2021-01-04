@@ -106,7 +106,7 @@ A continuación se detalla el proceso que se debe seguir para una incidencia que
 * Segundo: se les notificará por el grupo de WhatsApp (el del subgrupo) y por el Discord (en el canal de texto del subgrupo votaciones) a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido o descubierto el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
 * Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al resto del equipo para que revisen si se ha solucionado correctamente.
 * Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras)
-* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. 
+* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" y se le añadirá la solución que se ha usado para resolver el problema, bien en la descripción de la "Issue", o bien en el commit donde se haya solucionado el problema. 
 * Sexto: se notificará al resto del subgrupo por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
 A continuación se detalla el proceso que se debe seguir para una incidencia que afecte a nuestro subsistema que nos haya derivado otro subgrupo:
@@ -115,7 +115,7 @@ A continuación se detalla el proceso que se debe seguir para una incidencia que
 * Segundo: se les notificará por el grupo de WhatsApp (el del subgrupo) y por el Discord (en el canal de texto del subgrupo votaciones) a nuestro subgrupo y seleccionaremos de nuestro subgrupo a la/s persona/s que serán las encargadas de solucionar el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
 * Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán a su subgrupo para que revisen si se ha solucionado correctamente, también avisarán al subgrupo que encontró el fallo para que revisen si les continua ocurriendo.
 * Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras)
-* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. 
+* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" y se le añadirá la solución que se ha usado para resolver el problema, bien en la descripción de la "Issue", o bien en el commit donde se haya solucionado el problema.
 * Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
 ### **Incidencias externas**
@@ -127,7 +127,8 @@ A continuación se detalla el proceso que se debe seguir para una incidencia que
 * Segundo: se les notificará por el grupo de WhatsApp (el general, no el del subgrupo) y por el Discord (en el canal de texto general) a las personas encargadas de resolver este fallo, normalmente la/s persona/s seleccionadas serán las que han producido o descubierto el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
 * Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán al equipo completo del proyecto para que revisen si se ha solucionado correctamente. 
 * Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al equipo completo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras).
-* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. * Sexto: se notificará al resto del grupo completo por WhatsApp o Discord de que el problema ya ha sido solucionado.
+* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" y se le añadirá la solución que se ha usado para resolver el problema, bien en la descripción de la "Issue", o bien en el commit donde se haya solucionado el problema.
+* Sexto: se notificará al resto del grupo completo por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
 A continuación se detalla el proceso a seguir para una incidencia relativa a otro subgrupo que no sea el de "Votaciones":
 
@@ -135,7 +136,8 @@ A continuación se detalla el proceso a seguir para una incidencia relativa a ot
 * Segundo: se les notificará por el grupo de WhatsApp (el general, no el del subgrupo) y por el Discord (en el canal de texto general) al subgrupo involucrado en este fallo, el subgrupo en cuestión seleccionará a la/s persona/s que se encargarán de solucionar el fallo en cuestión y contarán con la "Issue" en Zenhub para guiarse (donde podrán ver el error que produce el fallo en la mayoría de ocasiones).
 * Tercero: estas personas intentarán solucionar el problema en cuestión y una vez resuelto, avisarán a su subgrupo para que revisen si se ha solucionado correctamente, también avisarán al subgrupo que encontró el fallo para que revisen si les continua ocurriendo el fallo encontrado. 
 * Cuarto: si estas personas no son capaces de solucionar el fallo, tendrán que notificarlo al subgrupo por WhatsApp o Discord y se les buscará ayuda (más personas que se añaden a las que lo estaban resolviendo anteriormente o se sustituyen las personas que estaban solucionando el fallo por otras).
-* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" añadiéndole la solución que se ha usado para resolver el problema. * Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
+* Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" y se le añadirá la solución que se ha usado para resolver el problema, bien en la descripción de la "Issue", o bien en el commit donde se haya solucionado el problema.
+* Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
 ##  **Gestión del código fuente** 
 
