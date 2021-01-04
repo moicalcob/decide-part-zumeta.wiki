@@ -139,6 +139,10 @@ A continuación se detalla el proceso a seguir para una incidencia relativa a ot
 * Quinto: una vez estas personas hayan solucionado el problema, se cerrará la "Issue" y se le añadirá la solución que se ha usado para resolver el problema, bien en la descripción de la "Issue", o bien en el commit donde se haya solucionado el problema.
 * Sexto: se notificará al subgrupo que encontró el fallo y al propio por WhatsApp o Discord de que el problema ya ha sido solucionado.
 
+Un ejemplo de una "Issue" creada para una incidencia, en este caso una incidencia interna:
+
+[Ejemplo issue incidencia](https://github.com/marcascal2/decide-part-zumeta/issues/67)
+
 ##  **Gestión del código fuente** 
 
 ### **Gestión global**
