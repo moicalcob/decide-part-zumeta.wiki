@@ -188,8 +188,11 @@ Si queremos desplegar la aplicación desde el terminal:
 * Quinto: debemos modificar el archivo "settings.py" añadiendo la url de la aplicación en heroku.
 * Sexto: tenemos que añadir las dependencias con heroku en el archivo "requirements.txt".
 * Séptimo: usamos el comando "git push heroku master" para enviar el despliegue.
-* Octavo: para conectarnos a la app usamos el comando: "heroku run -a NOMBRE_APLICACION sh -c 'cd decide && python manage.py createsuperuser'".
+* Octavo: para conectarnos a la app usamos el comando: "heroku run -a NOMBRE_APLICACION", para que este comando funcione correctamente debemos crear un superuser que nos permita hacer nuestra labor de administrador.
 
+Para las pruebas usamos "Travis", con lo mencionado anteriormente ya estará configurado para funcionar adecuadamente con Heroku y realizar las pruebas directamente.
+
+[Travis](https://travis-ci.org/)
 
 ### Gestión de entregas
 El equipo en su conjunto será el encargado de llevar las entregas al día, será el Project Manager el encargado de realizarlas a través de la Enseñanza virtual en las fechas que serán detalladas más abajo. Las entregas deben tener el avance que ha realizado el equipo para el proyecto junto con la documentación, que incluyen las actas de reuniones. Estos documentos vienen especificados en la "Wiki" del repositorio de "Github" llamado "decide-part-zumeta".
