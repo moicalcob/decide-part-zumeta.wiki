@@ -29,6 +29,16 @@
 | Padilla Molina, Pedro | X | X | X  | X  |X |X  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
 
+## Visión global del proceso de desarrollo
+
+Antes de empezar el proyecto tuvimos que crear dos grupos de la aplicación “WhatsApp” para la comunicación de los diferentes miembros que formamos el proyecto. El primer grupo era para discutir y comunicarse entre los diferentes equipos que constituían el proyecto, por lo que en este grupo estaban todos los integrantes de todos los equipos. Mientras que, en el segundo grupo sólo estaban los integrantes de nuestro equipo (decide-part-zumeta-votaciones) donde principalmente se debatían los problemas surgidos en el transcurso o se planificaba las diferentes fechas para realizar reuniones y revisiones.
+Para realizar las reuniones y revisiones mencionadas anteriormente, se creó un servidor común para todos los miembros en la plataforma “Discord” y de allí se dividieron en un canal general para todos los miembros y otros tres canales donde cada uno pertenecería al canal de su equipo. Una vez dentro del canal es donde se realizaban las reuniones y actividades en conjunto. Para una organización más eficiente y organizada, se propuso la idea de escoger dos representantes por cada equipo ya que era muy difícil conseguir que todos los miembros estuvieran disponibles en la misma franja horaria y aunque se diera el caso, organizar una reunión con tantas personas es más fácil pisarse unos con otros y sería contraproducente. En caso de que alguno más quisiera estar en la reunión grupal, podría estar, pero cumpliría más la función de oyente.
+Todos los miembros del equipo debíamos tener una configuración similar para trabajar en el mismo proyecto. Los miembros del equipo podían optar por diferentes opciones, la más recomendable y eficiente es partir de un sistema operativo Linux, otra opción muy acertada sería utilizar el subsistema de Windows para Linux, y por última opción se podría instalar una máquina virtual básica para el proyecto.
+Para una buena integración con los diferentes equipos y mantener todos los miembros una misma estructura, se contempló una metodología basada en GitFlow. Donde existen dos ramas principales (master y develop), a partir de develop nos creamos una rama para cada equipo el cual en nuestro caso llamamos “decide-part-zumeta-votaciones” y a partir de allí se crearon las ramas a los correspondientes incrementos propuestos.
+Una vez se contempla un posible incremento primero se identifica y se documenta como una “issue” del proyecto para que se quede reflejado, se diferencian entre sí dado que algunas tienen dependencias entre ellas o entre otros equipos. El cambio se le asignaría a uno o varios miembros del grupo y se establecería una fecha límite. Esta fecha puede variar dependiendo de su prioridad, es decir, si el cambio tiene dependencias con otras tareas también va a tener más prioridad y una fecha límite más cercana.
+El cambio siempre es debatido y aprobado por los miembros del equipo antes de entrar en la fase de implementación. En esta fase es cuando se realizan los cambios pertinentes al código de las ramas predefinidas, una vez acabada se realizan tests sobre el código donde se comprueba que el incremento realizado cumple su función y no genera errores a la hora de ejecutar la aplicación. Después de comprobarlo todo se mergea la rama, donde se han ejercido los cambios, con la rama “decide-part-zumeta-votaciones” y a partir de ella se mergea con la rama “develop” del trabajo. A continuación, ya se seguiría la metodología de GitFLow. 
+
+
 ##  **Entorno de desarollo** 
 Debido a que cada miembro del equipo trabaja con sus propios medios tenemos varios entornos de desarrollo diferente, todos ellos cuenta con Python. Por ello usamos : WSL2, Linux nativo y maquina virtual básica con putty. 
 
@@ -193,6 +203,20 @@ Si queremos desplegar la aplicación desde el terminal:
 Para las pruebas usamos "Travis", con lo mencionado anteriormente ya estará configurado para funcionar adecuadamente con Heroku y realizar las pruebas directamente.
 
 [Travis](https://travis-ci.org/)
+
+## Gestión de la construcción e integración continua
+
+Respecto a la construcción del proyecto cabe mencionar las tres ramas de cada equipo creadas a partir de la rama develop (decide-part-zumeta-votaciones, decide-part-zumeta-censo y decide-part-zumeta-post procesado). Una vez que estas tres ramas tengan sus respectivas funcionalidades implementados y funcionando. Éstas se mergean en develop, se comprueba entre todos los miembros y posteriormente se mergea develop con master.
+Respecto a la integración continua la herramienta utilizada es Travis CI, dado que proporciona el servicio de integración continua para proyectos software ubicados en GitHub. Éste comprueba que los tests de la aplicación se realizan correctamente cada vez que se realice alguna modificación en la rama correspondiente. Con ello se obtiene estos datos de forma continua y se facilita el trabajo de encontrar bugs o fallos del programa. Así se simplifican procesos posteriores ya que encontrar y resolver un fallo siempre es más conveniente que se realice en una fase temprana del proyecto, obteniendo una mejora en el uso de los recursos y del tiempo empleado. Teniendo cierta seguridad en el funcionamiento del código a la hora de realizar un “build”, y ya desde allí podríamos saber si dicho build tuvo éxito o no.
+
+### Indicadores de calidad
+
+1. No se encuentra código muerto: no debe haber imports, variables o funciones que no se utilicen 
+2. No se encuentra código duplicado: no debe haber dos sitios donde se realice la misma función, es decir, se extrae para crear una función donde posteriormente se llamará desde el sitio donde se necesite. Así se evita códigos ilegibles o difíciles de comprender.
+3. Intentar declarar las variables antes de entrar en un bucle, para así no crearlo en cada iteración del bucle.
+4. Éxito en superar los tests predefinidos y los nuevos creados, los miembros del equipo han creado nuevos tests para comprobar las nuevas funcionalidades que se han creado de los incrementos.
+5. Intentar no aumentar la complejidad cilomática del proyecto inicial, para   un mejor rendimiento del código.
+
 
 ### Gestión de entregas
 El equipo en su conjunto será el encargado de llevar las entregas al día, será el Project Manager el encargado de realizarlas a través de la Enseñanza virtual en las fechas que serán detalladas más abajo. Las entregas deben tener el avance que ha realizado el equipo para el proyecto junto con la documentación, que incluyen las actas de reuniones. Estos documentos vienen especificados en la "Wiki" del repositorio de "Github" llamado "decide-part-zumeta".
