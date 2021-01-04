@@ -162,16 +162,39 @@ Para integrar una funcionalidad que dependa de otra funcionalidad de otro equipo
 ### **Ejemplos**
 Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit https://github.com/marcascal2/decide-part-zumeta/commit/1ee193deec3126ad70f0c516a1fb770b81bc4c8b donde Jose Delgado Serrano realizó un commit utilizando la plantilla especificando el tipo de commit que realizaba (BUG) y una breve descripción del mismo. Como vemos también, este commit se realizó en la rama task/009/josAnt, una rama para la tarea por parejas de Jose Delgado y Antonio Fernández, en la que ambos realizaron commits. La Issue task/009/josAnt describe la funcionalidad que se implementa en esta rama.
 
-# Gestión de liberaciones, despliegue y entregas
+## Gestión de liberaciones, despliegue y entregas
 En este apartado se detallan los procesos a seguir para la gestión de las liberaciones, despliegue y entregas que se realizarán en el proyecto.
 
-## Gestión de liberaciones
+### Gestión de liberaciones
 
 
-## Gestión de despliegue
+### Gestión de despliegue
+Para la gestión del despliegue se usará la herramienta Heroku, la cual nos ofrece "Plataformas como servicios" y es bastante intuitiva permitiéndonos despreocuparnos de cualquier tarea de mantenimiento de infraestructura.
+
+[Información Heroku](https://www.heroku.com/about)
+
+Licencia de Heroku: usa el sistema operativo Debian o, en la nueva plataforma, el sistema basado en Debian Ubuntu. Soporta PHP, Java, Python y otros lenguajes de programación. Para desplegar nuestro proyecto funcionando correctamente, la herramienta nos da "piezas fundamentales" para el modelo llamadas "Dynos". Cada "dyno" se aisla del resto por lo que los comandos que se ejecutan no afectan a otros. Todo esto se almacena en un archivo denominado "_Procfile _". Usaremos para nuestro proyecto una gama de productos que nos ayudarán en el despliegue, en concreto nosotros usaremos "Heroku Postgres" que es necesario para nuestra base de datos.
+
+Fases para el despliegue en Heroku:
+
+* Primero: mergeamos todas las ramas del proyecto en la rama "decide-part-zumeta" y, una vez registrados en la web, iniciaremos sesión en la plataforma y veremos los proyectos que tenemos desplegados.
+
+Si queremos desplegar la aplicación desde la web:
+
+* Segundo: creamos la nueva aplicación desde la web asociando nuestra cuenta de "GitHub" y seleccionamos el proyecto "decide-part-zumeta". Podemos usar una opción que permita esperar a que se hayan pasado todas las pruebas de integración continua, para nosotros las pruebas de "Travis".
+
+Si queremos desplegar la aplicación desde el terminal:
+
+* Segundo: usamos el comando "heroku create NOMBRE_APLICACION", donde "NOMBRE_APLICACION" es el nombre que queremos para la nueva aplicación.
+* Tercero: usamos el comando "heroku git:remote -a NOMBRE_APLICACION", donde "NOMBRE_APLICACION" es el nombre que hemos usado antes para crear nuestra aplicación
+* Cuarto: con estos comandos ya se ha creado nuestra aplicación y solo nos falta crear un archivo llamado "_Procfile_" en nuestro proyecto donde se definen varias partes importantes de nuestro proyecto.
+* Quinto: debemos modificar el archivo "settings.py" añadiendo la url de la aplicación en heroku.
+* Sexto: tenemos que añadir las dependencias con heroku en el archivo "requirements.txt".
+* Séptimo: usamos el comando "git push heroku master" para enviar el despliegue.
+* Octavo: para conectarnos a la app usamos el comando: "heroku run -a NOMBRE_APLICACION sh -c 'cd decide && python manage.py createsuperuser'".
 
 
-## Gestión de entregas
+### Gestión de entregas
 El equipo en su conjunto será el encargado de llevar las entregas al día, será el Project Manager el encargado de realizarlas a través de la Enseñanza virtual en las fechas que serán detalladas más abajo. Las entregas deben tener el avance que ha realizado el equipo para el proyecto junto con la documentación, que incluyen las actas de reuniones. Estos documentos vienen especificados en la "Wiki" del repositorio de "Github" llamado "decide-part-zumeta".
 
 [Enseñanza Virtual Universidad de Sevilla](https://ev.us.es/)
@@ -184,3 +207,5 @@ Se han de realizar cinco entregas detalladas a continuación:
 * Milestone dos (M2): la fecha es el 7 de enero de 2021. Este milestone es un seguimiento del trabajo realizado y este no debe estar completo pero si se debe haber desarrollado el ochenta por ciento del trabajo final de los incrementos. Con este seguimiento el equipo conocerá cuáles deben ser los cambios que deben realizar y las partes que deben mejorar de cara al entregable final. También el equipo sabrá si el avance es el adecuado o van retrasados.
 * Milestone tres (M3): la fecha es entre el 18 y el 29 de enero de 2021. Entre el 11 de enero hasta el 14 de enero, se realiza la defensa final del proyecto que debe estar terminado y desplegado en la nube, el día de la defensa será en un horario disponible del tutor asignado al proyecto. Cuando se entregue el proyecto no se podrá modificar nada hasta la defensa. Esta defensa consistirá en una prueba en la que el tutor podrá realizar cualquier preguntar sobre el sistema a la que los desarrolladores deben contestar de manera correcta. Todos los integrantes tendrán en su máquina el sistema funcionando y preparado para realizar cualquier tipo de prueba.
 * Milestone cuatro (M4): la fecha es el 5 de febrero de 2021. Es el día de la convocatoria oficial de febrero de la asignatura en la cual tienen lugar las mejoras del proyecto. Si no se superan los requisitos mínimos del desarrollo del proyecto en la entrega anterior o querer mejorarlo se realizan cambios en él para que los miembros del equipo entreguen un proyecto y, por lo tanto, un producto de mejor calidad que el que se entregó en el "Milestone tres".
+
+Usaremos la nomenclatura "vX.Y.Z", donde X, Y, Z son tres números que identifican la versión en la que se encuentra el proyecto.
