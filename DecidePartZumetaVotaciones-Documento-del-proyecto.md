@@ -43,6 +43,74 @@
 | Padilla Molina, Pedro | X | X | X  | X  |X |X  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
 
+##Descripción del sistema
+
+Decide es una aplicación construida sobre el framework Django basada en una serie de aplicaciones o “apps” que trabajan conjuntamente aunque con cierto grado de aislamiento, de tal forma que pueden ser configuradas por separado. 
+
+A continuación voy a listar estas aplicaciones, a la par que dar una descripción de cómo funcionan y de cómo se interrelacionan con las demás. 
+
+####-Censo 
+
+El censo es la parte del sistema en la que se establece qué personas pueden votar en las votaciones, y qué personas no. Esto puede sonar similar al papel de la autentificación, pero no es lo mismo. En la autentificación comprobamos que las personas tengan permisos para acceder a la página web, mientras que en el censo sólo comprobamos que estas personas puedan votar en las correspondientes votaciones que existen. 
+
+Estas personas mencionadas tienen que ser, una a una, añadidas al sistema mediante el correspondiente formulario, especificando el id de la votación en el que se quiera que puedan participar, junto al id de la persona que queremos registrar en el censo. El censo es uno de los tres subsistemas de los que se compone nuestro grupo “Decide-Part-zumeta" y por tanto, como parte de nuestro trabajo, hemos tenido que realizar incrementos en colaboración con ellos. Estos incrementos mencionados son listados al final de este apartado. 
+
+####-Votaciones 
+
+El subsistema de votaciones es la parte de decide en la que ha trabajado nuestro grupo. Siendo así, aunque yo describa ahora de forma superficial su funcionamiento, este funcionamiento habrá cambiado al finalizar los incrementos que hemos llevado a cabo durante nuestro trabajo en esta asignatura. 
+
+En un principio, en “votaciones” es donde se crean las votaciones, valga la redundancia. Estos son formularios que constan de un nombre, una descripción, una pregunta asociada (que por su parte, consta de una descripción y un número de opciones con las diferentes respuestas a esa pregunta y un número asociado a cada respuesta) y una dirección URL de auth, que son proporcionadas por el usuario. Las votaciones también cuentan con una fecha de inicio, una fecha de fin, un resultado del tally o “recuento” y un post-procesado de dicho recuento para el cual tiene el sistema que relacionarse con el subsistema del mismo nombre. Estos otros campos de las votaciones son asignados de forma automática por el sistema, o por la acción de los usuarios respecto a algunas partes del sistema. 
+
+####-Autenticación 
+
+Desde este subsistema se realiza la autentificación de los votantes. Esta es una parte fundamental de los subsistemas, y es muy importante que sea segura y sin errores, pues es importante asegurarnos de que los votantes tengan acceso al sistema y de que no se produzcan errores en el recuento, como por ejemplo en el caso de que los votantes votaran más de una vez ahí.  
+
+####-Post-procesado 
+
+Al igual que ocurría con el censo, esta es una parte de Decide de la que se encargan unos de los grupos que se integran con nosotros. Al terminar la votación, el subsistema de votaciones se relaciona con el subsistema de post procesado para que, en base al recuento anonimizado de las votaciones que recibe del subsistema de mixnet (en forma de dos cadenas de numeros muy largas etiquetadas como “a” y “b”), post procesado devuelva una visualización de los resultados entendible por el usuario.  El intercambio de información entre los diferentes subsistemas se realiza mediante lenguaje Json. Además de esto coma este subsistema también puede aplicar reglas, como es el caso de las de paridad. 
+
+####-Visualización de resultados/ visualizer 
+
+El propósito de este subsistema es el de ofrecer al usuario la correcta visualización de los resultados recogidos por post procesado. Es el caso, por ejemplo, de cuando ocurre un recuento de votos y se ha de mostrar al usuario el resultado de la votación. Esta visualización ocurre de diversas formas pues, aunque en el caso de las votaciones sea en formato HTML, este subsistema también puede proporcionar el resultado en diversos tipos de archivos. 
+
+####-Mixnet 
+
+En este subsistema, que también se relacionan con el de votación, se realiza un barajado y una posterior desencriptación de los datos encriptados de los votos. Al subsistema llegan dos números enteros larguísimos etiquetados con "a” y “b” como mencione anteriormente. Estos números son los datos encriptados de la votación y lo primero que se hace con ellos es barajarlos para que no se pueda saber qué usuario ha votado qué cosa. Una vez barajados, se desencriptan y posteriormente se hace el recuento, que es lo que finalmente se pasa a post-procesado para su manejo.  
+
+####-Cabina de votación 
+
+Es el subsistema de Decide encargado de mostrar a los usuarios votantes las votaciones que se están llevando a cabo, es decir, la interfaz de usuario a través de la cual el votante vota. Es una interfaz muy sencilla que simplemente muestra las preguntas y las respuestas para que el usuario elija con facilidad la opción que prefiera. 
+
+####-Store o almacenamiento  
+
+En esta parte son almacenados, de forma cifrada, los votos. Esto además nos da la informacion de qué personas han votado y quienes no, aunque no de qué ha votado cada una, pues en tal caso sería absurdo almacenar estos votos de forma cifrada. 
+
+Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el momento los siguientes incrementos, aunque esta lista se ampliará seguro con un par de incrementos más en los próximos días. Hay incrementos que estaban originalmente planteados y que finalmente no han podido ser llevados a cabo por diversos motivos, entre ellos el haberse encontrado obstáculos como la falta de comprensión de algunos apartados menores del programa o que dichos incrementos requiriesen finalmente realizar integraciones con otros subsistemas que no fueron escogidos por los otros equipos de nuestro grupo para centrarse ellos en esa parte del trabajo. 
+
+En todo caso, estos son los incrementos mencionados: 
+
+####-Incrementos
+ 
+* Predefinir fecha fin de una votación (Task 002): En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
+
+* Implementar votaciones de múltiples cuestiones (Task 003): En este incremento se busca la realización de un tipo de votaciones donde, en vez de haber una sola pregunta, pueda haber un numero indeterminado de ellas, de forma que una simple votación se convierta en una verdadera encuesta. 
+
+* Predefinir la fecha de inicio de la votación (Task 004): Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
+
+* Creación de URLS configurables para las votaciones(Task 005): En el programa original, a cada votación se le asigna de forma automática un identificador entero creciente, de forma que la primera votacion creada es la 1, la siguiente la 2, etcétera. En este incremento se busca que cada administrador pueda, en el momento de inicio de la votación 
+
+* Votación por preferencia(Task 006) 
+
+* Creación de rango de edad a la hora de crear votaciones (Task 007, conjunto al equipo de censo). El objetivo de este incremento es el de añadir al modelo de las votaciones un campo en el que el usuario pueda introducir un rango de edad, que es una funcionalidad que nos había pedido el equipo de censo. 
+
+* Votaciones por ordenación del admin (Task 008) 
+
+* Creación de candidatos para la implementación de otras funciones de los otros grupos (Task 009) 
+
+* Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion mas corta qué consta de una descripcion obligatoria y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
+
+* Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
+
 ## Visión global del proceso de desarrollo
 
 Antes de empezar el proyecto tuvimos que crear dos grupos de la aplicación “WhatsApp” para la comunicación de los diferentes miembros que formamos el proyecto. El primer grupo era para discutir y comunicarse entre los diferentes equipos que constituían el proyecto, por lo que en este grupo estaban todos los integrantes de todos los equipos. Mientras que, en el segundo grupo sólo estaban los integrantes de nuestro equipo (decide-part-zumeta-votaciones) donde principalmente se debatían los problemas surgidos en el transcurso o se planificaba las diferentes fechas para realizar reuniones y revisiones.
@@ -107,7 +175,7 @@ Cuando tengamos el entorno configurado necesitaremos la base de datos, para ello
 Finalmente con todo listo hacemos la migración para preparar la base datos, para ellos vamos a la carpeta decide y ejecutamos `./manage.py migrate` y  lanzamos el proyecto con `./manage.py runserver`.
 
 ## **Gestión de incidencias**
-Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
+Para la gestión de incidencias distinguimos entre dos apartados: incidencias internas (las de nuestro equipo de trabajo) e incidencias externas (las que afectan a otros subsistemas). Para ambos tipos de incidencias usaremos el tablero de Zenhub que es especialmente útil y representativo para saber si ha ocurrido algún problema con las tareas repartidas. En este tablero añadimos las tareas tanto de documentación como de programación. También, como se ha dicho anteriormente, contamos con dos grupos de WhatsApp: uno general para todos los subgrupos y uno específico para las votaciones y, como tambien se dijo, con un servidor de Discord con varios canales: un canal de texto y voz general y canales de voces y texto específicos para cada subgrupo. Ambas herramientas las usaremos para notificar las incidencias que vayamos encontrando y solucionando a lo largo del proyecto como viene definido en los procesos de los siguientes apartados.
 
 [Zenhub](https://github.com/marcascal2/decide-part-zumeta#workspaces/egc-team-5fe47760151ba8000e4fe367/board?repos=323886598)
 
@@ -168,7 +236,7 @@ El equipo decide-part-zumeta decidió en consensos realizar un repositorio comú
 Una vez todos los equipos terminen sus tareas, se mergeará todo el código a las ramas principales de cada equipo y se comprobará que no aparentan fallos. Desde cada rama, se mergeará a la rama develop previa subida a la rama master como código final. En caso de necesitar arreglar algún fallo, se creará una rama para cada bug encontrado que presente una magnitud elevada, dejando a cada equipo su manejo y control.
 
 ### **Gestión interna**
-En cuanto al equipo de Votaciones en cuestión, se trabará utilizando en la medida de lo posible _pair programming_, es decir, programación en parejas. Se ha utilizado una metodología de nombramiento de ramas que sigue la siguiente estructura:
+En cuanto al equipo de Votaciones en cuestión, se trabajará utilizando en la medida de lo posible _pair programming_, es decir, programación en parejas. Se ha utilizado una metodología de nombramiento de ramas que sigue la siguiente estructura:
 * task/XXX/personasimplicadas.
 
 Siendo _XXX _el número de la tarea, y _personasimplicadas_ las iniciales de las personas que realizarán dichas tareas. El nombre de la rama debe coincidir con las issues creadas para un mejor control y conocimiento sobre qué se esta realizando en dicha rama. 
@@ -244,6 +312,11 @@ Se han de realizar cinco entregas detalladas a continuación:
 * Milestone cuatro (M4): la fecha es el 5 de febrero de 2021. Es el día de la convocatoria oficial de febrero de la asignatura en la cual tienen lugar las mejoras del proyecto. Si no se superan los requisitos mínimos del desarrollo del proyecto en la entrega anterior o querer mejorarlo se realizan cambios en él para que los miembros del equipo entreguen un proyecto y, por lo tanto, un producto de mejor calidad que el que se entregó en el "Milestone tres".
 
 Usaremos la nomenclatura "vX.Y.Z" en GitHub, donde X, Y, Z son tres números que identifican la versión en la que se encuentra el proyecto.
+
+###Conclusiones y trabajo futuro
+Como conclusión final, creemos que nuestro equipo ha trabajado bien desde un primer momento, obviando puntuales baches, y que siempre se ha complementado bien con los otros subsistemas del grupo. Aun así, han surgido problemas por el camino, como es el caso de algunos incrementos que hemos intentado desarrollar y que no han sido posibles de hacer porque más tarde hemos visto que los subsistemas con los que deberíamos trabajar no estaban en manos de nuestros compañeros. O también el caso de algunos compañeros que han encontrado una mayor dificultad inicial para meterse en el proyecto, lo cual ha acabado acarreando problemas extra a los demás. Respecto a los incrementos qué hemos tenido problemas de desarrollar, creemos que en la wiki, en la sección de posibles ideas, debería especificarse mejor con qué subsistemas se relacionan estas ideas, pues es difícil verlo en un primer momento cuando no se ha tenido anteriormente experiencia con el código. También creemos que se debería explicar mejor en qué consisten las distintas partes del código pues, aunque nuestro trabajo en otras asignaturas (como diseño y pruebas) ya nos dé un cierto grado de habilidad para comprender este tipo de frameworks desde cero, resulta costoso en tiempo tener que estar prácticamente realizando ingeniería inversa para comprender partes menores del código. 
+
+En cuanto trabajo futuro, aún existen varios incrementos por finalizar, y no sabemos cuáles de estos tendremos tiempo de terminar antes de la entrega final del trabajo. Muchas de estas tareas podrían acabar siendo un trabajo futuro a realizar por parte de nuestros compañeros. Sí que sabemos que secciones como la cabina de votación o el visualizador necesitarían de más trabajo para mostrar adecuadamente al usuario algunas de las nuevas características que hemos añadido. Sin embargo, creemos que para el caso concreto del módulo de votaciones podría ser complicado pensar que más incrementos hacer, pues ya nosotros mismos hemos tenido problemas para pensar en algunos de los nuevos incrementos. 
 
 ## Gestión de la construcción e integración continua
 
