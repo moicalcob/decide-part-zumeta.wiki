@@ -31,11 +31,6 @@
 * Cierre del acta a las 12:00.
 
 ## Reunión del día 31/12/2020 a las 12:00.
-Reunión de Jose Delgado Serrano, Antonio Fernández Manzano con grupo postprocesado para finalización de la tarea con integración.
-El grupo de postprocesado indicó a ambos miembros la necesidad de modificar la tarea previamente finalizada con la adicción de un nuevo atributo y la modificación del método do_postproc. Postprocesado creó las incidencias correspondientes y se comenzará a realizar su modificación.
-La reunión termina a las 12:30 con la conformidad de ambos grupos.
-
-## Reunión del día 31/12/2020 a las 12:00.
 * Asistentes: Jose Delgado Serrano, Antonio Fernández Manzano y grupo postprocesado.
 * Resumen:  Reunión con subgrupo de postprocesado para finalización de la tarea con integración. El grupo de postprocesado indicó a ambos miembros la necesidad de modificar la tarea previamente finalizada con la adicción de un nuevo atributo y la modificación del método do_postproc. Postprocesado creó las incidencias correspondientes y se comenzará a realizar su modificación.
 * Cierre del acta a las 12:30.
