@@ -9,7 +9,7 @@
 * [Reunión del día 04/01/2021](#reunión-del-día-04012021-a-las-1630)
 
 
-### Miembros del grupo
+# Miembros del grupo
 * [Delgado Serrano, Jose](https://github.com/Josdelser)
 * [Fernández Manzano, Antonio](https://github.com/antferman3)
 * [Hu, Chao](https://github.com/)
