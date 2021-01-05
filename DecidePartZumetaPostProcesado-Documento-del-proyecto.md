@@ -23,7 +23,7 @@ Cuando uno de los miembros ha terminado una jornada de trabajo hace un commit a 
 
 Una vez están realizadas las tareas se cierran las issues y se mueven en a la columna de 'hecho'. Después, se mergea lo desarrollado a la rama decide-part-zumeta-postproc, solucionando los conflictos. Por último se hace la integración con otras funcionalidades si fuera necesario.
 
-En el caso expuesto era necesario integrar el algoritmo d'hondt con la ley de paridad y con la asignación de escaños sin paridad. TODO:( La primera integración fue llevada acabo en la rama postproc-feature/paridad, ya que necesitabamos el algoritmo d'hondt para testear la ley de paridad. Y en cuanto a la otra fue hecha en la rama postproc-principal.)
+En el caso expuesto era necesario integrar el algoritmo d'hondt con la ley de paridad y con la asignación de escaños sin paridad. TODO:( Explicación de si como sera la integracion en caso de haberla)
 
 Una vez hecho esto ya tenemos completado el nuevo incremento funcional de la ley d'hondt.
 
