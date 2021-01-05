@@ -35,6 +35,11 @@ Reunión de Jose Delgado Serrano, Antonio Fernández Manzano con grupo postproce
 El grupo de postprocesado indicó a ambos miembros la necesidad de modificar la tarea previamente finalizada con la adicción de un nuevo atributo y la modificación del método do_postproc. Postprocesado creó las incidencias correspondientes y se comenzará a realizar su modificación.
 La reunión termina a las 12:30 con la conformidad de ambos grupos.
 
+## Reunión del día 31/12/2020 a las 12:00.
+* Asistentes: Jose Delgado Serrano, Antonio Fernández Manzano y grupo postprocesado.
+* Resumen:  Reunión con subgrupo de postprocesado para finalización de la tarea con integración. El grupo de postprocesado indicó a ambos miembros la necesidad de modificar la tarea previamente finalizada con la adicción de un nuevo atributo y la modificación del método do_postproc. Postprocesado creó las incidencias correspondientes y se comenzará a realizar su modificación.
+* Cierre del acta a las 12:30.
+
 ## Reunión del día 04/01/2021 a las 16:30.
 * Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
 * Resumen: Reunión realizada para controlar los trabajos de documentación.
@@ -48,7 +53,7 @@ La reunión termina a las 12:30 con la conformidad de ambos grupos.
 * Pedro explica que intentó hacer una nueva integración con el grupo de postprocesado pero que le rechazaron porque quieren integrar con censo ya que tienen actualmente una implementación con el grupo de votaciones.
 Se acuerda en hacer una reunión el día 5 de Enero para hacer merge de los trabajos en una misma rama. Se insiste en que los miembros con los trabajos atrasados se den prisa.
 
-* Cierre del acta a las 17:50.
+* Conclusión: 
+Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes.
 
-### Conclusión: 
-Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes. 
+* Cierre del acta a las 17:50. 
