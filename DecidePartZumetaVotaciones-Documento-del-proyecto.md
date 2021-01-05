@@ -1,3 +1,8 @@
+##Indice
+*[¿Quienes somos?](#decide-part-zumeta-votaciones)
+*[Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
+*[
+
 # Decide-part-zumeta-Votaciones
 
     grupo 2 
@@ -14,7 +19,7 @@
     Padilla Molina, Pedro
     Rodríguez Vidosa, Luis
 
-**### Enlaces de interés:**
+### ** Enlaces de interés:**
     sistema desplegado
 
 ##  **Resumen ejecutivo** 
