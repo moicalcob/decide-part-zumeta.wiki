@@ -226,6 +226,14 @@ Un ejemplo de una "Issue" creada para una incidencia, en este caso una incidenci
 
 [Ejemplo issue incidencia](https://github.com/marcascal2/decide-part-zumeta/issues/67)
 
+Para resolver dichas incidencias, las personas encargadas deben crearse una rama partiendo de la rama donde esta el fallo. El formato para el nombre de la rama es:
+
+incidencia/#XX/NombrePersonas
+
+donde, "#XX" es el código de Zenhub para la "Issue" creada para la incidencia y "NombrePersonas" es el nombre de la/s persona/s encargadas de resolver la incidencia.
+
+Si esta/s persona/s desean resolver varias incidencias en una misma rama, deben encadenar los códigos de Zenhub de la forma: "#XX#YY".
+
 ##  **Gestión del código fuente** 
 
 ### **Gestión global**
