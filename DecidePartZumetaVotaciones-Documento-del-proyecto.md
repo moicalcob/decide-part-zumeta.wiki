@@ -12,6 +12,7 @@
 * [Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
 * [Enlaces de interés](#enlaces-de-interés)
 * [Resumen-ejecutivo](#resumen-ejecutivo)
+* [Descripcion del sistema](#descripcion-del-sistema)
 * [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
 * [Entorno de desarollo](#entorno-de-desarollo)
 * [Gestión de incidencias](#gestión-de-incidencias)
@@ -43,53 +44,53 @@
 | Padilla Molina, Pedro | X | X | X  | X  |X |X  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
 
-##Descripción del sistema
+## Descripción del sistema
 
 Decide es una aplicación construida sobre el framework Django basada en una serie de aplicaciones o “apps” que trabajan conjuntamente aunque con cierto grado de aislamiento, de tal forma que pueden ser configuradas por separado. 
 
 A continuación voy a listar estas aplicaciones, a la par que dar una descripción de cómo funcionan y de cómo se interrelacionan con las demás. 
 
-####-Censo 
+#### -Censo 
 
 El censo es la parte del sistema en la que se establece qué personas pueden votar en las votaciones, y qué personas no. Esto puede sonar similar al papel de la autentificación, pero no es lo mismo. En la autentificación comprobamos que las personas tengan permisos para acceder a la página web, mientras que en el censo sólo comprobamos que estas personas puedan votar en las correspondientes votaciones que existen. 
 
 Estas personas mencionadas tienen que ser, una a una, añadidas al sistema mediante el correspondiente formulario, especificando el id de la votación en el que se quiera que puedan participar, junto al id de la persona que queremos registrar en el censo. El censo es uno de los tres subsistemas de los que se compone nuestro grupo “Decide-Part-zumeta" y por tanto, como parte de nuestro trabajo, hemos tenido que realizar incrementos en colaboración con ellos. Estos incrementos mencionados son listados al final de este apartado. 
 
-####-Votaciones 
+#### -Votaciones 
 
 El subsistema de votaciones es la parte de decide en la que ha trabajado nuestro grupo. Siendo así, aunque yo describa ahora de forma superficial su funcionamiento, este funcionamiento habrá cambiado al finalizar los incrementos que hemos llevado a cabo durante nuestro trabajo en esta asignatura. 
 
 En un principio, en “votaciones” es donde se crean las votaciones, valga la redundancia. Estos son formularios que constan de un nombre, una descripción, una pregunta asociada (que por su parte, consta de una descripción y un número de opciones con las diferentes respuestas a esa pregunta y un número asociado a cada respuesta) y una dirección URL de auth, que son proporcionadas por el usuario. Las votaciones también cuentan con una fecha de inicio, una fecha de fin, un resultado del tally o “recuento” y un post-procesado de dicho recuento para el cual tiene el sistema que relacionarse con el subsistema del mismo nombre. Estos otros campos de las votaciones son asignados de forma automática por el sistema, o por la acción de los usuarios respecto a algunas partes del sistema. 
 
-####-Autenticación 
+#### -Autenticación 
 
 Desde este subsistema se realiza la autentificación de los votantes. Esta es una parte fundamental de los subsistemas, y es muy importante que sea segura y sin errores, pues es importante asegurarnos de que los votantes tengan acceso al sistema y de que no se produzcan errores en el recuento, como por ejemplo en el caso de que los votantes votaran más de una vez ahí.  
 
-####-Post-procesado 
+#### -Post-procesado 
 
 Al igual que ocurría con el censo, esta es una parte de Decide de la que se encargan unos de los grupos que se integran con nosotros. Al terminar la votación, el subsistema de votaciones se relaciona con el subsistema de post procesado para que, en base al recuento anonimizado de las votaciones que recibe del subsistema de mixnet (en forma de dos cadenas de numeros muy largas etiquetadas como “a” y “b”), post procesado devuelva una visualización de los resultados entendible por el usuario.  El intercambio de información entre los diferentes subsistemas se realiza mediante lenguaje Json. Además de esto coma este subsistema también puede aplicar reglas, como es el caso de las de paridad. 
 
-####-Visualización de resultados/ visualizer 
+#### -Visualización de resultados/ visualizer 
 
 El propósito de este subsistema es el de ofrecer al usuario la correcta visualización de los resultados recogidos por post procesado. Es el caso, por ejemplo, de cuando ocurre un recuento de votos y se ha de mostrar al usuario el resultado de la votación. Esta visualización ocurre de diversas formas pues, aunque en el caso de las votaciones sea en formato HTML, este subsistema también puede proporcionar el resultado en diversos tipos de archivos. 
 
-####-Mixnet 
+#### -Mixnet 
 
 En este subsistema, que también se relacionan con el de votación, se realiza un barajado y una posterior desencriptación de los datos encriptados de los votos. Al subsistema llegan dos números enteros larguísimos etiquetados con "a” y “b” como mencione anteriormente. Estos números son los datos encriptados de la votación y lo primero que se hace con ellos es barajarlos para que no se pueda saber qué usuario ha votado qué cosa. Una vez barajados, se desencriptan y posteriormente se hace el recuento, que es lo que finalmente se pasa a post-procesado para su manejo.  
 
-####-Cabina de votación 
+#### -Cabina de votación 
 
 Es el subsistema de Decide encargado de mostrar a los usuarios votantes las votaciones que se están llevando a cabo, es decir, la interfaz de usuario a través de la cual el votante vota. Es una interfaz muy sencilla que simplemente muestra las preguntas y las respuestas para que el usuario elija con facilidad la opción que prefiera. 
 
-####-Store o almacenamiento  
+#### -Store o almacenamiento  
 
 En esta parte son almacenados, de forma cifrada, los votos. Esto además nos da la informacion de qué personas han votado y quienes no, aunque no de qué ha votado cada una, pues en tal caso sería absurdo almacenar estos votos de forma cifrada. 
+
+#### -Incrementos
 
 Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el momento los siguientes incrementos, aunque esta lista se ampliará seguro con un par de incrementos más en los próximos días. Hay incrementos que estaban originalmente planteados y que finalmente no han podido ser llevados a cabo por diversos motivos, entre ellos el haberse encontrado obstáculos como la falta de comprensión de algunos apartados menores del programa o que dichos incrementos requiriesen finalmente realizar integraciones con otros subsistemas que no fueron escogidos por los otros equipos de nuestro grupo para centrarse ellos en esa parte del trabajo. 
 
 En todo caso, estos son los incrementos mencionados: 
-
-####-Incrementos
  
 * Predefinir fecha fin de una votación (Task 002): En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
 
