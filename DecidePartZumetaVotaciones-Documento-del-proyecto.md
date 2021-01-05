@@ -1,7 +1,14 @@
 
 
+
+# Decide-part-zumeta-Votaciones
+
+    grupo 2 
+    Curso escolar: 2020/2021
+    Asignatura: Evolución y gestión de la configuración
+    Milestone en el que se entrega la documentación: M3/M4
+
 ## Indice
-* [¿Quienes somos?](#decide-part-zumeta-votaciones)
 * [Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
 * [Enlaces de interés](#enlaces-de-interés)
 * [Resumen-ejecutivo](#resumen-ejecutivo)
@@ -11,12 +18,6 @@
 * [Gestión del código fuente](#gestión-del-código-fuente)
 * [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
 * [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
-# Decide-part-zumeta-Votaciones
-
-    grupo 2 
-    Curso escolar: 2020/2021
-    Asignatura: Evolución y gestión de la configuración
-    Milestone en el que se entrega la documentación: M3/M4
 
 ##  Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
 
