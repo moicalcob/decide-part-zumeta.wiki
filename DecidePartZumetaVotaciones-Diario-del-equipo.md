@@ -19,6 +19,7 @@ Durante el desarrollo de la reunión se crearon las tareas conjuntas en zenhub y
 Se cerró actar a las 12:00.
 
 ###Conclusión:
+
 Sin nada a destacar
 
 
