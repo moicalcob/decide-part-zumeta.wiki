@@ -19,7 +19,7 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
 * Resumen: Discusión sobre lo aumentos a realizar sobre decide y gestión de cargos del equipo.
 * Conclusiones:
   * Acuerdo 01-01: Redacción del acuerdo de la estructura de organización del equipo. Se acuerdan los diferentes cargos aprobados dentro del equipo, que constarán de un Project Manager, un Secretario y un Coordinador de Reuniones.
-  * Acuerdo 01-02: Tras una szesión de "Brainstorming" dejamos constancia de que los aumentos a realizar por el grupo son:
+  * Acuerdo 01-02: Tras una sesión de "Brainstorming" dejamos constancia de que los aumentos a realizar por el grupo son:
     * La ley de D'hondt .
     * Simple mediante porcentaje de votos.
     * Paridad.
