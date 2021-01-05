@@ -12,7 +12,7 @@
 * [Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
 * [Enlaces de interés](#enlaces-de-interés)
 * [Resumen-ejecutivo](#resumen-ejecutivo)
-* [Descripcion del sistema](#descripcion-del-sistema)
+* [Descripción del sistema](#descripción-del-sistema)
 * [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
 * [Entorno de desarollo](#entorno-de-desarollo)
 * [Gestión de incidencias](#gestión-de-incidencias)
@@ -44,7 +44,7 @@
 | Padilla Molina, Pedro | X | X | X  | X  |X |X  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
 
-## Descripción del sistema
+## **Descripción del sistema**
 
 Decide es una aplicación construida sobre el framework Django basada en una serie de aplicaciones o “apps” que trabajan conjuntamente aunque con cierto grado de aislamiento, de tal forma que pueden ser configuradas por separado. 
 
@@ -86,7 +86,7 @@ Es el subsistema de Decide encargado de mostrar a los usuarios votantes las vota
 
 En esta parte son almacenados, de forma cifrada, los votos. Esto además nos da la informacion de qué personas han votado y quienes no, aunque no de qué ha votado cada una, pues en tal caso sería absurdo almacenar estos votos de forma cifrada. 
 
-#### -Incrementos
+### Incrementos
 
 Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el momento los siguientes incrementos, aunque esta lista se ampliará seguro con un par de incrementos más en los próximos días. Hay incrementos que estaban originalmente planteados y que finalmente no han podido ser llevados a cabo por diversos motivos, entre ellos el haberse encontrado obstáculos como la falta de comprensión de algunos apartados menores del programa o que dichos incrementos requiriesen finalmente realizar integraciones con otros subsistemas que no fueron escogidos por los otros equipos de nuestro grupo para centrarse ellos en esa parte del trabajo. 
 
