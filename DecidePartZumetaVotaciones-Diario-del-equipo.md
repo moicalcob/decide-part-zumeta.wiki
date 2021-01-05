@@ -14,13 +14,9 @@
 
 
 ## Reunión del día 24/12/2020 a las 11:00.
-Reunión de los miembros Antonio Fernández Manzano y Luis Rodríguez Vidosa para acordar trabajos en conjunto como pareja.
-Durante el desarrollo de la reunión se crearon las tareas conjuntas en zenhub y se añadieron los millestones del grupo.
-Se cerró actar a las 12:00.
-
-###Conclusión:
-
-Sin nada a destacar
+* Asistentes: Antonio Fernández Manzano y Luis Rodríguez Vidosa 
+* Resumen: Se citaron para la creación de los trabajos en pareja. Durante el desarrollo de la reunión se crearon las tareas conjuntas en zenhub y se añadieron los millestones del equipo.
+* Cierre del acta: 12:00.
 
 
 ## Reunión del día 27/12/2020 a las 17:00.
