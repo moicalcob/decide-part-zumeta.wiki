@@ -1,8 +1,21 @@
+ _   _       _             _                       
+| | | |     | |           (_)                      
+| | | | ___ | |_ __ _  ___ _  ___  _ __   ___  ___ 
+| | | |/ _ \| __/ _` |/ __| |/ _ \| '_ \ / _ \/ __|
+\ \_/ / (_) | || (_| | (__| | (_) | | | |  __/\__ \
+ \___/ \___/ \__\__,_|\___|_|\___/|_| |_|\___||___/
+
 ## Indice
 * [¿Quienes somos?](#decide-part-zumeta-votaciones)
 * [Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
-* [Enlaces de interés](#-enlaces-de-interés)
-
+* [Enlaces de interés](#enlaces-de-interés)
+* [Resumen-ejecutivo](#resumen-ejecutivo)
+* [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
+* [Entorno de desarollo](#entorno-de-desarollo)
+* [Gestión de incidencias](#gestión-de-incidencias)
+* [Gestión del código fuente](#gestión-del-código-fuente)
+* [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
+* [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
 # Decide-part-zumeta-Votaciones
 
     grupo 2 
