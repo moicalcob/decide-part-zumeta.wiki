@@ -1,5 +1,12 @@
 # Decide-Part-Zumeta-Votaciones
 
+## Indice
+* Miembros del grupo.
+* [Reunión del día 24/12/2020](#reunión-del-día-04012021-a-las-1630)
+* Reunión del día 27/12/2020.
+* Reunión del día 31/12/2020.
+* Reunión del día 31/12/2020.
+* Reunión del día 04/01/2021.
 
 
 ### Miembros del grupo
