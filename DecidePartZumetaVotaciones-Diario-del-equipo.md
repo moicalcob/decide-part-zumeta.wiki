@@ -59,3 +59,10 @@ Se acuerda en hacer una reunión el día 5 de Enero para hacer merge de los trab
 Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben trabajar aún en sus partes.
 
 * Cierre del acta a las 17:50. 
+
+
+
+## Reunión del día 05/01/2021 a las 19:00.
+* Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
+* Resumen: Reunión realizada para mergear todas las ramas, comprobar su funcionamiento conjunto y arreglar cualquier conflicto que pudieran tener a la par que comprobar que pasen los test de Travis. Una vez todas las ramas estaban mergeadas se comprobó que funcionaban correctamente. Corrección de errores y creación de _. Los últimos minutos se ayudó a Luis a pasar los test de Travis.
+* Cierre del acta a las 21:40
