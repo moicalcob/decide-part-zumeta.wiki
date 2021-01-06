@@ -172,10 +172,10 @@ En cuanto a las herramientas usadas para la subida del código ha variado según
 
 * Hemos trabajado todos los grupos en un solo repositorio lo que ha ocasionado tanto ventajas como desventajas:
 ### Ventajas
-    - Mayor comodidad a la hora de juntar los diferentes módulos una vez que las integraciones estén terminadas.
-    - Evitamos problemas a la hora de integrarnos al usar un solo repositorio en lugar de Forks.
+- Mayor comodidad a la hora de juntar los diferentes módulos una vez que las integraciones estén terminadas.
+- Evitamos problemas a la hora de integrarnos al usar un solo repositorio en lugar de Forks.
 ### Desventajas
-    - Una mala organización o un mal mergeo puede ocasionar problemas en el funcionamiento del proyecto y afectar a todos los grupos.
+- Una mala organización o un mal mergeo puede ocasionar problemas en el funcionamiento del proyecto y afectar a todos los grupos.
 
 * Al trabajar con un software que no conocíamos, hemos tardado mucha cantidad de tiempo en entender todas sus funcionalidades para, una vez entendido en su totalidad cada una de los módulos que contiene este proyecto, poder plantear nuevas funcionalidades dependiendo del módulo elegido para modificar por cada grupo.
 
