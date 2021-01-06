@@ -169,7 +169,14 @@ En cuanto a las herramientas usadas para la subida del código ha variado según
 
 ## Algunas de las conclusiones que hemos obtenido tras finalizar el proyecto han sido:
 * Participar en un proyecto de unas dimensiones más grandes de lo que estamos acostumbrados a lo largo de la carrera, hemos usado tecnologías y herramientas nuevas para la mayoría de los integrantes de los diferentes grupos. Lo que más importancia ha tenido en este tipo de proyecto ha sido la organización entre grupos, ya que gestionar a tantas personas toma su tiempo y tiene su dificultad. 
+
 * Hemos trabajado todos los grupos en un solo repositorio lo que ha ocasionado tanto ventajas como desventajas:
 ### Ventajas
 * Mayor comodidad a la hora de juntar los diferentes módulos una vez que las integraciones estén terminadas.
 * Evitamos problemas a la hora de integrarnos al usar un solo repositorio en lugar de Forks.
+### Desventajas
+* Una mala organización o un mal mergeo puede ocasionar problemas en el funcionamiento del proyecto y afectar a todos los grupos.
+
+* Al trabajar con un software que no conocíamos, hemos tardado mucha cantidad de tiempo en entender todas sus funcionalidades para, una vez entendido en su totalidad cada una de los módulos que contiene este proyecto, poder plantear nuevas funcionalidades dependiendo del módulo elegido para modificar por cada grupo.
+
+* Al ir realizando este proyecto nos hemos dado cuenta de la importancia que tiene tener una buena comunicación entre los diferentes grupos implicados dado que es necesario mantener el contacto para saber como va cada grupo, si va teniendo dificultades o conflictos en su integración y para saber que modificaciones combinando nuestros módulos se pueden hacer. Además, al ser tantas personas en el proyecto, todo el sistema de incidencias y bugs se notifican más al rápido ya que somos más personas revisando el mismo sistema siendo esto una gran ventaja.
