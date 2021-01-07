@@ -234,6 +234,8 @@ donde, "#XX" es el código de Zenhub para la "Issue" creada para la incidencia y
 
 Si esta/s persona/s desean resolver varias incidencias en una misma rama, deben encadenar los códigos de Zenhub de la forma: "#XX#YY".
 
+Las incidencias que se detecten en una rama "task" podrán ser resueltas sin crear otras ramas, si la/s persona/s encargadas de la tarea son los especificados en  NOMBRES: "task/XXX/NOMBRES" sin necesidad de crear una rama a parte. Deben crear la "Issue" en Zenhub obligatoriamente.
+
 ##  **Gestión del código fuente** 
 
 ### **Gestión global**
