@@ -158,7 +158,7 @@ Una vez hecho todo esto correctamente, podremos usa el comando _git merge_ a nue
 
 En cuanto a la gestión del código fuente, hay ciertas partes que han sido acordadas por todo el grupo completo, entre los 3 módulos que se van a integrar, como las distintas funcionalidades que se van a incluir y el formato de los commits que es global para todos cuya estructura es la siguiente:
 ```
-(Tipo de cambio) Un encabezado`
+(Tipo de cambio) Un encabezado
 Cuerpo del commit
 ```
 
