@@ -78,8 +78,8 @@ Podríamos clasificar las incidencias en internas y externas.
 ## Forma de gestionar incidencias internas
 Las incidencias internas son las ocurridas dentro de nuestro equipo de desarrollo acometidas por las personas que lo conformamos. Dado el caso de que un miembro del equipo encuentre un problema en el código fuente de nuestro subsistema este seguirá el siguiente proceso para gestionar esa incidencia de forma segura y eficiente:
 1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema esta incidencia se cataloga como interna, por lo tanto:
-i. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
-ii. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad. Pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código.
+     * 1.1. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
+     * 1.2. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad. Pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código.
 
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
