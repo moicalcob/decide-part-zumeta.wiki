@@ -70,6 +70,56 @@ Como hemos especificado anteriormente, el primer paso consiste en estipular la t
 
 Una vez se ha conseguido todo esto, se realiza una ‘pull request’ de la rama correspondiente a la rama develop, después del push necesario. Esta pull es revisada por una pareja ajena a la implementación en cuestión, que pueda aportar un análisis objetivo del trabajo completado por los compañeros del grupo, asegurando, por tanto, que todo está correcto y se puede unir confiando en el código. Tras esto, se realiza el merge de la rama que corresponde a la issue en la rama que pertenece al trabajo del grupo respectivo. Todo este proceso conlleva que los responsables de esta tarea muevan en el tablero la issue entre las correspondientes columnas, que son To do, In progress, Review y Done, atendiendo al estado en el que se encuentre en cada momento. Solo una vez que la tarea es revisada y unida, se cierra y se mueve automáticamente a la columna Done.
 
+#Entorno de desarrollo 
+
+Con el fin de facilitar al máximo el proceso de desarrollo de los diferentes incrementos funcionales del subsistema de censo, el equipo de trabajo ha intentado utilizar en su totalidad el mismo entorno de desarrollo. Esto facilita el seguimiento de los errores que puedan aparecer durante el proceso de desarrollo, y garantiza que los incrementos desarrollados no sufran cambios en cuanto al despliegue del subsistema. 
+
+Todo el equipo de trabajo ha utilizado la última versión estable del sistema operativo Ubuntu durante el desarrollo del proyecto. Esta ha sido instalada de forma nativa en todos los equipos de desarrollo, y se ha prescindido en todo momento de herramientas de virtualización como pueden ser el caso de VirtualBox o WSL. La versión utilizada de Ubuntu ha sido la 20.04. 
+
+En cuanto al software de escritorio utilizado para el desarrollo del proyecto, comentaremos las herramientas utilizadas dependiendo del uso de las mismas. 
+
+### Editores de texto 
+
+La mayoría del equipo ha hecho uso de Visual Studio Code para desarrollar el código de los incrementos de la parte de censo. Este editor es muy configurable, aunque no se considera un IDE debido a que puede utilizarse para desarrollar casi cualquier lenguaje del mercado. En nuestro caso, hemos hecho uso del mismo instalando las siguientes extensiones: 
+
+Django: proporciona autocompletado a la hora de desarrollar el código de este framework. 
+
+Docker: permite gestionar los contenedores de docker. 
+
+Python y Python for VSCode: autocompletado y ayuda en la sintáxis al desarrollar código en Python. 
+
+Además, a la hora de debuguear el código de la aplicación acordamos utilizar PyCharm, ya que permite realizar el debugging de una forma más sencilla, y cuenta con una interfaz bastante clara para llevar a cabo esta tarea. 
+
+### Control de versiones 
+
+Para llevar a cabo el control de versiones del desarrollo de nuestro subsistema, hemos utilizado Git. Este software de control de versiones está considerado un estándar dentro de la industria del desarrollo de software, y facilita la integración de las diferentes versiones de código desarrolladas. Para el almacenamiento del código se ha empleado un repositorio en GitHub. 
+
+### Navegador web 
+
+El equipo de desarrollo ha hecho uso de las últimas versiones estables de Google Chrome y de Mozilla Firefox. 
+
+### Base de datos 
+
+Decide hace uso de PostgreSQL, y el equipo de desarrollo ha utilizado la versión 10.15 de esta conocida base de datos para desarrollar los incrementos funcionales de este sistema. 
+
+### Despliegue 
+
+A la hora de desplegar el sistema, el equipo de trabajo ha utilizado diferentes herramientas para asegurar el correcto funcionamiento del mismo. En primer lugar, se ha hecho uso de la herramienta Docker para asegurar el correcto funcionamiento del sistema antes de realizar el despliegue. Travis CI ha ayudado a detectar errores antes del despliegue de nuevas versiones, y Heroku ha alojado los servidores en los cuales nuestro sistema se ha desplegado. 
+
+## Proceso de instalación del entorno de desarrollo 
+
+Ahora que conocemos las diferentes herramientas que han sido utilizadas para desarrollar Decide, procederemos a detallar el proceso de instalación de las mismas para poder preparar el entorno de desarrollo. 
+
+En primer lugar, partiremos de un sistema operativo Ubuntu limpio, aunque no debería haber problema a la hora de seguir los pasos en otro sistema operativo. Las primeras herramientas que nos aseguraremos de instalar serán Visual Studio Code, un navegador web, PostgreSQL y Git. 
+
+Tras instalar estas herramientas, se tendrá que clonar el repositorio de GitHub, además de crear un usuario con acceso a una base de datos que también crearemos en PostgreSQL. Este usuario deberá estar registrado en el archivo local_settings.py que se creará en la carpeta decide copiando el archivo local_settings.example.py. Además, tendremos que especificar la contraseña para que este usuario tenga acceso a la base de datos, y tendremos que cambiar las URLs de los subsistemas para poder acceder a ellos desde nuestro entorno local. 
+
+Cuando completemos estos pasos, procederemos a crear un entorno virtual de python, en el que instalaremos los requisitos especificados en el archivo requirements.txt. Estos requisitos serán imprescindibles para el correcto funcionamiento del sistema, y se pueden instalar de manera automática a través del siguiente comando: pip install –r requirements.txt 
+
+Tras instalar los requisitos, navegaremos hasta la carpeta decide y aplicaremos las migraciones sobre la base de datos. Para realizar este paso tendremos que introducir el siguiente comando: ./manage.py migrate, y a continuación crearemos un usuario para acceder al panel de administrador de decide: ./manage.py createsuperuser. 
+
+Esto debería ser suficiente para proceder a desarrollar nuevas funcionalidades para decide. Para correr el sistema basta con introducir el siguiente comando: ./manage.py runserver 
+
 # Gestión de la construcción e integración continua
 En esta sección se va a tratar las herramientas utilizadas para llevar a cabo la construcción y la integración continua, así como el proceso de esa integración y construcción en cada incremento de código funcional que se ha llevado a cabo. También trataremos el cómo hemos medido la calidad del código en ese proceso y de que métricas se han usado para medirlo, y garantizar que cumple con los requisitos de calidad del proyecto a lo largo del tiempo de desarrollo.
 
