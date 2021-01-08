@@ -65,10 +65,10 @@ Una vez se ha conseguido todo esto, se realiza una ‘pull request’ de la rama
 El proceso de gestión de incidencias pasa primero por identificar qué tipo de incidencia es, una vez identificada esta seguirá de manera homogénea una plantilla hasta su resolución, donde pasará por una serie de estados, se le asignará un rol específico y una prioridad que dependerá de varios factores.
 Podríamos clasificar las incidencias en internas y externas.
 
-##Forma de gestionar incidencias internas
+## Forma de gestionar incidencias internas
 Las incidencias internas son las ocurridas dentro de nuestro equipo de desarrollo acometidas por las personas que lo conformamos. Dado el caso de que un miembro del equipo encuentre un problema en el código fuente de nuestro subsistema este seguirá el siguiente proceso para gestionar esa incidencia de forma segura y eficiente:
-*1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema esta incidencia se cataloga como interna, por lo tanto:
-**1.1.Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
+* 1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema esta incidencia se cataloga como interna, por lo tanto:
+** 1.1.Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
 
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
