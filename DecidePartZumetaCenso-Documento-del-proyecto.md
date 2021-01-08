@@ -101,7 +101,7 @@ Este especifica la distribución usada, el lenguaje de programación, los servic
 La distribución usada ha sido Linux (Xenial), el lenguaje Python (versión 3.6), el servicio de la base de datos de PostgreSQL (versión 9.4) y su configuración para crear la base de datos, el usuario y los roles del usuario. Así como todos los requisitos con sus versiones para que el proyecto funcione correctamente.
 Una vez haya marcado esta rama como pasada, es decir que todas sus pruebas pasan Travis, si el commit se ha hecho sobre la rama master indicada en el despliegue del script de Travis, la aplicación se redesplegará en Heroku. Por el contrario, no se realizará ninguna acción. También se notificará las métricas de calidad medidas por Codacy.
 
-#Métricas de calidad del código
+## Métricas de calidad del código
 Las métricas de calidad del código que hemos seguido son las siguientes:
 * Tamaño: inicialmente no indica una métrica de calidad como tal, pero si nos indica la magnitud actual del proyecto, información importante pues se debe adecuar al tipo de proyecto en particular que se está desarrollando. Aunque cada caso en particular puede variar bastante si esto está justificado.
 * Comentarios: los comentarios tienen el propósito de hacer el código fuente más entendible, reutilizable y mantenible, de cara al futuro. Al igual que unos comentarios escasos, un gran número de los mismos no aseguran una buena calidad. Por lo que se intentará que sean los necesarios, y que estos sean lo más aclaratorios posible.
