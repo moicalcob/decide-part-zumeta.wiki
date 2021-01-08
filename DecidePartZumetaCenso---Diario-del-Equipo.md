@@ -59,4 +59,4 @@ Total de tiempo empleado en reuniones virtuales: TTRP
 * Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
   * Acuerdo 2020-06-01: Se une la integración de funcionalidad de importación y exportación.
-  * Acuerdo 2020-06-02: Detectamos fallos en la funcionalidad de filtrado.
+  * Acuerdo 2020-06-02: Se une la funcionalidad de filtrado.
