@@ -125,9 +125,9 @@ En esta sección se va a tratar las herramientas utilizadas para llevar a cabo l
 
 ## Herramientas a utilizar y objetivo
 Para la gestión de la construcción e integración continua hemos trabajado con varias herramientas, las cuales se especificará su función a en el apartado siguiente:
-* Travis CI
-* Codacy
-* Heroku
+* [Travis CI](https://travis-ci.org/)
+* [Codacy](https://www.codacy.com/)
+* [Heroku](https://www.heroku.com/)
 
 Con estas herramientas hemos gestionado un entorno de construcción e integración continua capaz de cumplir todas las necesidades del proyecto. Para poder hacer más eficaz, eficiente y rápido el desarrollo del proyecto, minimizando en gran medida tiempos, costes y errores, y maximizando la mantenibilidad, la legibilidad y la calidad del código. Siendo esto último el objetivo principal.
 
@@ -181,8 +181,8 @@ Podríamos clasificar las incidencias en internas y externas.
 Las incidencias internas son las ocurridas dentro de nuestro equipo de desarrollo acometidas por las personas que lo conformamos. Dado el caso de que un miembro del equipo encuentre un problema en el código fuente de nuestro subsistema, este seguirá el siguiente proceso para gestionar esa incidencia de forma segura y eficiente:
 1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema, esta incidencia se cataloga como interna, y por lo tanto:
      * 1.1. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y, a ser posible, la traza del error que se haya imprimido en la consola o terminal, mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
-     * 1.2. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad, pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código.
-     * 1.3. Esas personas se encargarán de crear una issue dentro del repositorio de GitHub, se le asignará a ellos mismos, le darán el rol de bug y se especificará su prioridad, la cual puede tener varios niveles que se comentaran posteriormente.
+     * 1.2. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad, pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código. Y se elegiran esas personas si es posible para solucionar la incidencia.
+     * 1.3. Las personas elegidas se encargarán de crear una issue dentro del repositorio de GitHub, se le asignará a ellos mismos, le darán el rol de bug y se especificará su prioridad, la cual puede tener varios niveles que se comentaran posteriormente.
 
 2. Una vez asignada, esta pasará directamente al estado de in-progres donde se intentará solucionar lo antes posible. Y una vez solucionada pasará al estado de review.
 
