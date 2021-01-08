@@ -78,27 +78,35 @@ Para la gestión de la construcción e integración continua hemos trabajado con
 * Travis CI
 * Codacy
 * Heroku
+
 Con estas herramientas hemos gestionado un entorno de construcción e integración continua capaz de cumplir todas las necesidades del proyecto. Para poder hacer más eficaz, eficiente y rápido el desarrollo del proyecto, minimizando en gran medida tiempos, costes y errores, y maximizando la mantenibilidad, la legibilidad y la calidad del código. Siendo esto último el objetivo principal.
 
 ### Travis CI
 Travis CI es un servicio de integración continua que es utilizado para crear y probar proyectos software de toda índole. Es una herramienta muy útil y de la que haremos uso sobre todo para probar continuamente test automatizados.
+
 Esta herramienta puede configurarse de manera sencilla con un archivo YAML que se guarda en el directorio raíz del proyecto y cada cambio que se hace en alguna rama del proyecto es informado por GitHub a Travis, para que este compruebe una vez informado todas las pruebas de la rama modificada por una integración. Haciéndose esto de forma automática y continua a lo largo de la duración del proyecto, o hasta que se precise, con la opción de que se notifique a los desarrolladores automáticamente. También puede ser configurado para que actúe en ciertas ramas o rama en concreto.
 
 ### Codacy
 Codacy es una herramienta que automatiza la revisión de código en commits y pull requests¸ incluso bloqueando merges si estos no cumplen con la calidad. Comprobando la calidad del código y haciendo un seguimiento de la deuda técnica. Soportando más de 30 lenguajes.
+
 La revisión de Codacy es bastante completa comprobando el estado actual del código del repositorio, cuanta deuda técnica tiene el repositorio y cuáles son las áreas más problemáticas. Todo enfocado a medir la salud del código a lo largo de la evolución del proyecto.
+
 Una vez añadido repositorio de GitHub en la aplicación de Codacy podemos obtener acceso a todas estas métricas, la opción más interesante es que trabaje junto a Travis para ser más eficientes midiendo la calidad del código en el estado el actual del proyecto.
 
 ### Heroku
 Heroku es una plataforma en la nube que permite a cualquier tipo de usuario construir, entregar, desplegar, supervisar aplicaciones, y alojarlas en la nube. Soportando casi cualquier tipo de lenguaje de programación.
+
 Es una herramienta muy útil ampliamente usada para resolver el despliegue de una aplicación y no tener que preocuparte por la infraestructura, pudiendo enfocarte solo en el desarrollo de la aplicación. Esto se hace sobre todo en fases tempranas de los proyectos cuando lo más importante es desarrollar algo que interese a un público.
+
 Además, Heroku también te permite manejar los servidores y sus configuraciones, escalamiento y la administración. Todo esto y lo anterior, simplemente indicándole el lenguaje del backend utilizado en el proyecto o la base de datos que se va a utilizar.
 
 ## Proceso de integración continua y construcción.
 El proceso comienza cuando se realiza un commit por un desarrollador del equipo, con su correspondiente push de local al repositorio remoto. Este commit lleva un archivo YAML correspondiente a Travis que se encarga de construir el proyecto con la configuración que tiene.
 Travis ha sido configurado para que trabaje en nuestro repositorio de GitHub, en el archivo .travis.yml que se encuentra como ya se ha mencionado antes en el directorio raíz. Este script está realizado en concreto para la integración continua de nuestro proyecto (es decir, no es un script genérico, está diseñado para nuestro proyecto, por lo que su uso solo tiene sentido en el mismo).
+
 Este especifica la distribución usada, el lenguaje de programación, los servicios usados (y sus configuraciones), los requisitos, sus versiones y el despliegue de la aplicación en Heroku (con toda la información que necesita para ello, así como la rama que debe ser desplegada tras hacer el commit). Para instalar y preparar el entorno que ejecutará las pruebas en Travis, así como la librería de Codacy para enviar a este el código y medir su calidad. 
 La distribución usada ha sido Linux (Xenial), el lenguaje Python (versión 3.6), el servicio de la base de datos de PostgreSQL (versión 9.4) y su configuración para crear la base de datos, el usuario y los roles del usuario. Así como todos los requisitos con sus versiones para que el proyecto funcione correctamente.
+
 Una vez haya marcado esta rama como pasada, es decir que todas sus pruebas pasan Travis, si el commit se ha hecho sobre la rama master indicada en el despliegue del script de Travis, la aplicación se redesplegará en Heroku. Por el contrario, no se realizará ninguna acción. También se notificará las métricas de calidad medidas por Codacy.
 
 ## Métricas de calidad del código
@@ -112,6 +120,7 @@ Las métricas de calidad del código que hemos seguido son las siguientes:
 * Cobertura de código: es la cantidad de código que ha sido validado por los tests. Mientras mayor es la cobertura más libre de errores estará nuestro código, aunque nunca se pueda garantizar que esté 100% libre de errores. El objetivo es mantener y si es posible superar, la cobertura inicial del proyecto base.
 * Test unitarios y de integración: son la base fundamental de la comprobación del correcto funcionamiento de nuestro código. Estos facilitan la integración de nuevos cambios, ya que nos aseguran que no se han introducido errores en partes ya desarrolladas anteriormente del código. Y a la vez tienen una función documentaria del código. Se precisará tener una gran cantidad de tests para asegurar la cobertura del proyecto.
 * Diseño: tanto el diseño como la arquitectura de un sistema son aspectos claves, y esenciales para favorecer la calidad del código, o por el contrario empeorarla. El bajo acoplamiento y la alta cohesión son recomendados a la hora de diseñar el sistema, para minimizar la dependencia y maximizar el propósito concreto de cada función del código. Para ello se evitará tener ciclos en el código y un bajo índice de interdependencia en el proyecto, es decir dependencias entre paquetes y ficheros. Siendo lo ideal, 0 ciclos y un índice de 0%.
+
 El objetivo de estás métricas es cumplir con una puerta de calidad, es decir cumplir con unas condiciones del proyecto, antes de que este pueda ser lanzado a producción. Y esto debe cumplirse en cada incremento de código funcional que vaya a ser lanzado a producción.
 
 # Gestión de incidencias
