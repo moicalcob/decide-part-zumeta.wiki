@@ -91,7 +91,7 @@ Las incidencias internas son las ocurridas dentro de nuestro equipo de desarroll
 5. Aquí acabaría el proceso. En caso de que el error no se hubiera resuelto correctamente, se reabrirá la issue y se volverá a repetir el proceso desde el punto 2.
 
 ## Forma de gestionar incidencias externas
-Las incidencias externas son las ocurridas por agentes externos a nuestro equipo de desarrollo y sus integrantes. En otras palabras, ocasionadas por personas de otro subsistema con el cual estamos colaborando. Si un miembro de nuestro equipo encontrase una incidencia externa deberá seguir el siguiente proceso para gestionar de forma correcta:
+Las incidencias externas son las ocurridas por agentes externos a nuestro equipo de desarrollo y sus integrantes. En otras palabras, ocasionadas por personas de otro subsistema con el cual estamos colaborando. Si un miembro de nuestro equipo encontrase una incidencia externa deberá seguir el siguiente proceso para gestionarla de forma correcta:
 
 1. Un miembro del equipo encuentra un fallo proveniente de un subsistema ajeno al nuestro, por lo tanto, se cataloga como externa y a continuación:
      * 1.1. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para todos los equipos de los diferentes subsistemas (WhatsApp o Discord).
@@ -101,7 +101,7 @@ Las incidencias externas son las ocurridas por agentes externos a nuestro equipo
 
 3. Una vez solucionada, se nos notificará de su solución y, junto a personas independientes a la resolución de la issue, de su equipo o del nuestro, se comprobará.
 
-4. Si el resultado es satisfactorio, esta issue pasará a estar finalizada y se hará merge a las ramas de los quipos afectados, así como a develop y a master si estas también se encuentran afectadas.
+4. Si el resultado es satisfactorio, esta issue pasará a estar finalizada y se hará merge a las ramas de los equipos afectados, así como a develop y a master si estas también se encuentran afectadas.
 
 5. Aquí acabaría el proceso. En caso de que el error no se hubiera resuelto correctamente, se reabrirá la issue y se volverá a repetir el proceso desde el punto 2.
 
