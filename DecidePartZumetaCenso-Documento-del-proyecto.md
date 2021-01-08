@@ -117,7 +117,7 @@ La prioridad de una incidencia (issue) puede tener varios niveles de prioridad, 
 
 Para esclarecer mejor los puntos expuestos, la siguiente tabla puede ser una guía que sirva de ayuda, donde cada casilla se interpreta como una prioridad:
 
-| X | Master | Develop | Rama de un subsistema|
+| X \ X | Master | Develop | Rama de un subsistema|
 | --- | --- | --- | --- |
 | Tres | 1 | 1 | 1 |
 | Dos | 1 | 2 | 2 |
