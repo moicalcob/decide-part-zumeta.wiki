@@ -61,6 +61,14 @@ Como hemos especificado anteriormente, el primer paso consiste en estipular la t
 Una vez se ha conseguido todo esto, se realiza una ‘pull request’ de la rama correspondiente a la rama develop, después del push necesario. Esta pull es revisada por una pareja ajena a la implementación en cuestión, que pueda aportar un análisis objetivo del trabajo completado por los compañeros del grupo, asegurando, por tanto, que todo está correcto y se puede unir confiando en el código. Tras esto, se realiza el merge de la rama que corresponde a la issue en la rama que pertenece al trabajo del grupo respectivo. Todo este proceso conlleva que los responsables de esta tarea muevan en el tablero la issue entre las correspondientes columnas, que son To do, In progress, Review y Done, atendiendo al estado en el que se encuentre en cada momento. Solo una vez que la tarea es revisada y unida, se cierra y se mueve automáticamente a la columna Done.
 
 
+# Gestión de incidencias
+El proceso de gestión de incidencias pasa primero por identificar qué tipo de incidencia es, una vez identificada esta seguirá de manera homogénea una plantilla hasta su resolución, donde pasará por una serie de estados, se le asignará un rol específico y una prioridad que dependerá de varios factores.
+Podríamos clasificar las incidencias en internas y externas.
+
+##Forma de gestionar incidencias internas
+Las incidencias internas son las ocurridas dentro de nuestro equipo de desarrollo acometidas por las personas que lo conformamos. Dado el caso de que un miembro del equipo encuentre un problema en el código fuente de nuestro subsistema este seguirá el siguiente proceso para gestionar esa incidencia de forma segura y eficiente:
+*1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema esta incidencia se cataloga como interna, por lo tanto:
+**1.1.Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
 
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
