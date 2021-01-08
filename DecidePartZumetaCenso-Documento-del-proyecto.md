@@ -80,6 +80,48 @@ Las incidencias internas son las ocurridas dentro de nuestro equipo de desarroll
 1. Un miembro descubre un fallo dentro del proyecto en cualquier tipo de situación, como es de nuestro propio subsistema esta incidencia se cataloga como interna, por lo tanto:
      * 1.1. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para el equipo de nuestro subsistema (WhatsApp o Discord).
      * 1.2. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad. Pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código.
+     * 1.3. Esas personas se encargarán de crear una issue dentro del repositorio de GitHub, se la asignarán a ellos mismos, le darán el rol de bug y se especificará su prioridad, la cual puede tener varios niveles que se comentaran posteriormente.
+
+2. Una vez asignada esta pasará directamente al estado de in-progres donde se intentará solucionar lo antes posible. Y una vez solucionada pasará al estado de review.
+
+3. A continuación, se informará de su resolución por los canales ya mencionados al resto del equipo, y con la ayuda de una o más personas independientes a la resolución de la issue que comprueben que ha sido correctamente resuelta, esta pasará al estado de done.
+
+4. Una vez en done, de esta se hará un merge a la rama del quipo (decide-part-zumeta-census), a la rama develop y a la rama master, si las dos últimas se vieran afectadas por el error.
+
+5. Aquí acabaría el proceso, en caso de que el error no se hubiera resuelto correctamente se reabrirá la issue y se volverá a repetir el proceso desde el punto 2.
+
+## Forma de gestionar incidencias externas
+Las incidencias externas son las ocurridas por agentes externos a nuestro equipo de desarrollo y sus integrantes. En otras palabras, ocasionadas por personas de otro subsistema con el cual estamos colaborando. Si un miembro de nuestro equipo encontrase una incidencia externa deberá seguir el siguiente proceso para gestionar de forma correcta:
+
+1. Un miembro del equipo encuentra un fallo proveniente de un subsistema ajeno al nuestro, por lo tanto, se cataloga como externa y a continuación:
+     * 1.1. Se debe informar del error encontrado, su posición aproximada en el código o concreta si se pudiese (clase, método, línea, …) y a ser posible la traza del error que se haya imprimido en la consola o terminal. Mediante los canales disponibles para todos los equipos de los diferentes subsistemas (WhatsApp o Discord).
+     * 1.2. Se identificará a la persona o personas implicadas en la implementación de ese código o funcionalidad. Pues son las personas que pueden resolverlo de manera más eficiente al haber construido ese código.
+
+2. Esas personas gestionaran la creación de la issue y su resolución siguiendo lo especificado en la plantilla de su propio equipo de desarrollo.
+
+3. Una vez solucionada se nos notificará de su solución, y junto a personas independientes a la resolución de la issue, de su equipo o del nuestro se comprobará.
+
+4. Si el resultado es satisfactorio esta issue pasará a estar finalizada y se hará merge a las ramas de los quipos afectados, así como a develop y a master si estas también se encuentran afectadas.
+
+5. Aquí acabaría el proceso, en caso de que el error no se hubiera resuelto correctamente se reabrirá la issue y se volverá a repetir el proceso desde el punto 2.
+
+**Nota: En caso de tener que gestionar una incidencia externa de otro equipo, que haya ocasionado uno de nuestros integrantes, se seguirá la plantilla de gestión de incidencias internas a partir del punto 1.3.**
+
+## Cálculo de la prioridad de una issue
+La prioridad de una incidencia (issue) puede tener varios niveles de prioridad, dependiendo de lo critica que sea la incidencia para el sistema o subsistemas afectados, y para el propio sistema en conjunto puesto en producción:
+1. Incidencia de prioridad 1: Si la incidencia afecta a la rama de producción (master) o afecta directamente a los tres subsistemas, será clasificada con la máxima prioridad (prioridad 1).
+
+2. Incidencia de prioridad 2: Si la incidencia afecta a la rama de desarrollo (develop) o afecta directamente a dos subsistemas esta será considerada de prioridad 2 o prioridad media.
+
+3. Incidencia de prioridad 3: Si la incidencia afecta a la rama o ramas de un subsistema, es decir a un solo subsistema, será de la menor prioridad posible (prioridad 3).
+
+Para esclarecer mejor los puntos expuestos, la siguiente tabla puede ser una guía que sirva de ayuda, donde cada casilla se interpreta como una prioridad:
+
+| X | Master | Develop | Rama de un subsistema|
+| --- | --- | --- | --- |
+| Tres | 1 | 1 | 1 |
+| Dos | 1 | 2 | 2 |
+| Uno | 1 | 2 | 3 |
 
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
