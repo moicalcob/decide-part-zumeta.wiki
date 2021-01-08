@@ -70,7 +70,7 @@ Como hemos especificado anteriormente, el primer paso consiste en estipular la t
 
 Una vez se ha conseguido todo esto, se realiza una ‘pull request’ de la rama correspondiente a la rama develop, después del push necesario. Esta pull es revisada por una pareja ajena a la implementación en cuestión, que pueda aportar un análisis objetivo del trabajo completado por los compañeros del grupo, asegurando, por tanto, que todo está correcto y se puede unir confiando en el código. Tras esto, se realiza el merge de la rama que corresponde a la issue en la rama que pertenece al trabajo del grupo respectivo. Todo este proceso conlleva que los responsables de esta tarea muevan en el tablero la issue entre las correspondientes columnas, que son To do, In progress, Review y Done, atendiendo al estado en el que se encuentre en cada momento. Solo una vez que la tarea es revisada y unida, se cierra y se mueve automáticamente a la columna Done.
 
-#Entorno de desarrollo 
+# Entorno de desarrollo 
 
 Con el fin de facilitar al máximo el proceso de desarrollo de los diferentes incrementos funcionales del subsistema de censo, el equipo de trabajo ha intentado utilizar en su totalidad el mismo entorno de desarrollo. Esto facilita el seguimiento de los errores que puedan aparecer durante el proceso de desarrollo, y garantiza que los incrementos desarrollados no sufran cambios en cuanto al despliegue del subsistema. 
 
@@ -82,11 +82,11 @@ En cuanto al software de escritorio utilizado para el desarrollo del proyecto, c
 
 La mayoría del equipo ha hecho uso de Visual Studio Code para desarrollar el código de los incrementos de la parte de censo. Este editor es muy configurable, aunque no se considera un IDE debido a que puede utilizarse para desarrollar casi cualquier lenguaje del mercado. En nuestro caso, hemos hecho uso del mismo instalando las siguientes extensiones: 
 
-Django: proporciona autocompletado a la hora de desarrollar el código de este framework. 
+* Django: proporciona autocompletado a la hora de desarrollar el código de este framework. 
 
-Docker: permite gestionar los contenedores de docker. 
+* Docker: permite gestionar los contenedores de docker. 
 
-Python y Python for VSCode: autocompletado y ayuda en la sintáxis al desarrollar código en Python. 
+* Python y Python for VSCode: autocompletado y ayuda en la sintáxis al desarrollar código en Python. 
 
 Además, a la hora de debuguear el código de la aplicación acordamos utilizar PyCharm, ya que permite realizar el debugging de una forma más sencilla, y cuenta con una interfaz bastante clara para llevar a cabo esta tarea. 
 
