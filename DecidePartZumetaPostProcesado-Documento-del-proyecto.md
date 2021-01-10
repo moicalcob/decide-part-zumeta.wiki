@@ -181,3 +181,7 @@ Hemos trabajado todos los grupos en un solo repositorio lo que ha ocasionado tan
 Al trabajar con un software que no conocíamos, hemos tardado mucha cantidad de tiempo en entender todas sus funcionalidades para, una vez entendido en su totalidad cada una de los módulos que contiene este proyecto, poder plantear nuevas funcionalidades dependiendo del módulo elegido para modificar por cada grupo.
 
 Al ir realizando este proyecto nos hemos dado cuenta de la importancia que tiene tener una buena comunicación entre los diferentes grupos implicados dado que es necesario mantener el contacto para saber como va cada grupo, si va teniendo dificultades o conflictos en su integración y para saber que modificaciones combinando nuestros módulos se pueden hacer. Además, al ser tantas personas en el proyecto, todo el sistema de incidencias y bugs se notifican más al rápido ya que somos más personas revisando el mismo sistema siendo esto una gran ventaja.
+
+## Mejoras propuestas para trabajos futuros
+* Implementación de un método que permita elegir entre los diferentes tratamientos de datos que se usa. Esto conllevaría una integración con algún otro módulo encargado de este tipo de acciones necesarias para llevar a cabo esta mejora, como por ejemplo el módulo de Voting.
+* Implementación de una interfaz en la que podamos ver todos las funcionalidades añadidas al módulo.
