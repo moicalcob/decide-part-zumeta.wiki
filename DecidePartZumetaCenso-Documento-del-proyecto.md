@@ -1,3 +1,23 @@
+## Decide-Part-Zumeta-Censo
+
+* Grupo 1
+* ID de opera: **el número asignado al proyecto (el de la URL)**
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3/M4
+
+## Miembros del grupo:
+
+* [Angulo Moruno, Fernando](https://github.com/ferangmor)
+* [Calzado Cobo, Moisés](https://github.com/moicalcob)
+* [Casasola Calzadilla, María](https://github.com/marcascal2)
+* [Coleto Alcudia, Emilia](https://github.com/emicolalc)
+* [Márquez Trujillo, Antonio Germán](https://github.com/GermanMT)
+
+## Enlaces de interés:
+*[repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
+*[sistema desplegado]
+
 # Descripción del sistema
 El sistema está desarrollado sobre el proyecto Decide basado en "agora-voting" a partir del proyecto en GitHub https://github.com/wadobo/decide/.
 
