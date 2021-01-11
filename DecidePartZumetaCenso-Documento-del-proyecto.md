@@ -15,8 +15,8 @@
 * [Márquez Trujillo, Antonio Germán](https://github.com/GermanMT)
 
 ## Enlaces de interés:
-*[repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
-*[sistema desplegado]
+* [repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
+* [sistema desplegado]
 
 # Descripción del sistema
 El sistema está desarrollado sobre el proyecto Decide basado en "agora-voting" a partir del proyecto en GitHub https://github.com/wadobo/decide/.
