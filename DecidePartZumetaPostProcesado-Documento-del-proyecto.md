@@ -246,10 +246,10 @@ gunicorn
 ```
 * Tras hacer todo esto debemos ejecutar estos comandos
 ```
-heroku create "articuno-postproc"
-heroku git:remote -a "articuno-postproc"
+heroku create "decide-part-zumeta-postproc"
+heroku git:remote -a "decide-part-zumeta-postproc"
 git push heroku master
-heroku run articuno-postproc python decide/manage.py createsuperuser
+heroku run decide-part-zumeta-postproc python decide/manage.py createsuperuser
 ```
 
 Respecto a la realización de los procesos de entregas, se ha decidido que el producto final que se entregue se encontrará únicamente en la rama master, a la cual deben todos los grupos mergear sus cambios e integraciones. Todo esto lo realizamos al estar utilizando GitFlow, ya que cada grupo irá realizando sus incrementos en sus respectivas ramas para al final desembocar todas en la anteriormente nombrada Master.
