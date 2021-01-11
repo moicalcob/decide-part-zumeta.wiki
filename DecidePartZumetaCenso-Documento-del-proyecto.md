@@ -245,6 +245,72 @@ Para esclarecer mejor los puntos expuestos, la siguiente tabla puede ser una gu�
 | Dos | 1 | 2 | 2 |
 | Uno | 1 | 2 | 3 |
 
+# Gestión del código fuente
+La gestión del código fuente es uno de los puntos mas importantes en lo que se refiere al desarrollo del proyecto (Hoy en dia ningún proyecto de dimensiones un poco “grandes” podría sobrevivir sin una buena gestión del cóidigo fuente),  por lo que intentamos hacer bastante incapié en la definición y en el aseguramiento de que absolutamente TODOS los miembros participantes del proyecto siguen estas pautas imprescindibles para el correcto desarrollo del producto.
+
+Asi como el tiempo del que disponemos es muy limitado, nuestro proyecto cuenta con un numero de personas bastante alto trabajando en el, esto da lugar a muchos y muy diferentes posibles conflictos (en lo que al desarrollo del codigo se refiere) debido al necesario desarrollo en paralelo de las diferentes características a implementar. Esto da lugar a que se hace totalmente imprescindible poder llevar un control de cuando, donde y como se realiza un cambio.
+
+Existen muchas y muy diferentes herramientas para la realizacion de esta tarea de gestión. En nuestro caso utilizamos la herramienta creada por Linus Toorvalds, Git. Es la mas extendida y nos ofrece un control de verisiones de forma muy intuitiva y segura, justo lo que necesitamos para un proyecto en el que la mayoría de participantes carecen de una dilatada experiencia en el uso de este tipo de software.
+
+Estos son los diferentes puntos que los desarrolladores del proyecto deben de seguir para un desarrollo sin conflictos:
+
+* Trabajar en tu propia rama.
+* Tener tu rama actualizada.
+* Hacer commit con frecuencia.
+* Subir codigo definitivo a una rama de unión.
+* Documentar y definir correctamente los cambios.
+
+No seguir alguno de estos puntos podría producir un resultado fatal como la perdida de trabajo o la incohomprensión de alguna parte del codigo.
+
+## Tener tu rama actualizada
+
+Mantener una constante actualizacion de tu rama de trabajo es esencial para evitar conflictos en el desarrollo. Si comienzas a modificar parte del codigo en el que alguno de tus compañeros ha trabajado sin ser consciente de ello, podría resultar en un quebradero de cabeza, luego, a la hora de comprobar como implementar los cambios, o incluso podría resultar en que se pierda codigo si estos conflictos no se gestionan de forma correcta. La herramienta que estamos utilizando tiene muchos mecanismos para evitar que esto ocurra y que si ocurre, no produzca un error fatal, pero siempre es una buena práctica porque no todas las herramientas de gestión de versiones tienen estas características.
+
+Mantener tu rama actualizada es algo muy sencillo que se resuleve simplemente con descargar la última versión de la rama de unión (master, develop o decide-part-zumeta-censo en el caso de nuestro proyecto). Cualquiera de estas ramas, debemos asumir que no tienen errores y que podremos trabajar en nuestro campo sin ningún tipo de problema.
+
+Para la relización de esta tarea se debe utilizar el comando git pull desde la rama a la que se han ido añadiendo cambios definitivos hacia tu workspace y despues hacer un merge desde tu rama de trabajo única. 
+
+## Hacer commit con frequencia
+
+La realización de esta práctica es necesaria para evitar errores que no dependen tanto de los humanos si no de las maquinas y es que nunca se sabe cuando se puede perder la información guardada dentro de un disco duro, por supuesto esto podría ocurrir por un error humano pero entendemos que ninguno de los desarrolladores cometerán la fatal decisión de fromatear el ordenador o de borrar archivos que no deben de forma voluntaria.
+
+En cualquier caso, esta perdida de información puede ocurrir y evitarlo requiere desarrollar la costumbre de utilizar la nube que nuestra herramienta gestora de versiones con asiduidad  y guardar los cambios que vamos realizando de forma remota cada vez que terminamos de trabajar.
+
+En la herramienta que estamos utilizando basta con utilizar el comando git commit una vez hecho el “stash” de los cambios que queremos guardar en la nube.
+
+## Subir codigo definitivo a una rama de unión
+
+Como hemos comentado con anterioridad, cada vez que queramos actualizar nuestra rama con los cambios que nuestros compañeros han hecho, estos deben ser cambios que no me produzcan ningun tipo de problema a la hora de trabajar en mi tarea. Para esto, y es uno de los puntos mas importantes, NO se pueden subir errores a ramas comunes con otros desarrolladores.
+
+El codigo que subamos, como bien dice el título, debe ser código definitivo, esto quere decir que no requiere de ningun tipo de modificación para su correcto funcionamiento.
+
+La forma de comprobar que una parte de código que hemos desarrollado no conlleve errores consigo es la relizacion de pruebas de código, esta practica consiste en poner a trabajar el modulo bajo diferentes situaciones y observar como reacciona. Comprobaremos que las reacciones son las esperadas y en caso contrario no debemos subir el código hasta que todas las pruebas sean satisfactorias. Como es lógico , cuantas mas pruebas realicemos sobre una parte del código, mas fiable será. Tampoco hay que llegar hasta el punto de lo absurdo en el que se realizan pruebas redundantes por querer probar absolutamente todos y cada uno de los aspectos del software, hay cosas que se asume no pueden producir errores por la baja probabilidad con la que estos pueden ocurrir.
+
+Existen herramientas para la automatización de estas tareas, La primera, incluida en el propio framework que utilizamos para el desarrollo de la aplicación, django, TestCase es el módulo que este utiliza para ayudarnos a automatizar estas pruebas.
+
+Tambien utilizamos herramientas como Travis para la realizacion de estas pruebas antes de hacer un merge a una rama de unión.
+
+## Documentar y definir correctamente los cambios
+
+Una parte muy importante a la hora de comprobar los diferentes cambios para la comprensión de las diferentes versiones del codigo fuente es el saber que, quien, donde, cuando y como ha realizado estos cambios. Esto esta definido en cada uno de los commit que se realizan gracias al establecimiento de un método para llevar control sobre ello.
+
+El que se ha relizado y como , esta reflejado en un documento o mensaje asociado con cada commit en el que de forma breve, concreta y concisa se define que cambios se han realizado. Este mensaje debe contener el campo en el que se ha estado trabajando, funcionalidad, configuración, arreglo_de_errores… son algunos ejemplos de posibles campos en los que se ha trabajado. Esto viene seguido de un pequeño título que, de forma imperativa define que cambios se han relizado para poder localizarlo mas facilmente. Este documento tambien incluye una descripción de como se han realizado estos cambios y posibles cosas a tener en cuenta cuando se esta estudiando el caso de ese commit en concreto.
+
+Quien donde y cuando, esta refliejado en la propia herramienta que utilizamos para la gestión del código, la cual de forma bastante eficiente, asocia el perfil de la persona que ha hecho el commit, la hora y fecha a la que se ha hecho y tambien nos define en que rama se ha realizado. De forma adicional, nos ofrece información de que documentos has sido modificados, añadidos o eliminados para poder localizar estos cambios de forma eficiente.
+
+Todos los miembros de equipo de desarrollo deben utilizar una plantilla común para el mensaje del commit anteriormente definido siendo imperativo la utilización de la misma. Git nos ofrece una forma de tener todos la misma plantilla y es a traves de la variable template del git Config a que se le alade un archivo .gitmessage con este formato:
+```
+(Tipo de cambio) Un encabezado
+Cuerpo del commit
+```
+## Gestión de las ramas
+
+Refireindonos a la gestión de las ramas de “union”, nuestro proyecto cuenta con una rama principal llamada decide-part-zumeta-census, esta es la rama principal, donde se unen definitivamente los cambios realizados en cada una de las tareas asociadas al modulo census. Cada modulo que se va a a ser modificado en este proyecto cuenta con una rama principal gestionada por un grupo diferente.
+
+Se deben crear sub-ramas a la rama principal. El formato del nombre de estas ramas es: task/[nombre_de_la_tarea]. Los desarrolladores trabajarán en esta rama hasta que una parte del codigo esté inplementado y funcional, momento en el que se unen los cambios con la rama principal y se comprueba que no haya conflictos ni errores probando los cambios en diferentes entornos.
+
+Para unir los diferentes cambios realizados en cada uno de los modulos, se utiliza la rama develop. Estos cambios se unen cuando cada una de las ramas principales ha terminado su tarea asignado y esta completamente funcional.
+
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
 
