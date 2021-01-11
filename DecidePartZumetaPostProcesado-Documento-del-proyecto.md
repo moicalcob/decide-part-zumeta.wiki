@@ -166,6 +166,24 @@ Cuerpo del commit
 Respecto a la gestión del código fuente a nivel de módulo, hemos optado por crear una rama principal para cada módulo a partir de la rama develop del proyecto completo. Esta rama principal de cada grupo, llamada "decide-part-zumeta-[nombre del módulo]", hará de rama develop para cada uno de los módulos. Con esto evitamos conflictos entre los diferentes grupos desde un inicio, facilitando así las diferentes integraciones. Una vez que cada grupo tiene su rama principal, cada integrante del grupo se crea una rama, llamada según el grupo decida para garantizar su entendimiento, para realizar su incremento asignado. Cada persona trabaja en su rama hasta tener terminada su tarea y, una vez esto pase, esa persona será la encargada de subir los cambios a su rama personal para que los diferentes miembros del grupo revisen que todo se ha realizado correctamente. Con esto evitamos que se suba código que puede no estar bien a la rama principal del módulo y nos aseguramos de que todo lo que se completa se está haciendo sin conflictos, además de que nos será mucho más fácil ver que los test automáticos de Travis se completan con éxito. Una vez que se comprueba de que lo subido cumple lo anterior,un responsable del módulo mergea todo a la rama principal ayudado por los demás integrantes del grupo para asegurar la correcta unificación. Cuando todos los grupos tienen todas sus integraciones realizadas y subidas a su rama principal, se acuerda entre los responsables de cada módulo un día para realizar la subida de cada módulo a la rama principal develop. 
 En cuanto a las herramientas usadas para la subida del código ha variado según la preferencia de cada persona. En nuestro caso se ha usado GitKraken, Eclipse y la propia terminal de Ubuntu.
 
+# Gestión de liberaciones, despliegue y entregas
+
+Esto será una guía de qué procesos hay que realizar para tener un correcto despliegue, viéndose el código a modificar y su correspondiente orden. Además veremos que criterio hemos seguido a la hora de hacer las entregas, sobretodo lo referido a su formato. Por último, veremos como se ha organizado el equipo y donde y como ha trabajado cada grupo.
+
+Para asegurarnos de que todos los cambios realizados y mejoras hechas funcionaban hemos utilizado unos test que comprueban los resultados y nos aseguran que todo va como deseamos. Estos test son los recibidos por los entornos virtuales de Python. A la hora de subir cambios estamos utilizando la política denomianda "GitFlow", la cual se basa en nombrar las ramas de los repositorios con unos nombres específicos para tener un control del mismo.
+
+Para desplegar hemos usado "Heroku" donde todos los cambios relacionados al mismo se han realizado en la propia rama "Master" para así tener todas las modificaciones a mano para todos los grupos.
+
+*Modificación de Procfile
+
+```
+% prepara el repositorio para su despliegue. 
+release: sh -c 'cd decide && python manage.py migrate'
+% especifica el comando para lanzar Decide
+web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'
+```
+
+
 # Conclusiones y trabajo futuro
 
 ## Algunas de las conclusiones que hemos obtenido tras finalizar el proyecto han sido:
