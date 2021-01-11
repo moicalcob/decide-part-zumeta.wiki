@@ -174,13 +174,75 @@ Para asegurarnos de que todos los cambios realizados y mejoras hechas funcionaba
 
 Para desplegar hemos usado "Heroku" donde todos los cambios relacionados al mismo se han realizado en la propia rama "Master" para así tener todas las modificaciones a mano para todos los grupos.
 
-*Modificación de Procfile
+* Modificación de Procfile
 
 ```
 % prepara el repositorio para su despliegue. 
 release: sh -c 'cd decide && python manage.py migrate'
 % especifica el comando para lanzar Decide
 web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'
+```
+* El archivo settings.py tendrá el siguiente formato
+```
+DEBUG = True
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decide',
+        'USER': 'decide',
+        'PASSWORD': 'decide',
+        'HOST': 'localhost',
+        'PORT': 5432,
+    }
+}
+
+STATIC_ROOT = '/home/decide/static/'
+MEDIA_ROOT = '/home/decide/static/media/'
+ALLOWED_HOSTS = ['*']
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': 'http://localhost:8000',
+    'base': 'http://localhost:8000',
+    'booth': 'http://localhost:8000',
+    'census': 'http://localhost:8000',
+    'mixnet': 'http://localhost:8000',
+    'postproc': 'http://localhost:8000',
+    'store': 'http://localhost:8000',
+    'visualizer': 'http://localhost:8000',
+    'voting': 'http://localhost:8000',
+}
+```
+* Ahora procedemos a modificar el archivo requirements.txt
+```
+Django==2.0
+pycryptodome==3.6.6
+djangorestframework==3.7.7
+django-cors-headers==2.1.0
+requests==2.18.4
+django-filter==1.1.0
+psycopg2-binary==2.8.4
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+django-heroku
+gunicorn
 ```
 
 
