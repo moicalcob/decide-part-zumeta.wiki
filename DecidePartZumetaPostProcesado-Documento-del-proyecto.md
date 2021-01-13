@@ -10,7 +10,7 @@ En resumen, al módulo de postprocesado le llegan dos datos: el número de votos
 _INDICADORES_
 |Miembros del equipo	|Commits	|Test	|Incremento
 | -- | -- | -- | -- |
-|Amine Chaghir Chikhaou |22 |6 |Ley de Paridad y Ley D'Hondt con paridad
+|Chaghir Chikhaoui, Amine |22 |6 |Ley de Paridad y Ley D'Hondt con paridad
 |Cordón Arévalo, Alberto	|15	|8	|Ley Simple y Ley Simple con Paridad
 |Corredera Lavado, Antonio |19 |11 |Método de Ganador Único, Método Ganador Único con Paridad
 |Ruiz Alba, José |13 |8 |Método Comprobar, Porcentaje Género e integración con Ley Simple Paridad 
