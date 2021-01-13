@@ -1,5 +1,5 @@
 # Nombre del proyecto, por ejemplo: Decide-Part-Zumeta-Postprocesado
-* Grupo X
+* Grupo 2
 * ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
@@ -29,6 +29,12 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
   * Acuerdo 02-01: Establecemos la forma de trabajar a la hora de implementar nuevas funcionalidades en Decide.
   * Acuerdo 02-02: Formalizamos el reparto de tareas para trabajar en los cambios de la plataforma, aunque ya se han trabajado con anterioridad a esta reunión.
   * Acuerdo 02-03: Se realiza el reparto equitativo de la documentación del proyecto.
+## ACTA 2020-03
+* Asistentes: Amine Chaghir Chikhaou, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
+* Acuerdos tomados:
+  * Acuerdo 03-01: Tras la revisión con el profesor, el equipo acuerda en establecer las mejoras ofrecidas por el profesor.
+  * Acuerdo 03-02: Formalizamos el reparto de tareas para trabajar en los cambios sugeridos.
+  * Acuerdo 03-03: Utilizamos postman como herramienta para visualizar los resultados.
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/marcascal2/decide-part-zumeta/wiki/DecidePartZumetaPostProcesado-Documento-del-proyecto)
