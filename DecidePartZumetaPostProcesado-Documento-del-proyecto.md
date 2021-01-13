@@ -14,8 +14,8 @@ _INDICADORES_
 |Corredera Lavado, Antonio |19 |11 |Método de Ganador Único, Método Ganador Único con Paridad
 |Ruiz Alba, José |13 |8 |Método Comprobar, Porcentaje Género e integración con Ley Simple Paridad 
 |Pérez Capitán, Sergio |13 |8 |Sainte Lague Modificado, Sainte Lague Paridad
-|Frías Balbuena, Alvaro |12 |8 |Ley D'hondt
-|Amine Chaghir Chikhaou |22 |3 |Ley de Paridad
+|Frías Balbuena, Alvaro |12 |5 |Ley D'Hondt y Ley D'Hondt con paridad
+|Amine Chaghir Chikhaou |22 |6 |Ley de Paridad y Ley D'Hondt con paridad
 
 # Visión global del proceso de desarrollo
 
