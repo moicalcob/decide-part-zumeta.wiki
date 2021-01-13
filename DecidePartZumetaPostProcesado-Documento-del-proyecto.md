@@ -282,3 +282,7 @@ Al ir realizando este proyecto nos hemos dado cuenta de la importancia que tiene
 ## Mejoras propuestas para trabajos futuros
 * Implementación de un método que permita elegir entre los diferentes tratamientos de datos que se usa. Esto conllevaría una integración con algún otro módulo encargado de este tipo de acciones necesarias para llevar a cabo esta mejora, como por ejemplo el módulo de Voting.
 * Implementación de una interfaz en la que podamos ver todos las funcionalidades añadidas al módulo.
+
+# Mejoras realizadas
+
+Una vez que todos implementamos nuestra funcionalidad se la presentamos al profesor en la defensa, y, entre todos, vimos una buena mejora al relacionar estas mismas, es decir, un compañero del equipo realizó la funcionalidad de paridad, la cual reparte los candidatos teniendo en cuenta su sexo y cumpliendo siempre que sean al menos un 60% uno y un 40% el otro. Este método lo relacionamos con el resto de métodos haciendo que todos los métodos, una vez realizados, apliquen paridad, teniendo así todas las funciones necesarias en un mismo método.
