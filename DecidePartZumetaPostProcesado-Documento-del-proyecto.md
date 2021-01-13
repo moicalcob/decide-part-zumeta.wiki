@@ -7,6 +7,16 @@ El algoritmo basado en la Ley Simple divide entre un mismo divisor los votos de 
 
 En resumen, al módulo de postprocesado le llegan dos datos: el número de votos por partido y el número total de escaños para la asignación, junto con el algoritmo a utilizar, nombrados anteriormente. 
 
+_INDICADORES_
+|Miembros del equipo	|Commits	|Test	|Incremento
+| -- | -- | -- | -- |
+|Cordón Arévalo, Alberto	|15	|8	|Ley Simple y Ley Simple con Paridad
+|Corredera Lavado, Antonio |19 |11 |Método de Ganador Único, Método Ganador Único con Paridad
+|Ruiz Alba, José |13 |8 |Método Comprobar, Porcentaje Género e integración con Ley Simple Paridad 
+|Pérez Capitán, Sergio |13 |8 |Sainte Lague Modificado, Sainte Lague Paridad
+|Frías Balbuena, Alvaro |12 |8 |Ley D'hondt
+|Amine Chaghir Chikhaou |22 |3 |Ley de Paridad
+
 # Visión global del proceso de desarrollo
 
 Para explicar la idea de como es nuestro proceso de desarrollo vamos a poner como ejemplo como se ha desarrollado el incremento funcional de la votación con la ley d'hondt. Esta funcionalidad consiste en que la asignación de escaños de las distintas votaciones se hagan por medio de la ley d'hondt, para consultar más sobre ella acceder aquí: [d'hondt](https://es.wikipedia.org/wiki/Sistema_D'Hondt)
