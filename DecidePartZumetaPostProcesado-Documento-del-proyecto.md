@@ -17,6 +17,53 @@ _INDICADORES_
 |Pérez Capitán, Sergio |13 |8 |Sainte Lague Modificado, Sainte Lague Paridad
 |Frías Balbuena, Alvaro |12 |5 |Ley D'Hondt y Ley D'Hondt con paridad
 
+# Descripción del sistema
+El sistema decide, sobre el cual se trabaja en este proyecto es un sistema de voto que implementa un sistema básico para llevar a cabo votaciones electrónicas de una manera más barata y más accesible para todo tipo de personas que vayan a realizar cualquier votación, ya sean personas con discapacidad, movilidad reducida o simplemente personas que quieran acceder a una votación de manera telemática en estos tiempos de pandemia.
+
+EL sistema Decide se compone de distintos módulos independientes que están conectados mediante API requests. Dichos módulos son: 
+
+* Base
+* Autentificación
+* Censo
+* Votación
+* Cabina
+* Mixnet
+* PostProcesado
+* Visualizer (Módulo encargado de la visualización de datos)
+
+Nuestro equipo de trabajo se centra en el módulo de postprocesado de datos, por lo que nos centraremos en hablar de este módulo más detalladamente. Pero también dedicaremos unas líneas a describir ligeramente todos los demás módulos para entender mejor cómo funciona todo el conjunto del sistema Decide.
+
+Comenzaremos hablando del módulo base que simplemente actúa como una librería Python, de tal manera que aporta funcionalidades generales y comunes para el resto del sistema. 
+
+El módulo de autenticación es el que permite a cada votante mediante un sistema de logueo mediante usuario contraseña ingresar en el sistema de manera que pueda responder a las preguntas de las votaciones, aumentando así la seguridad del sistema Decide. 
+
+El módulo de Censo es el módulo que se encarga de registrar la lista de los votantes que están autorizados a realizar las votaciones. De manera que si un votante y una votación no están relacionadas en el censo este usuario no tendrá los privilegios necesarios para poder votar en dicha votación. Además almacena aquellos usuarios que ya han votado evitando así la problemática que surgiría si un votante tuviera la capacidad de votar varias veces en la misma votación favoreciendo sus intereses. 
+
+Por otro lado tenemos el módulo de Cabina que se encarga de presentar una interfaz de usuario en la que el votante pueda elegir su respuesta a una votación. 
+
+El módulo de votación se encarga de procesar la información que el usuario ha introducido en el módulo de cabina, para posteriormente, enviarla al módulo de mixnet donde se lleva a cabo el cifrado de todos los datos y se envía al módulo de postprocesado. El módulo de visualización es un frontend en el que se muestran los resultados finales de la votación.
+
+Ahora nos centraremos en el módulo de postprocesado. Como se ha mencionado anteriormente, este módulo está conectado con el módulo de votación , del que recibe los datos, y a quién envía los datos una vez han sido tratados. Los datos se presentan al módulo de postprocesado en un formato de tipo JSON, compuesto por las claves option que corresponde a las diferentes respuestas a una pregunta, ‘number’ que se corresponde con el número de esa respuesta dentro de la question y ‘votes’ que se corresponde con el número de votos que ha recibido cada pregunta., además se recibe dentro del JSON todos los candidatos que se hayan registrado para dicha votación en caso de ser necesario, aunque no se trata de un parámetro obligatorio. A estos candidatos se les debe repartir una serie de escaños que vendrán también introducidos en el JSON que se envía desde el módulo de votaciones. De cada candidato llega al postprocesado como atributos su id para identificarlo, su sexo para saber si es hombre o mujer (algo necesario para aplicar la paridad) y su edad. 
+
+Tras recibir los datos estos son procesados para realizar el reparto de escaños o asientos a cada option que se recibe como respuesta de la votación. Los métodos que se utilizan para procesar los datos son la Ley D’hondt, la Ley de Sainte Lague, la ley de mayoría simple o la ley del ganador único. Todas estas leyes se hacen valer del option recibido desde el módulo de votaciones y cada una de ellas le añade en la salida tras realizar todo el proceso un campo postproc que tendría el número de escaños en caso de la ley de mayoría simple, la ley del ganador único o en las leyes de D’hondt y Sainte Lage. En caso de querer aplicar el reparto aplicando paridad se le añade al JSON un campo paridad donde se almacenan los candidatos que han sido seleccionados de manera que se cumpla lo máximo posible la igualdad entre candidatos del sexo masculino y femenino, es decir, que se acerque lo máximo posible a un 50-50.
+
+Por lo tanto las posibles salidas del módulo de postprocesado serán un JSON con la option más el campo postproc o un JSON con la option más el campo paridad. 
+
+Ya hemos hablado del funcionamiento básico del módulo postproc: recibe los datos en formato JSON, trata esos datos, modifica el fragmento JSON y envía este al módulo de votación. Hablaremos ahora más profundamente de los componentes de este módulo que permiten dicho procesamiento de la información. Como ya explicamos anteriormente, el módulo de postprocesado realiza la asignación de escaños a cada option que llega en el JSON desde el módulo votaciones como respuestas a una votación (pregunta) en función de los votos que reciben estas. Si nos metemos un poco en el contexto de la programación orientada a objetos y el patrón Modelo-Vista-Controlador (Models-Templates-Views en el caso de Django), este es un módulo carente de modelos y vistas (o templates), ya que lo que hace únicamente es procesar datos y reenviarlos. Por tanto, solo está compuesto por controladores (o views).
+Podemos encontrar una serie de controladores que realizan una función específica dentro del módulo de postprocesado. Cada uno de ellos se encarga de procesar un determinado método de votación, y todos ellos son invocados desde un controlador general (llamado post) que se encarga de procesar todas las requests que se dirijan al módulo de postprocesado. En dicho controlador se comprueba el método de votación asociado al parámetro ‘type’ del JSON, así como el número de escaños disponibles (campo ‘escanios’), y, tras ello, encontramos un grupo de sentencias de control que dependen del tipo de votación. Si el campo ‘type’ tiene el valor SIMPLE, se invocará al controlador “simple”, que ejecuta la asignación de escaños siguiendo la ley de la mayoría simple, y más tarde se devolverá una respuesta HTTP con los datos procesados y modificados (para, posteriormente, ser devueltos al módulo de votación). Si el campo ‘type’ tiene el valor DHONDT, el controlador post actuará del mismo modo que antes, con la diferencia de que en vez de invocar al controlador de la ley de la mayoría simple, invocará al controlador ‘dhondt’ de la ley de D’Hondt.
+
+Hasta ahora hemos hablado de tres controladores: post(), simple() y dhondt(). Debemos hablar también de otros métodos auxiliares que son necesarios para el correcto funcionamiento del módulo. El primero de ellos es el método comprobar(), este método se encarga de realizar una comprobación de que los datos de entrada son compatibles con la ley de la paridad, y que existe una relación 40-60 como máximo entre el total de hombres y el total de mujeres. El siguiente método es el método paridad(), que se encarga de hacer una asignación de escaños a los candidatos de las options siguiendo ley de la paridad. Es decir, reparte los escaños entre los candidatos según su orden en la lista y alternando entre hombres y mujeres. En este caso como se está aplicando la ley de paridad, el método comprobar(), se asegura de que los datos de entrada son compatibles con dicha ley de asignación de escaños. En caso de que comprobar() devuelva True, se procederá a ejecutar el método paridad sin problema. Si el método comprobar() fallase, se devolvería el siguiente mensaje de error: 'la diferencia del número de hombres y mujeres es de más de un 60% - 40%'.
+
+Cambios que se han realizado para el incremento de este proyecto:
+
+* Aplicar paridad sobre el reparto de escaños de cada una de las opciones.
+* Aplicar la Ley D’Hondt.
+* Aplicar la Ley de Sainte Lage.
+* Aplicar la ley de la mayoría simple. 
+* Aplicar la ley del ganador único. 
+* Además se desarrolla una comprobación del porcentaje de hombres y mujeres en el caso de querer aplicar paridad para que solo se lleve a cabo esta si el porcentanje de candidatos en funcion del sexo no difiere en mas de un 60-40.
+
+
 
 # Visión global del proceso de desarrollo
 
