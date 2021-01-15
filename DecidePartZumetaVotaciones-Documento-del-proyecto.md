@@ -41,7 +41,7 @@
 | Fernández Manzano, Antonio | X  | X  | X  | X | X  |X |
 |  González Díaz, Alejandro | X  |X | X | X | X |X  |
 |   Hu, Chao  | X  |X | X  | X  | X  |X  |
-| Padilla Molina, Pedro | 90 | 12 | 460  | 6  |8 (3 Incidencias) |2  |
+| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| 4  |2  |
 
 ## **Descripción del sistema**
