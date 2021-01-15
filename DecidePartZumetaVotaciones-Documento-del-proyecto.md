@@ -35,7 +35,7 @@
 ##  **Resumen ejecutivo** 
 
 
-| Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incremento|
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | X  | X  | X | X  |X  |
 | Fernández Manzano, Antonio | X  | X  | X  | X | X  |X |
