@@ -236,6 +236,17 @@ Si esta/s persona/s desean resolver varias incidencias en una misma rama, deben 
 
 Las incidencias que se detecten en una rama "task" podrán ser resueltas sin crear otras ramas, si la/s persona/s encargadas de la tarea son los especificados en  NOMBRES: "task/XXX/NOMBRES" sin necesidad de crear una rama a parte. Deben crear la "Issue" en Zenhub obligatoriamente.
 
+## **Incidencias creadas por los miembros del equipo**
+
+| Miembro del equipo | Código Incidencia | Persona/s Asignada/s | Descripción | Solución |
+| ------------- | -----------|----------- | ----------- |----------- |
+| Delgado Serrano, Jose |X | X  | X  | X |
+| Fernández Manzano, Antonio | X  | X  | X  | X |
+|  González Díaz, Alejandro | X  |X | X | X |
+|   Hu, Chao  | X  |X | X  | X  |
+| Padilla Molina, Pedro | 76 | ChaoHu99 | Error Votaciones falla un test al crear votaciones readonly ERROR: str object is not callable  | comprobar objeto bien definido y ver que no lo estaba del todo  |
+| Rodríguez Vidosa, Luis  |X  | X  | X | X|
+
 ##  **Gestión del código fuente** 
 
 ### **Gestión global**
@@ -275,17 +286,6 @@ Para integrar una funcionalidad que dependa de otra funcionalidad de otro equipo
 
 ### **Ejemplos**
 Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit https://github.com/marcascal2/decide-part-zumeta/commit/1ee193deec3126ad70f0c516a1fb770b81bc4c8b donde Jose Delgado Serrano realizó un commit utilizando la plantilla especificando el tipo de commit que realizaba (BUG) y una breve descripción del mismo. Como vemos también, este commit se realizó en la rama task/009/josAnt, una rama para la tarea por parejas de Jose Delgado y Antonio Fernández, en la que ambos realizaron commits. La Issue task/009/josAnt describe la funcionalidad que se implementa en esta rama.
-
-## **Incidencias creadas por los miembros del equipo**
-
-| Miembro del equipo | Código Incidencia | Persona/s Asignada/s | Descripción | Solución |
-| ------------- | -----------|----------- | ----------- |----------- |
-| Delgado Serrano, Jose |X | X  | X  | X |
-| Fernández Manzano, Antonio | X  | X  | X  | X |
-|  González Díaz, Alejandro | X  |X | X | X |
-|   Hu, Chao  | X  |X | X  | X  |
-| Padilla Molina, Pedro | 76 | ChaoHu99 | Error Votaciones falla un test al crear votaciones readonly ERROR: str object is not callable  | comprobar objeto bien definido y ver que no lo estaba del todo  |
-| Rodríguez Vidosa, Luis  |X  | X  | X | X|
 
 ## Gestión de liberaciones, despliegue y entregas
 En este apartado se detallan los procesos a seguir para la gestión de las liberaciones, despliegue y entregas que se realizarán en el proyecto.
