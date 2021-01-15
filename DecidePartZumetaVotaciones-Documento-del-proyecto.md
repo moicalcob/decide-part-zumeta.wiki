@@ -42,7 +42,7 @@
 |  González Díaz, Alejandro | X  |X | X | X | X |X  |
 |   Hu, Chao  | X  |X | X  | X  | X  |X  |
 | Padilla Molina, Pedro | X | X | X  | X  |X |X  |
-| Rodríguez Vidosa, Luis  |X  | X  | X | X| X  |X  |
+| Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| 4  |2  |
 
 ## **Descripción del sistema**
 
