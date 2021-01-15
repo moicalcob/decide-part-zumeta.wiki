@@ -238,13 +238,15 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 
 ## **Incidencias creadas por los miembros del equipo**
 
-| Miembro del equipo | Código Incidencia | Persona/s Asignada/s | Descripción | Solución |
+| Miembro del equipo | Código Incidencia en Zenhub | Persona/s Asignada/s | Descripción | Solución |
 | ------------- | -----------|----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | X  | X  | X |
 | Fernández Manzano, Antonio | X  | X  | X  | X |
 |  González Díaz, Alejandro | X  |X | X | X |
 |   Hu, Chao  | X  |X | X  | X  |
-| Padilla Molina, Pedro | 76 | ChaoHu99 | Error Votaciones falla un test al crear votaciones readonly ERROR: str object is not callable  | comprobar objeto bien definido y ver que no lo estaba del todo  |
+| Padilla Molina, Pedro | 76 | Hu, Chao | Error Votaciones falla un test al crear votaciones readonly (ERROR: str object is not callable)  | Comprobar objeto bien definido y ver que no lo estaba  |
+| Padilla Molina, Pedro | 82 | Padilla Molina, Pedro | Error Votaciones Readonly voting no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
+| Padilla Molina, Pedro | 81 | Padilla Molina, Pedro | Error Votaciones Multiple votings no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X|
 
 ##  **Gestión del código fuente** 
