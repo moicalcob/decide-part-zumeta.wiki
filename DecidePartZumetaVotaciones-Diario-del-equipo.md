@@ -102,3 +102,19 @@ Finalmente, nos comentó que test selenium y test de locust no eran necesarios p
 * Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
 * Resumen: Reunión realizada para corregir conflictos y recordar a los miembros del equipo que terminaran las tareas de documentación que quedaran sin terminar. La mayor parte del tiempo se empleó en solucionar un error que se producía desde la versión base de decide, al hacer tally de una votación con varios usuarios y en adelante de ese tally cualquier otro tally de otra votación. Concluimos que el error se daba cuando el admin era uno de esos usuarios y se cerró el acta.
 * Cierre del acta a las 19:00
+
+## Reunión del día 16/01/2021 a las 12:00.
+* Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu. Alejandro y Pedro no acudieron alegando motivos el día anterior.
+* Resumen: Reunión realizada para revisar todo el trabajo y comenzar a preparar la entrega final. En esta reunión comprobamos el coverage de nuestro proyecto.
+* Puntos tratados:
+  1. Comprobación de las tareas asignadas para el día de hoy
+  2. Coverage del proyecto
+  3. Nuevas tareas
+
+En primer lugar, los asistentes pusieron en común hasta qué punto tenían sus tareas finalizadas. Se acordó terminarlas el mismo día por la tarde.
+
+Posteriormente se realizó el coverage del proyecto, con resultado de 66%. Al ser inferior al 85% comentado por el tutor, se realizó un nuevo reparto de tareas para que cada miembro revisara sus tareas y completara sus tests.
+
+Las nuevas tareas deben ser entregadas antes del domingo a las 14:00.
+
+* Cierre del acta a las 14:00
