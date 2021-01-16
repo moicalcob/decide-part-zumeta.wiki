@@ -38,7 +38,7 @@
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | 18  | X  | 7 | 15 (6 Incidencias)  |4  |
-| Fernández Manzano, Antonio | X  | 10  | X  | 11 | 15 (5 Incidencias  |3 |
+| Fernández Manzano, Antonio | X  | 10  | X  | 11 | 15 (5 Incidencias)  |3 |
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
 |   Hu, Chao  | X  |X | X  | 8  | 11 (5 Incidencias)  |X  |
 | Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
@@ -47,7 +47,7 @@
 * Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
 * LoC (líneas de código): Se contarán todas la líneas de códigos escritas o modificadas en su mayor parte. También se contaran las líneas escritas al realizar los test.
 * Test: Se contabilizarán todos los test realizados por cada miembro en las diferentes ramas. También se cuenta el caso en que mas de un miembro haya realizado test sobre la misma implementación, en este caso de contarán los test de forma individual.
-* Issues: Contamos tanto las issues de implementación como la issues asignadas para las incidencias. 
+* Issues: Contamos tanto las issues de implementación y documentación asignadas a cada miembro como la issues asignadas para las incidencias. 
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 
 #### -Integración con otros equipos
