@@ -51,8 +51,11 @@
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 
 #### -Evidencias de commits y LoC
-Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste tiene en cuenta los espacios, imports, comentarios y otras líneas que no sean realmente "código útil". Lo mismo ocurre con los commits ya que tambien cuenta los mergeos entre ramas, que en nuestro equipo no lo hemos contado como commits. ![sdadas](https://user-images.githubusercontent.com/56026607/104818760-e98a7200-5829-11eb-90a8-e9571ab7b33d.PNG) ![gew](https://user-images.githubusercontent.com/56026607/104818844-4be37280-582a-11eb-8b97-5b876e7681a6.PNG)
-![d22221](https://user-images.githubusercontent.com/56026607/104818850-5271ea00-582a-11eb-90d7-60540b6a7e7f.PNG)
+Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste tiene en cuenta los espacios, imports, comentarios y otras líneas que no sean realmente "código útil". Lo mismo ocurre con los commits ya que tambien cuenta los mergeos entre ramas, que en nuestro equipo no lo hemos contado como commits. ![antcomit](https://user-images.githubusercontent.com/56026607/104818977-17bc8180-582b-11eb-8f90-c0afb6935b7e.PNG)
+![pedrocomit](https://user-images.githubusercontent.com/56026607/104818980-18551800-582b-11eb-844d-9f6566d0ca28.PNG)
+![cchaocop,](https://user-images.githubusercontent.com/56026607/104818981-18551800-582b-11eb-84ae-8e81c71a7471.PNG)
+![josecmit](https://user-images.githubusercontent.com/56026607/104818983-18edae80-582b-11eb-8fd9-c300d8097c22.PNG)
+
 
 
 
