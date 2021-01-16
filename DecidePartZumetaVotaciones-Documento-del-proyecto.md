@@ -53,7 +53,7 @@ También posteriormente se implementó la custom_url y exporta la votacion. El p
 | Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3+label%3Abug+))  |1.Question Option, 2.Question Prefer, 3.Candidates|
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |2  |
 |   Hu, Chao  | 58  |17 | 195  | 9  | [12](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99+label%3Abug+))  |1.Start Date, 2.Age Range  |
-| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |[8](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+)(3 Incidencias) |2  |
+| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |[8](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+)([2 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |2  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| [4](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)  |2  |
 
 * Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
