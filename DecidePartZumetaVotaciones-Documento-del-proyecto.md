@@ -39,7 +39,7 @@
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | X  | X  | X | X  |X  |
 | Fernández Manzano, Antonio | X  | X  | X  | X | X  |X |
-|  González Díaz, Alejandro | X  |X | X | X | X |X  |
+|  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
 |   Hu, Chao  | X  |X | X  | X  | X  |X  |
 | Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| 4  |2  |
@@ -58,17 +58,17 @@ Estas personas mencionadas tienen que ser, una a una, añadidas al sistema media
 
 #### -Votaciones 
 
-El subsistema de votaciones es la parte de decide en la que ha trabajado nuestro grupo. Siendo así, aunque yo describa ahora de forma superficial su funcionamiento, este funcionamiento habrá cambiado al finalizar los incrementos que hemos llevado a cabo durante nuestro trabajo en esta asignatura. 
+El subsistema de votaciones es la parte de Decide en la que ha trabajado nuestro grupo. Por lo tanto, su funcionamiento ha cambiado mucho respecto del que estaba antes de que empezaramos a trabajar en el proyecto.
 
-En un principio, en “votaciones” es donde se crean las votaciones, valga la redundancia. Estos son formularios que constan de un nombre, una descripción, una pregunta asociada (que por su parte, consta de una descripción y un número de opciones con las diferentes respuestas a esa pregunta y un número asociado a cada respuesta) y una dirección URL de auth, que son proporcionadas por el usuario. Las votaciones también cuentan con una fecha de inicio, una fecha de fin, un resultado del tally o “recuento” y un post-procesado de dicho recuento para el cual tiene el sistema que relacionarse con el subsistema del mismo nombre. Estos otros campos de las votaciones son asignados de forma automática por el sistema, o por la acción de los usuarios respecto a algunas partes del sistema. 
+La clase principal del módulo de Votacion es "voting". Desde ella podemos crear votaciones que constan de un nombre, una descripcion, una pregunta (formada a su vez por varias opciones de respuesta tanto normales como con relacion de orden y preferencia), candidatos políticos que se presentan a las elecciones (con nombre, sexo, partido político, programas políticos, etc), escaños, fechas de comienzo y fin seleccionables a priori, edad minima y máxima para votar, url de auth y URL personalizada opcional. Además de estas votaciones mas completas, hay otros dos tipos mas simples pero que ofrecen sus caracteristicas únicas: unas votaciones que admiten varias preguntas, y otras que una vez creadas no pueden ser editadas.
 
 #### -Autenticación 
 
-Desde este subsistema se realiza la autentificación de los votantes. Esta es una parte fundamental de los subsistemas, y es muy importante que sea segura y sin errores, pues es importante asegurarnos de que los votantes tengan acceso al sistema y de que no se produzcan errores en el recuento, como por ejemplo en el caso de que los votantes votaran más de una vez ahí.  
+Desde este subsistema se realiza la autentificación de los votantes. Esta es una parte fundamental de los subsistemas, y es muy importante que sea segura y sin errores, pues es crucial asegurarnos de que los votantes tengan acceso al sistema y de que no se produzcan errores en el recuento, como por ejemplo en el caso de que los votantes votaran más de una vez ahí.  
 
 #### -Post-procesado 
 
-Al igual que ocurría con el censo, esta es una parte de Decide de la que se encargan unos de los grupos que se integran con nosotros. Al terminar la votación, el subsistema de votaciones se relaciona con el subsistema de post procesado para que, en base al recuento anonimizado de las votaciones que recibe del subsistema de mixnet (en forma de dos cadenas de numeros muy largas etiquetadas como “a” y “b”), post procesado devuelva una visualización de los resultados entendible por el usuario.  El intercambio de información entre los diferentes subsistemas se realiza mediante lenguaje Json. Además de esto coma este subsistema también puede aplicar reglas, como es el caso de las de paridad. 
+Al igual que ocurría con el censo, esta es una parte de Decide de la que se encargan unos de los grupos que se integran con nosotros. Al terminar la votación, el subsistema de votaciones se relaciona con el subsistema de post procesado para que, en base al recuento anonimizado de las votaciones que recibe del subsistema de mixnet (en forma de dos cadenas de numeros muy largas etiquetadas como “a” y “b”), post procesado devuelva una visualización de los resultados entendible por el usuario.  El intercambio de información entre los diferentes subsistemas se realiza mediante lenguaje Json. Además de esto, este subsistema también puede aplicar reglas, como es el caso de las de paridad. 
 
 #### -Visualización de resultados/ visualizer 
 
@@ -76,7 +76,7 @@ El propósito de este subsistema es el de ofrecer al usuario la correcta visuali
 
 #### -Mixnet 
 
-En este subsistema, que también se relacionan con el de votación, se realiza un barajado y una posterior desencriptación de los datos encriptados de los votos. Al subsistema llegan dos números enteros larguísimos etiquetados con "a” y “b” como mencione anteriormente. Estos números son los datos encriptados de la votación y lo primero que se hace con ellos es barajarlos para que no se pueda saber qué usuario ha votado qué cosa. Una vez barajados, se desencriptan y posteriormente se hace el recuento, que es lo que finalmente se pasa a post-procesado para su manejo.  
+En este subsistema, que también se relacionan con el de votación, se realiza un barajado y una posterior desencriptación de los datos encriptados de los votos. Al subsistema llegan dos números enteros larguísimos etiquetados con "a” y “b” como mencioné anteriormente. Estos números son los datos encriptados de la votación y lo primero que se hace con ellos es barajarlos para que no se pueda saber qué usuario ha votado qué opción. Una vez barajados, se desencriptan y posteriormente se hace el recuento, que es lo que finalmente se pasa a post-procesado para su manejo.  
 
 #### -Cabina de votación 
 
@@ -88,7 +88,7 @@ En esta parte son almacenados, de forma cifrada, los votos. Esto además nos da 
 
 ### Incrementos
 
-Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el momento los siguientes incrementos, aunque esta lista se ampliará seguro con un par de incrementos más en los próximos días. Hay incrementos que estaban originalmente planteados y que finalmente no han podido ser llevados a cabo por diversos motivos, entre ellos el haberse encontrado obstáculos como la falta de comprensión de algunos apartados menores del programa o que dichos incrementos requiriesen finalmente realizar integraciones con otros subsistemas que no fueron escogidos por los otros equipos de nuestro grupo para centrarse ellos en esa parte del trabajo. 
+Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el momento los siguientes incrementos. Hay incrementos que estaban originalmente planteados y que finalmente no han podido ser llevados a cabo por diversos motivos, entre ellos el haberse encontrado obstáculos como la falta de comprensión de algunos apartados menores del programa o que dichos incrementos requiriesen finalmente realizar integraciones con otros subsistemas que no fueron escogidos por los otros equipos de nuestro grupo para centrarse ellos en esa parte del trabajo. 
 
 En todo caso, estos son los incrementos mencionados: 
  
@@ -102,15 +102,23 @@ En todo caso, estos son los incrementos mencionados:
 
 * Votación por preferencia(Task 006): Caracteristica requerida por el grupo de censo finalmente sin usar. Permite asignar preferencia a las opciones de las preguntas.
 
-* Creación de rango de edad a la hora de crear votaciones (Task 007, conjunto al equipo de censo). El objetivo de este incremento es el de añadir al modelo de las votaciones un campo en el que el usuario pueda introducir un rango de edad, que es una funcionalidad que nos había pedido el equipo de censo. 
+* Creación de rango de edad a la hora de crear votaciones (Task 007, conjunto al equipo de censo). El objetivo de este incremento es el de añadir al modelo de las votaciones dos campos en los que el usuario pueda introducir una edad mínima y máxima para poder votar, que es una funcionalidad que nos había pedido el equipo de censo. 
 
 * Votaciones por ordenación del admin (Task 008) 
 
-* Creación de candidatos para la implementación de otras funciones de los otros grupos (Task 009) : Incremento que permite usar decide como plataforma para votaciones politicas, permitiendo crear candidatos políticos, con escaños, partidos, etc.
+* Creación de candidatos para la implementación de otras funciones de los otros grupos (Task 009) : Incremento que permite usar decide como plataforma para votaciones politicas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
-* Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion mas corta qué consta de una descripcion obligatoria y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
+* Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
 * Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
+
+* Creacion de nuevo tipo de votación con preguntas múltiples (task 011): Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
+
+* Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
+
+* Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
+
+* Creacion de las clases Program y Plank 8task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
 
 ## Visión global del proceso de desarrollo
 
@@ -242,7 +250,7 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 | ------------- | -----------|----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | X  | X  | X |
 | Fernández Manzano, Antonio | X  | X  | X  | X |
-|  González Díaz, Alejandro | X  |X | X | X |
+|  González Díaz, Alejandro | 134  | González Díaz, Alejandro | Error Program no serializable | Cambiar "Program Serializer" a False |
 |   Hu, Chao  | X  |X | X  | X  |
 | Padilla Molina, Pedro | 76 | Hu, Chao | Error Votaciones falla un test al crear votaciones readonly (ERROR: str object is not callable)  | Comprobar objeto bien definido y ver que no lo estaba  |
 | Padilla Molina, Pedro | 82 | Padilla Molina, Pedro | Error Votaciones Readonly voting no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
