@@ -107,21 +107,21 @@ Entonces, en base a estos subsistemas, mi equipo ha estado realizando por el mom
 
 En todo caso, estos son los incrementos mencionados: 
  
-* Predefinir fecha fin de una votación (Task 002): En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
+* **Predefinir fecha fin de una votación (Realizado por Jose en la Task 002):** En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
 
 * Implementar votaciones de múltiples cuestiones (Task 003): En este incremento se busca la realización de un tipo de votaciones donde, en vez de haber una sola pregunta, pueda haber un numero indeterminado de ellas, de forma que una simple votación se convierta en una verdadera encuesta. 
 
-* Predefinir la fecha de inicio de la votación (Task 004): Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
+* **Predefinir la fecha de inicio de la votación (Realizado por Chao en la Task 004):** Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
 
 * Creación de URLS configurables para las votaciones(Task 005): En el programa original, a cada votación se le asigna de forma automática un identificador entero creciente, de forma que la primera votacion creada es la 1, la siguiente la 2, etcétera. En este incremento se busca que cada administrador pueda, en el momento de inicio de la votación 
 
-* Votación por preferencia(Task 006): Caracteristica requerida por el grupo de censo finalmente sin usar. Permite asignar preferencia a las opciones de las preguntas.
+* **Votación por preferencia(Realizada por Jose y Antonio en la Task 006):** Implemento que consisten de decidir si la question elegida debe ser de tipo preferencia, donde posteriormente en cabina indicarian los valores de cada preferencia. Inicialmente iba destinada a hacer un incremento junto al equipo de post-proc, pero debido a inconvenientes del equipo post-proc no llegaron a ser usadas por ellos.
 
-* Creación de rango de edad a la hora de crear votaciones (Task 007, conjunto al equipo de censo). El objetivo de este incremento es el de añadir al modelo de las votaciones dos campos en los que el usuario pueda introducir una edad mínima y máxima para poder votar, que es una funcionalidad que nos había pedido el equipo de censo. 
+* **Creación de rango de edad a la hora de crear votaciones (Realizada por Chao en la Task 007, conjunto al equipo de censo):** El objetivo de este incremento es el de añadir al modelo de las votaciones dos campos en los que el usuario pueda introducir una edad mínima y máxima para poder votar, que es una funcionalidad que nos había pedido el equipo de censo. 
 
-* Votaciones por ordenación del admin (Task 008) 
+* Votaciones por ordenación del admin (Realizada por Jose y Antonio en la Task 008): Creación de un tipo de question para realizar una votación con una ordenación diferente a la que trae Decide por defecto. A la hora de crear la question, el admin decidirá la posición en la que aparecerá question seleccionada. 
 
-* Creación de candidatos para la implementación de otras funciones de los otros grupos (Task 009) : Incremento que permite usar decide como plataforma para votaciones politicas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
+* **Creación de candidatos (Realizada por Jose y Antonio Task 009. conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
 * Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
