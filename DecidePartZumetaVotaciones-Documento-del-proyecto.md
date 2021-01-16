@@ -149,7 +149,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Creación de candidatos (Realizada por Jose y Antonio Task 009. conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
-* **Votaciones fijas(Realizado por Pedro en la Task 010):** Incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
+* **Votaciones fijas (Realizado por Pedro en la Task 010):** Incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
 * Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
 
