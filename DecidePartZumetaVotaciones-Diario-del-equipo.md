@@ -67,6 +67,30 @@ Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben
 * Resumen: Reunión realizada para mergear todas las ramas, comprobar su funcionamiento conjunto y arreglar cualquier conflicto que pudieran tener a la par que comprobar que pasen los test de Travis. Una vez todas las ramas estaban mergeadas se comprobó que funcionaban correctamente. Corrección de diversos errores. Los últimos minutos se ayudó a Luis Rodríguez a pasar los test de Travis.
 * Cierre del acta a las 21:40
 
+## Reunión del día 14/01/2021 a las 21:30.
+* Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu y Alejandro González Díaz.
+* Resumen: Reunión realizada para mergear todo el código de los tres grupos del proyecto. Despliegue en heroku y en docker.
+* Puntos tratados: 
+  1. Mergear rama decide-part-zumeta-censo en develop
+  2. Mergear rama decide-part-zumeta-votaciones en develop
+  3. Mergear rama develop a master para el despliegue
+  4. Despliegue en heroku y docker
+Tras el despliegue en docker, el proyecto dio fallo. El equipo realizó el borrado de los contenedores e imágenes previas de docker, pero no consiguió arreglarlo. El despliegue en heroku tampoco se realizó de forma correcta.
+El equipo realizó una breve guía para que nuestro subgrupo le preguntara al tutor Galindo en la tutoría que tenía el día siguiente.
+
+* Cierre del acta a las 22:50
+
+## Reunión del día 15/01/2021 a las 9:30.
+* Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano y Alejandro González Díaz. Chao Hu no podía asistir por motivos de trabajo.
+* Resumen: Reunión realizada con el tutor Galindo para resolver dudas sobre el proyecto. Las dudas planteadas fueron las siguientes:
+  1. Despliegue en docker
+  2. Coverage mínimo del proyecto
+  3. Tests necesarios para el proyecto
+El tutor nos dio la solución al problema del despliegue en docker. Comentó que docker no borraba correctamente los volúmenes, por lo que con el comando **_docker-compose down --volumes_** arregló el problema.
+Por otra parte, la duda planteada sobre el coverage mínimo, fue respondida con un 85% aproximado, es decir, no disminuir el coverage inicial.
+Finalmente, nos comentó que test selenium y test de locust no eran necesarios para la entrega del proyecto, pero pueden ser pedidos en la defensa del proyecto.
+
+* Cierre del acta a las 11:00
 
 ## Reunión del día 15/01/2021 a las 15:30.
 * Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
