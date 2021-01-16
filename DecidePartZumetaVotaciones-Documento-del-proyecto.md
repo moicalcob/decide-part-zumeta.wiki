@@ -135,7 +135,7 @@ En todo caso, estos son los incrementos mencionados:
  
 * **Predefinir fecha fin de una votación (Realizado por Jose en la Task 002):** En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
 
-* Implementar votaciones de múltiples cuestiones (Task 003): En este incremento se busca la realización de un tipo de votaciones donde, en vez de haber una sola pregunta, pueda haber un numero indeterminado de ellas, de forma que una simple votación se convierta en una verdadera encuesta. 
+* **Implementar votaciones de múltiples cuestiones (Realizado por Alejandro y Pedro en la Task 003):** En este incremento se busca la realización de un tipo de votaciones donde, en vez de haber una sola pregunta, pueda haber un numero indeterminado de ellas, de forma que una simple votación se convierta en una verdadera encuesta. 
 
 * **Predefinir la fecha de inicio de la votación (Realizado por Chao en la Task 004):** Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
 
@@ -149,11 +149,11 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Creación de candidatos (Realizada por Jose y Antonio Task 009. conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
-* Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
+* **Votaciones fijas(Realizado por Pedro en la Task 010):** Incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
 * Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
 
-* Creacion de nuevo tipo de votación con preguntas múltiples (task 011): Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
+* **Creacion de nuevo tipo de votación con preguntas múltiples (Realizado por Pedro en la Task 011):** Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
 
 * Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
 
