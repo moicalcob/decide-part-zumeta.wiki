@@ -53,7 +53,7 @@ También posteriormente se implementó la custom_url y exporta la votacion. El p
 | Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3+label%3Abug+))  |1.Question Option, 2.Question Prefer, 3.Candidates|
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |2  |
 |   Hu, Chao  | 58  |17 | 195  | 9  | [12](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99+label%3Abug+))  |1.Start Date, 2.Age Range  |
-| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |[9](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+) ([2 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |1.Readonly Voting, 2.Multiple Voting  |
+| Padilla Molina, Pedro | 58 | 13 | 300  | 12  |[10](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+) ([3 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |1.Readonly Voting, 2.Multiple Voting  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| [4](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)  |2  |
 
 * Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
@@ -306,6 +306,7 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 | Padilla Molina, Pedro | 76 | Hu, Chao | Error Votaciones falla un test al crear votaciones readonly (ERROR: str object is not callable)  | Comprobar objeto bien definido y ver que no lo estaba  |
 | Padilla Molina, Pedro | 82 | Padilla Molina, Pedro | Error Votaciones Readonly voting no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
 | Padilla Molina, Pedro | 81 | Padilla Molina, Pedro | Error Votaciones Multiple votings no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
+| Padilla Molina, Pedro | 140 | Padilla Molina, Pedro | Error Votaciones coverage bajo  | Crear nuevos tests y comentar cierto código que no se usa  |
 | Rodríguez Vidosa, Luis  |X  | X  | X | X|
 
 ##  **Gestión del código fuente** 
