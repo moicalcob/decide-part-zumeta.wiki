@@ -33,7 +33,19 @@
     sistema desplegado
 
 ##  **Resumen ejecutivo** 
+En este sistema de votaciones Decide hemos realizado varia cambios para hace una aplicación con múltiples funcionalidades. Para ello hemos pensado ideas para dar diferentes usos a las votaciones y también hemos implementado ideas de otros equipo en conjunto. 
 
+Las primeras de todas fueran la creación de una end_date y start_date predefinidas por el admin a la hora de crear la votación. Así no se tiene que preocupar por abrir y cerrar la votación manualmente, si no que cuando crea esa votación define cuando se va iniciar y cuando se va a cerrar y el sistema de ocupará de hacerlo por ti.
+
+Luego vino la implementación de question_prefer y question_ordering. Esta primera fue una implementación que nos pidió el grupo de post-proc pero finalmente decidieron abandonarla pero nosotros dejamos la implementación realizada por si en algún momento fuese necesaria. Ésta manda un campo "YES" en las question en caso de que el admin decide que las question tiene que tener preferencia, las cuales serian asignadas por cabina. Las ordering fue otra idea de poder ordenar las question en un orden diferente al que propone Decide por defecto, así si  quieres que la última question de la vista salga la primera en la cabina de votación, solo tienes que indicarlo. Nos falto un equipo con Cabina de votación para poder llegar a ver esto en la vista de booth, pero aún así todo estas implementaciones pueden ser reutilizadas en un futuro por si algún equipo que elije Cabina.
+
+En paralelo a estas se realizo la implementación de age_range conjunto a censo. Esto hace que a la hora del admin crear una votación pueda elegir un rango de edad para esa votación. Así el censo solo tendría que ver ese rango y mirar si los users que se añaden a esa votación cumplen esa restricción.
+
+El equipo de post-proc tambien nos pidió implementar un sistema de candidatos a la votación, para ellos después poder realizar varios algoritmos sobre los datos recogidos de estos candidatos. Para crearlos tuvimos en cuenta el nombre, edad, comunidad, sexo y el partido político y de esta manera ellos podían hacer múltiples implementos.
+
+Luego llegaron la read_only_voting y multiple_voting, donde en la primera una vez creada la votación no podrá ser modificada de ninguna manera. La múltiple_voting como bien dice el nombre se podrá elegir multiples question creadas anteriormente. Estas votaciones no se podrá hacer el tally debido al problema anterior. no contamos con Cabina de votaciones.
+
+También posteriormente se implementó la custom_url y exporta la votacion. El primero te permite crear un votación con la url que deseemos. Al exporta la votación nos creará dos archivos zip después de hacer el tally con los datos de esa votacion.
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
