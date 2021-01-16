@@ -37,12 +37,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
-| Delgado Serrano, Jose |65 | 18  | 326  | 7 | 15 (6 Incidencias)  |4 = 1.End Date, 2.Question Option, 3.Question Prefer, 4.Candidates  |
-| Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | 15 (5 Incidencias)  |3 = 1.Question Option, 2.Question Prefer, 3.Candidates|
-|  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
-|   Hu, Chao  | 58  |16 | 149  | 8  | 11 (5 Incidencias)  |2 = 1.Start Date, 2.Age Range  |
-| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
-| Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| 4  |2  |
+| Delgado Serrano, Jose |65 | 18  | 326  | 7 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser) (6 Incidencias)  |4 = 1.End Date, 2.Question Option, 3.Question Prefer, 4.Candidates  |
+| Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) (5 Incidencias)  |3 = 1.Question Option, 2.Question Prefer, 3.Candidates|
+|  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) (1 incidencia) |2  |
+|   Hu, Chao  | 58  |16 | 149  | 8  | [11](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) (5 Incidencias)  |2 = 1.Start Date, 2.Age Range  |
+| Padilla Molina, Pedro | 85 | 12 | 420  | 6  |[8](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+)(3 Incidencias) |2  |
+| Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| [4](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)  |2  |
 
 * Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
 * LoC (líneas de código): Se contarán todas la líneas de códigos escritas o modificadas en su mayor parte. También se contaran las líneas escritas al realizar los test.
