@@ -37,8 +37,8 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
-| Delgado Serrano, Jose |X | 18  | X  | X | X  |X  |
-| Fernández Manzano, Antonio | 9  | X  | X  | X | X  |X |
+| Delgado Serrano, Jose |X | 18  | X  | X | X  |4  |
+| Fernández Manzano, Antonio | X  | 9  | X  | X | X  |3 |
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
 |   Hu, Chao  | X  |X | X  | X  | X  |X  |
 | Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
