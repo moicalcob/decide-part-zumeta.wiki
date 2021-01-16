@@ -79,6 +79,7 @@ Aunque el resto del equipo han realizado un buen trabajo, Alejandro y Luis deben
   2. Mergear rama decide-part-zumeta-votaciones en develop
   3. Mergear rama develop a master para el despliegue
   4. Despliegue en heroku y docker
+
 Tras el despliegue en docker, el proyecto dio fallo. El equipo realizó el borrado de los contenedores e imágenes previas de docker, pero no consiguió arreglarlo. El despliegue en heroku tampoco se realizó de forma correcta.
 El equipo realizó una breve guía para que nuestro subgrupo le preguntara al tutor Galindo en la tutoría que tenía el día siguiente.
 
@@ -90,6 +91,7 @@ El equipo realizó una breve guía para que nuestro subgrupo le preguntara al tu
   1. Despliegue en docker
   2. Coverage mínimo del proyecto
   3. Tests necesarios para el proyecto
+
 El tutor nos dio la solución al problema del despliegue en docker. Comentó que docker no borraba correctamente los volúmenes, por lo que con el comando **_docker-compose down --volumes_** arregló el problema.
 Por otra parte, la duda planteada sobre el coverage mínimo, fue respondida con un 85% aproximado, es decir, no disminuir el coverage inicial.
 Finalmente, nos comentó que test selenium y test de locust no eran necesarios para la entrega del proyecto, pero pueden ser pedidos en la defensa del proyecto.
