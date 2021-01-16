@@ -37,7 +37,7 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
-| Delgado Serrano, Jose |62 | 18  | 326  | 7 | 15 (6 Incidencias)  |4  |
+| Delgado Serrano, Jose |X | 18  | X  | 7 | 15 (6 Incidencias)  |4  |
 | Fernández Manzano, Antonio | X  | 10  | X  | 11 | 15 (5 Incidencias  |3 |
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
 |   Hu, Chao  | X  |X | X  | 8  | 11 (5 Incidencias)  |X  |
@@ -125,9 +125,11 @@ En todo caso, estos son los incrementos mencionados:
 
 * Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
+* Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
+
 * Creacion de nuevo tipo de votación con preguntas múltiples (task 011): Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
 
-* Almacenamiento del tally y postproc en un fichero (task 012): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
+* Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
 
 * Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
@@ -262,7 +264,12 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 | Miembro del equipo | Código Incidencia en Zenhub | Persona/s Asignada/s | Descripción | Solución |
 | ------------- | -----------|----------- | ----------- |----------- |
 | Delgado Serrano, Jose |X | X  | X  | X |
-| Fernández Manzano, Antonio | X  | X  | X  | X |
+| Fernández Manzano, Antonio | #67 | Fernández Manzano, Antonio  | Error al realizar los tests por defecto de decide y se obtenía el error NoneType object is iterable  | Comprobar previamente que el atributo no es nulo |
+|   Fernández Manzano, Antonio  | #73  |Delgado Serrano, Jose | Al realizar los test del módulo store se obtenía el siguiente fallo: no null violation constraint. Esto es debido a que el atributo escanios no puede ser nulo. | Se modifcaron los test del módulo store para añadir el atributo escanios  |
+| Fernández Manzano, Antonio | #84  | Delgado Serrano, Jose  | Error con el valor por defecto de los escaños.A la hora de realizar los tests, el sistema devuelve 19 fallos. Esto es debido al valor nulo de escaños. Una posible solucion es añadirle un valor por defecto a la variable. Se ha comentado con el sisitema de postprocesado puesto que es la integración con ellos, y han dado su aprobación.| Añadir valor por defecto a la variable |
+|   Fernández Manzano, Antonio  | #86  |Hu, Chao |  Al introducir una edad máxima menor que la edad mínima el sistema no devuelve un error |  Realizar la validación el save en lugar de con un validator |
+|   Fernández Manzano, Antonio  | #87  |Hu, Chao |  Al predefinir la fecha de inicio en una votación, la votación no se lanza correctamente y no deja acceder a la vista de votación |  Añadir una acción nueva que confirmara la fecha y cree la clave pública asociada a la votación |
+|   Fernández Manzano, Antonio  | #88  |Hu, Chao |  Se obtuvo el error al lanzar el test de fecha de inicio e la api: null value escanios Violation constraint. El error es debido a que no se añadía un valor a la variable  |  Modificar los tests añadiendo la variable escanios con un valor |
 |  González Díaz, Alejandro | 134  | González Díaz, Alejandro | Error Program no serializable | Cambiar "Program Serializer" a False |
 |   Hu, Chao  | X  |X | X  | X  |
 | Padilla Molina, Pedro | 76 | Hu, Chao | Error Votaciones falla un test al crear votaciones readonly (ERROR: str object is not callable)  | Comprobar objeto bien definido y ver que no lo estaba  |
