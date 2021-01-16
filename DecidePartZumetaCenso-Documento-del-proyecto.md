@@ -313,13 +313,44 @@ Para unir los diferentes cambios realizados en cada uno de los modulos, se utili
 
 # Gestión de liberaciones, despliegue y entregas
 ## Gestión de liberaciones
+La liberación del proyecto “decide-part-zumeta” toma lugar una vez están todos los subsistemas (censo, votación y postprocesado) integrados en el sistema final.
+
+Se considera que el desarrollo del proyecto ha concluido cuando se ha implementado toda la funcionalidad correspondiente con el subsistema censo, se ha realizado la integración con los otros dos subsistemas (votaciones y postprocesado) que componen el grupo de “decide-part-zumeta” y se han realizado pruebas del sistema por completo.
+
+Tras la implementación de la funcionalidad esta debe de ser testeada para asegurar el funcionamiento correcto del proyecto, para ello el grupo “decide-part-zumeta-censo” ha realizado pruebas unitarias y de vistas.
+
+Las pruebas unitarias se encargan de comprobar que un fragmento del código funciona correctamente. De esta manera se detectan errores en la implementación de las diferentes funcionalidades y se asegura que estas funcionarán en cualquier caso. Para ello se hace uso del framework de pruebas unittest el cual está inspirado en Junit. 
+
+Las pruebas de las vistas son las encargadas de comprobar que se muestran los resultados esperados a la hora de utilizar el sistema. Para estos tests se hace uso del framework Selenium. Se trata de utilizar la extensión de Selenium para el navegador, el cual realiza una grabación de los comandos que se ejecutan a la hora de utilizar el sistema. A la hora de pasar los tests de vistas, Selenium simula cómo actuaría un usuario frente al sistema, determinando así si se consigue mostrar los resultados esperados.
+
+Una vez se han realizado todos estos procesos, se configura Travis en el sistema.
+
+Travis es un servicio de integración continua que se integra con GitHub con el objetivo de probar el código de un determinado proyecto. En este sistema, Travis se encarga de ejecutar los test unitarios que se encuentran en el proyecto determinando si estos no tienen fallos.
+Una vez se han realizado estos procesos, el desarrollo habrá concluido y se despliega la aplicación en Heroku. 
 
 ## Gestión de despliegue
+Una vez el desarrollo del proyecto ha concluido, se despliega la aplicación en la web con el objetivo de que sea accesible por los usuarios. Para ello se hace uso de la plataforma Heroku.
+
+Heroku es una PaaS (plataforma como servicio) de computación en la nube que soporta distintos lenguajes de programación basado en contenedores. Se encarga del despliegue de sistemas en la nube.
+
+El proceso seguido para el despliegue en Heroku es el siguiente:
+* Se unen todas las ramas principales de cada uno de los subsistemas en la rama develop con el fin de comprobar que todas las funcionalidades implementadas funcionan de forma correcta.
+* Se configura Heroku en el sistema a través de los archivos “Procfile”, “settings.py” y “requirements.py”.
+* En la página oficial de Heroku se crea una aplicación, enlazando esta con el repositorio en GitHub del equipo.
+* Una vez todo está integrado se mergea la rama develop en la rama principal, master.
+* Se despliega el sistema en Heroku.
+
+Además de esto, el sistema puede ser desplegado también en Docker.
+
+Docker es “un proyecto de código abierto que automatiza el despliegue de aplicaciones dentro de contenedores de software automatizando la virtualización de aplicaciones en múltiples sistemas operativos”.
+
+En este proyecto en concreto, docker-compose lanza tres contenedores: uno para el servidor de la base de datos (decide_db), otro para el de django (decide_web) y un último para servir los ficheros estáticos y hacer de proxy al servidor de django (decide_nginx).
+Para desplegar con Docker se deben configurar los archivos “Dockerfile”, “docker-compose” y docker-settings”. Una vez está todo configurado, se crean las imágenes y despliega el sistema.
 
 ## Gestión de entregas
 El Project Manager será el encargado de realizar las entregas pertinentes a través de la plataforma de Enseñanza Virtual en las fechas especificadas en este apartado, así como el registro del grupo en la plataforma especificada por los profesores para las defensas de este mismo proyecto. Todas las entregas deben incluir el avance en el desarrollo del producto junto a su correspondiente documentación y las actas de reuniones del diario de equipo. Los documentos serán entregados en la wiki del repositorio en GitHub del sistema del equipo “decide-part-zumeta”.
 Desde el comienzo del desarrollo del producto hasta conseguir su versión final, se han de realizar cinco entregas en las fechas especificadas:
-    • M0 (30 octubre 2020): en la primera de las entregas el equipo se ha de registrar en la plataforma de la asignatura de modo que se asigne un tutor de proyecto.
+* M0 (30 octubre 2020): en la primera de las entregas el equipo se ha de registrar en la plataforma de la asignatura de modo que se asigne un tutor de proyecto.
 * M1 (6 noviembre 2020): esta entrega debe componerse del “Acta fundacional” en la que el equipo establece los acuerdos que van a guiar a los desarrolladores en el proceso, además de un vídeo que muestre el sistema Decide esté instalado en el equipo, desplegado y pasando todas las pruebas realizadas. Por último, el equipo debe haber decidido cual es el subsistema sobre el que va a trabajar y realizar los incrementos pertinentes.
 * M2 (7 enero 2021): en el intervalo del 22 de diciembre al 1 de enero el Project Manager debe elegir una franja horaria en la que se realizará una defensa del proyecto en los horarios disponibles del tutor asignado en la primera de las entregas. Esto es un simple seguimiento del trabajo realizado por lo que no debe estar completo pero sí al menos haber desarrollado el 80% del trabajo final. De este modo, el equipo tendrá constancia de cuáles son los cambios que se tienen que realizar en caso de que haya alguno y conocer si el avance realizado por parte del equipo es el esperado.
 * M3 (18-29 enero 2020): tras elegir una fecha en el horario disponible del tutor asignado en el intervalo del 11 de enero hasta el 14 de enero, se realiza la defensa final del proyecto completado al 100% y desplegado en la nube. Una vez realizada la entrega, no se podrá modificar nada sobre el proyecto. La defensa se realizará frente al tutor el cual puede realizar cualquier tipo de pregunta sobre el sistema que los desarrolladores deben contestar de manera correcta. Cada uno de los integrantes deberá tener en su máquina el sistema operativo y preparado para realizar las pruebas pertinentes.
