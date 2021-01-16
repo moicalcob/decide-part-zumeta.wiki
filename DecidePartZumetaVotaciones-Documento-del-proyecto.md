@@ -37,7 +37,7 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
-| Delgado Serrano, Jose |X | 18  | X  | 7 | 15 (6 Incidencias)  |4  |
+| Delgado Serrano, Jose |62 | 18  | 326  | 7 | 15 (6 Incidencias)  |4  |
 | Fernández Manzano, Antonio | X  | 10  | X  | 11 | 15 (5 Incidencias)  |3 |
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | 5 (1 incidencia) |2  |
 |   Hu, Chao  | X  |X | X  | 8  | 11 (5 Incidencias)  |X  |
