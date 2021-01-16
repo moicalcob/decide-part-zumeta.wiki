@@ -53,8 +53,12 @@
 #### -Evidencias de commits y LoC
 Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste tiene en cuenta los espacios, imports, comentarios y otras líneas que no sean realmente "código útil". Lo mismo ocurre con los commits ya que tambien cuenta los mergeos entre ramas, que en nuestro equipo no lo hemos contado como commits. ![antcomit](https://user-images.githubusercontent.com/56026607/104818977-17bc8180-582b-11eb-8f90-c0afb6935b7e.PNG)
 ![pedrocomit](https://user-images.githubusercontent.com/56026607/104818980-18551800-582b-11eb-844d-9f6566d0ca28.PNG)
+
 ![cchaocop,](https://user-images.githubusercontent.com/56026607/104818981-18551800-582b-11eb-84ae-8e81c71a7471.PNG)
 ![josecmit](https://user-images.githubusercontent.com/56026607/104818983-18edae80-582b-11eb-8fd9-c300d8097c22.PNG)
+
+![luisyalex](https://user-images.githubusercontent.com/56026607/104819176-1475c580-582c-11eb-957b-01ce465d026d.PNG)
+
 
 
 
