@@ -118,7 +118,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
-* Creacion de las clases Program y Plank 8task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
+* Creacion de las clases Program y Plank (task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
 
 ## Visión global del proceso de desarrollo
 
