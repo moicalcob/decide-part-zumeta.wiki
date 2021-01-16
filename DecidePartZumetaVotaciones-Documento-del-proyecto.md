@@ -50,6 +50,9 @@
 * Issues: Contamos tanto las issues de implementación y documentación asignadas a cada miembro como la issues asignadas para las incidencias. 
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 
+#### -Evidencias de commits y LoC
+Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste tiene en cuenta los espacios, imports, comentarios y otras líneas que no sean realmente "código útil". Lo mismo ocurre con los commits ya que tambien cuenta los mergeos entre ramas, que en nuestro equipo no lo hemos contado como commits.
+ 
 #### -Integración con otros equipos
 
 El equipo de votaciones ha realizado dos implementaciones en conjunto, una con el equipo de censo y otra con el equipo de post-proc. También hemos realizado varias implementaciones que si hubiésemos contado con el equipo de cabina de votaciones se pudiesen haber hecho en conjunto.
