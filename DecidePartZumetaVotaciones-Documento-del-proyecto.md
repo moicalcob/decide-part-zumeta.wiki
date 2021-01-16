@@ -274,7 +274,9 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 |   Fernández Manzano, Antonio  | #87  |Hu, Chao |  Al predefinir la fecha de inicio en una votación, la votación no se lanza correctamente y no deja acceder a la vista de votación |  Añadir una acción nueva que confirmara la fecha y cree la clave pública asociada a la votación |
 |   Fernández Manzano, Antonio  | #88  |Hu, Chao |  Se obtuvo el error al lanzar el test de fecha de inicio e la api: null value escanios Violation constraint. El error es debido a que no se añadía un valor a la variable  |  Modificar los tests añadiendo la variable escanios con un valor |
 |  González Díaz, Alejandro | 134  | González Díaz, Alejandro | Error Program no serializable | Cambiar "Program Serializer" a False |
-|   Hu, Chao  | X  |X | X  | X  |
+|   Hu, Chao  | #64  |Hu, Chao |  Error a la hora de crear votaciones en decide cuando no está definido el min_age y el max_age se obtiene un "server error" | Se introdujo una sentencia if para comprobar que el atributo sea nulo  |
+|   Hu, Chao  | #65  |Delgado Serrano, Jose. Fernández Manzano, Antonio | Error a la hora de crear una votación con preferencias en el entorno decide. A la hora de crear una cuestión con preferencias en el entorno decide se obtenía un "server error" | Se modificó el atributo prefer, de un BooleanField a un TextField  |
+|   Hu, Chao  | #77  |Delgado Serrano, Jose | Error a la hora de comprobar los tests predefinidos lanza el error "NotNullViolation" | Añadir posibilidad de atributos en blanco para **end_date**  |
 | Padilla Molina, Pedro | 76 | Hu, Chao | Error Votaciones falla un test al crear votaciones readonly (ERROR: str object is not callable)  | Comprobar objeto bien definido y ver que no lo estaba  |
 | Padilla Molina, Pedro | 82 | Padilla Molina, Pedro | Error Votaciones Readonly voting no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
 | Padilla Molina, Pedro | 81 | Padilla Molina, Pedro | Error Votaciones Multiple votings no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
