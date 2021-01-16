@@ -51,6 +51,16 @@
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 ## **Descripción del sistema**
 
+
+# **Integración con otros equipos**
+
+El equipo de votaciones ha realizado dos implementaciones en conjunto, una con el equipo de censo y otra con el equipo de post-proc. También hemos realizado varias implementaciones que si hubiésemos contado con el equipo de cabina de votaciones se pudiesen haber hecho en conjunto.
+
+*Decide-Part-Zumeta-Post-Proc: Creación de candidatos, con sus atributos necesarios, para que el equipo de post-proc pudiese realizar diferentes recuentos de votos y otros algoritmos necesarios. 
+
+*Decide-Part-Zumeto-Censo: Creación de rango de edades para las votaciones, estos datos le llegaran al censo para comprobar que el usuario a votar cumpla las restrinciones del rango.
+
+
 Decide es una aplicación construida sobre el framework Django basada en una serie de aplicaciones o “apps” que trabajan conjuntamente aunque con cierto grado de aislamiento, de tal forma que pueden ser configuradas por separado. 
 
 A continuación voy a listar estas aplicaciones, a la par que dar una descripción de cómo funcionan y de cómo se interrelacionan con las demás. 
