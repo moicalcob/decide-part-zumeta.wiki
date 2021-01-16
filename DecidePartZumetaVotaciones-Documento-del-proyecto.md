@@ -353,7 +353,10 @@ En cuanto a trabajo futuro,  tanto readonlyvoting como multiplevoting podrian se
 ## Gestión de la construcción e integración continua
 
 Respecto a la construcción del proyecto cabe mencionar las tres ramas de cada equipo creadas a partir de la rama develop (decide-part-zumeta-votaciones, decide-part-zumeta-censo y decide-part-zumeta-post procesado). Una vez que estas tres ramas tengan sus respectivas funcionalidades implementados y funcionando. Éstas se mergean en develop, se comprueba entre todos los miembros y posteriormente se mergea develop con master.
+
 Respecto a la integración continua la herramienta utilizada es Travis CI, dado que proporciona el servicio de integración continua para proyectos software ubicados en GitHub. Éste comprueba que los tests de la aplicación se realizan correctamente cada vez que se realice alguna modificación en la rama correspondiente. Con ello se obtiene estos datos de forma continua y se facilita el trabajo de encontrar bugs o fallos del programa. Así se simplifican procesos posteriores ya que encontrar y resolver un fallo siempre es más conveniente que se realice en una fase temprana del proyecto, obteniendo una mejora en el uso de los recursos y del tiempo empleado. Teniendo cierta seguridad en el funcionamiento del código a la hora de realizar un “build”, y ya desde allí podríamos saber si dicho build tuvo éxito o no.
+
+En cuanto al despliegue de la aplicación en la nube se ha escogido la herramienta Heroku. Puesto que es una herramienta fácil de desplegar y no supone un gasto mayor para el proyecto, aunque debe ser cuidadoso en este tema. Soportando una multitud de lenguajes de programación. Y el despliegue se realizará después del procedimiento mencionado anteriormente, es decir, una vez ya habiendo pasado todos los tests y que estos mismos se ejecuten perfectamente también en la herramienta de integración cotinua Travis CI.
 
 ### Indicadores de calidad
 
