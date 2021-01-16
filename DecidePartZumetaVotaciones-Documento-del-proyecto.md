@@ -125,11 +125,9 @@ En todo caso, estos son los incrementos mencionados:
 
 * Votaciones fijas(Task 010):incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
-* Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
-
 * Creacion de nuevo tipo de votación con preguntas múltiples (task 011): Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
 
-* Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
+* Almacenamiento del tally y postproc en un fichero (task 012): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
 
 * Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
