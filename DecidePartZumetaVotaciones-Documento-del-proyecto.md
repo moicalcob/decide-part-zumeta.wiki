@@ -119,7 +119,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Creación de rango de edad a la hora de crear votaciones (Realizada por Chao en la Task 007, conjunto al equipo de censo):** El objetivo de este incremento es el de añadir al modelo de las votaciones dos campos en los que el usuario pueda introducir una edad mínima y máxima para poder votar, que es una funcionalidad que nos había pedido el equipo de censo. 
 
-* Votaciones por ordenación del admin (Realizada por Jose y Antonio en la Task 008): Creación de un tipo de question para realizar una votación con una ordenación diferente a la que trae Decide por defecto. A la hora de crear la question, el admin decidirá la posición en la que aparecerá question seleccionada. 
+* ** Votaciones por ordenación del admin (Realizada por Jose y Antonio en la Task 008):** Creación de un tipo de question para realizar una votación con una ordenación diferente a la que trae Decide por defecto. A la hora de crear la question, el admin decidirá la posición en la que aparecerá question seleccionada. 
 
 * **Creación de candidatos (Realizada por Jose y Antonio Task 009. conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
