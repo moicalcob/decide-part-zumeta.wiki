@@ -44,6 +44,11 @@
 | Padilla Molina, Pedro | 85 | 12 | 420  | 6  |8 (3 Incidencias) |2  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| 4  |2  |
 
+* Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
+* LoC (líneas de código): Se contarán todas la líneas de códigos escritas o modificadas en su mayor parte. También se contaran las líneas escritas al realizar los test.
+* Test: Se contabilizarán todos los test realizados por cada miembro en las diferentes ramas. También se cuenta el caso en que mas de un miembro haya realizado test sobre la misma implementación, en este caso de contarán los test de forma individual.
+* Issues: Contamos tanto las issues de implementación como la issues creadas para las incidencias. 
+* Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 ## **Descripción del sistema**
 
 Decide es una aplicación construida sobre el framework Django basada en una serie de aplicaciones o “apps” que trabajan conjuntamente aunque con cierto grado de aislamiento, de tal forma que pueden ser configuradas por separado. 
