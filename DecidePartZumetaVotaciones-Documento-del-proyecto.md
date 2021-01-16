@@ -50,7 +50,7 @@
 * Issues: Contamos tanto las issues de implementación como la issues creadas para las incidencias. 
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 
-### -Integración con otros equipos
+#### -Integración con otros equipos
 
 El equipo de votaciones ha realizado dos implementaciones en conjunto, una con el equipo de censo y otra con el equipo de post-proc. También hemos realizado varias implementaciones que si hubiésemos contado con el equipo de cabina de votaciones se pudiesen haber hecho en conjunto.
 
