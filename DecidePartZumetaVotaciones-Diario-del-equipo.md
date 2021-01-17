@@ -135,5 +135,5 @@ Las nuevas tareas deben ser entregadas antes del domingo a las 14:00.
   2. Otros tres miembros harán la implementación, mientras uno escribe otros dos le ayudan.
   3. De esta misma manera los dos miembros restantes hacen el test de la implementación.
 * Documentación: Mientras el equipo le asesora, Antonio Fernández redacta las guías de cómo actuar al hacer una nueva issue y una nueva incidencia. Además de estas guías se ejemplifican con una issue y una incidencia ficticias.
-* Conclusión: Jose propone como implementación que al crear una modificación se pueda decir en que comunidad autónoma fue efectuada. Es una modificación que pareció interesante porque permitiría si se quisiera una implementación con censo para que sólo votaran los usuarios de usa comunidad.
+* Conclusión: Jose propone como implementación que al crear una modificación se pueda decir en que comunidad autónoma fue efectuada. Es una modificación que pareció interesante porque permitiría si se quisiera una implementación con censo para que sólo votaran los usuarios de usa comunidad. Con esto se la sesión por concluida.
 * Cierre del acta a las 17:20
