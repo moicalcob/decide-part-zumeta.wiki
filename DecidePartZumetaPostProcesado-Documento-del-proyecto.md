@@ -13,7 +13,7 @@
 * [Cordón Arévalo, Alberto](https://github.com/albcorare26)
 * [Pérez Capitán, Sergio](https://github.com/serpercap)
 * [Corredera Lavado, Antonio](https://github.com/antcorlav)
-*[Ruiz Alba, José](https://github.com/josruialb1)
+* [Ruiz Alba, José](https://github.com/josruialb1)
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
