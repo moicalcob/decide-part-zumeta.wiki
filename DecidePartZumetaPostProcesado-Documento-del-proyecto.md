@@ -254,6 +254,8 @@ Esto será una guía de qué procesos hay que realizar para tener un correcto de
 
 Para asegurarnos de que todos los cambios realizados y mejoras hechas funcionaban hemos utilizado unos test que comprueban los resultados y nos aseguran que todo va como deseamos. Estos test son los recibidos por los entornos virtuales de Python. A la hora de subir cambios estamos utilizando la política denomianda "GitFlow", la cual se basa en nombrar las ramas de los repositorios con unos nombres específicos para tener un control del mismo.
 
+Respecto a la licencia del software usada, hemos utilizado las siguientes versiones: Python 20.4(la enseñada en practicas), Django 2.0, pip 20.0.2 y psicog2 2.8.4. Todas las licencias usadas han sido de uso gratuito.
+
 Para desplegar hemos usado "Heroku" donde todos los cambios relacionados al mismo se han realizado en la propia rama "Master" para así tener todas las modificaciones a mano para todos los grupos.
 
 * Modificación de Procfile
