@@ -1,3 +1,24 @@
+## Decide-Part-Zumeta-PostProcesado
+
+* Grupo 3
+* ID de opera: **el número asignado al proyecto (el de la URL)**
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3/M4
+
+## Miembros del grupo:
+
+* [Chaghir Chikhaoui, Amine](https://github.com/achaghirc99)
+* [Frías Balbuena, Álvaro](https://github.com/AlvarofbUS)
+* [Cordón Arévalo, Alberto](https://github.com/albcorare26)
+* [Pérez Capitán, Sergio](https://github.com/serpercap)
+* [Corredera Lavado, Antonio](https://github.com/antcorlav)
+*[Ruiz Alba, José](https://github.com/josruialb1)
+
+## Enlaces de interés:
+* [repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
+* [sistema desplegado](http://decide-part-zumeta.herokuapp.com/admin/)
+
 # Resumen ejecutivo
 Nuestro módulo es el de postprocesado, forma parte del proyecto Decide Zumeta. La función del postprocesado es asignar los escaños pertenecientes a cada partido dependiendo del número de votos. Para esta asignación se han diseñado dos algoritmos, uno basado en la Ley D´hont y otro en la Ley Simple. Además, se ha añadido la opción de paridad, con el fin de que la asignación esté equilibrada entre hombres y mujeres.
  
