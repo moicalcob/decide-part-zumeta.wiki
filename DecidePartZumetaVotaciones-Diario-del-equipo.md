@@ -101,7 +101,13 @@ Finalmente, nos comentó que test selenium y test de locust no eran necesarios p
 
 ## Reunión del día 15/01/2021 a las 15:30.
 * Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
-* Resumen: Reunión realizada para corregir conflictos y recordar a los miembros del equipo que terminaran las tareas de documentación que quedaran sin terminar. La mayor parte del tiempo se empleó en solucionar un error que se producía desde la versión base de decide, al hacer tally de una votación con varios usuarios y en adelante de ese tally cualquier otro tally de otra votación. Concluimos que el error se daba cuando el admin era uno de esos usuarios y se cerró el acta.
+* Resumen: Reunión realizada para dejar la entrega finalizada, para esto se decidió divir al equipo dos subequipos:
+  1. Antonio Fernández Manzano, Chao Hu y Pedro Padilla Molina: encargado de la grabación del video
+  2. Jose Delgado Serrano, Luis Rodríguez Vidosa y Alejandro González Díaz: encargado de repasar la documentación.
+* Incidencia: Se encontró un conflico y la mayor parte del tiempo se empleó en solucionar este error en lugar de en lo que estaba planeado para la reunión, esto se pospuso y Antonio Fernández se propuso para hacer el video el solo. 
+* Descripción del error: El error se producía desde la versión base de decide y no desde alguna modificación; al hacer tally de una votación con varios usuarios el sistema fallaba y no lograba hacer el tally.
+* Conclusión: el error se daba cuando el admin era uno de esos usuarios, y una vez se presentaba el error ya no se podía hacer ningún otro tally independientemente de si el usuario admin participaba o no.
+* Solución: aislamiento del error y se procede a avisar al resto de subsistemas del mismo para que no usen el usuario admin en los votos.
 * Cierre del acta a las 19:00
 
 ## Reunión del día 16/01/2021 a las 12:00.
