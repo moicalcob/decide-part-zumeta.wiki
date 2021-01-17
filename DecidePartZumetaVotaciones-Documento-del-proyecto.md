@@ -20,8 +20,9 @@
 * [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
 * [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
 
-##  Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+##  Implicación de cada miembro en el proyecto
 | Miembro del equipo | Implicación|
+| ------------- | -----------|
   |  Delgado Serrano, Jose|10|
   | Fernández Manzano, Antonio|10|
   |González Díaz, Alejandro|5|
