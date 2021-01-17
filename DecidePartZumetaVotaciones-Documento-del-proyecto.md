@@ -35,7 +35,7 @@
 ##  **Resumen ejecutivo** 
 En este sistema de votaciones Decide hemos realizado varia cambios para hace una aplicación con múltiples funcionalidades. Para ello hemos pensado ideas para dar diferentes usos a las votaciones y también hemos implementado ideas de otros equipo en conjunto. 
 
-Las primeras de todas fueran la creación de una end_date y start_date predefinidas por el admin a la hora de crear la votación. Así no se tiene que preocupar por abrir y cerrar la votación manualmente, si no que cuando crea esa votación define cuando se va iniciar y cuando se va a cerrar y el sistema de ocupará de hacerlo por ti.
+Las primeras de todas fueron la creación de una end_date y start_date predefinidas por el admin a la hora de crear la votación. Así no se tiene que preocupar por abrir y cerrar la votación manualmente, si no que cuando crea esa votación define cuando se va iniciar y cuando se va a cerrar y el sistema de ocupará de hacerlo por ti.
 
 Luego vino la implementación de question_prefer y question_ordering. Esta primera fue una implementación que nos pidió el grupo de post-proc pero finalmente decidieron abandonarla pero nosotros dejamos la implementación realizada por si en algún momento fuese necesaria. Ésta manda un campo "YES" en las question en caso de que el admin decide que las question tiene que tener preferencia, las cuales serian asignadas por cabina. Las ordering fue otra idea de poder ordenar las question en un orden diferente al que propone Decide por defecto, así si  quieres que la última question de la vista salga la primera en la cabina de votación, solo tienes que indicarlo. Nos falto un equipo con Cabina de votación para poder llegar a ver esto en la vista de booth, pero aún así todo estas implementaciones pueden ser reutilizadas en un futuro por si algún equipo que elije Cabina.
 
@@ -47,11 +47,13 @@ Luego llegaron la read_only_voting y multiple_voting, donde en la primera una ve
 
 También posteriormente se implementó la custom_url y exporta la votacion. El primero te permite crear un votación con la url que deseemos. Al exporta la votación nos creará dos archivos zip después de hacer el tally con los datos de esa votacion.
 
+Finalmente, se decició expandir la funcionalidad de la clase Candidate al dotarla, primero, de una relación con la nueva clase "Party" donde se podían crear nuevos partidos políticos, y después, expandiendo la funcionalidad de estos mismos partidos al enlazarles otra nueva clase llamada Program donde se podían detallar los programas políticos de estos partidos y sus respectivas promesas electorales ("Planks", otra clase más)
+
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
 | Delgado Serrano, Jose |65 | 18  | 326  | 7 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser) ([6 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser+label%3Abug))  |1.End Date, 2.Question Option, 3.Question Prefer, 4.Candidates  |
 | Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3+label%3Abug+))  |1.Question Option, 2.Question Prefer, 3.Candidates|
-|  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |2  |
+|  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |1.Party, 2.Program y Planks  |
 |   Hu, Chao  | 58  |17 | 195  | 9  | [12](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99+label%3Abug+))  |1.Start Date, 2.Age Range  |
 | Padilla Molina, Pedro | 58 | 13 | 300  | 12  |[10](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+) ([3 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |1.Readonly Voting, 2.Multiple Voting  |
 | Rodríguez Vidosa, Luis  |51  | 18  | 102 | 4| [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)([1 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid+label%3Abug+))  |1. URLs personalizables 2.Guardado de tally y postprocesado  |
@@ -157,9 +159,9 @@ En todo caso, estos son los incrementos mencionados:
 
 * Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
 
-* Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
+* **Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
-* Creacion de las clases Program y Plank (task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
+* **Creacion de las clases Program y Plank (task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
 
 ## Visión global del proceso de desarrollo
 
