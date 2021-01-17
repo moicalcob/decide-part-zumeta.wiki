@@ -38,9 +38,14 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
 ## ACTA 2020-04
 * Asistentes: Amine Chaghir Chikhaoui, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
 * Acuerdos tomados:
-  * Acuerdo 04-01: Tras la integración total de todos los incrementos en la rama develop y master, se procede a comprobar el despliegue en Heroku y en Docker.
+  * Acuerdo 04-01: Todos los miembros de decide-part-zumeta deben integrar sus cambios en develop.
   * Acuerdo 04-02: Se comprueba tras la integración que todos los métodos y test funcionan.
-  * Acuerdo 04-03: Se realiza la grabación del vídeo y se rellena el formulario.
+## ACTA 2020-05
+* Asistentes: Amine Chaghir Chikhaoui, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
+* Acuerdos tomados:
+  * Acuerdo 05-01: Tras la integración total de todos los incrementos en la rama develop y master, se procede a comprobar el despliegue en Heroku y en Docker.
+  * Acuerdo 05-02: Se comprueba tras la integración que todos los métodos y test funcionan.
+  * Acuerdo 05-03: Se realiza la grabación del vídeo y se rellena el formulario.
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/marcascal2/decide-part-zumeta/wiki/DecidePartZumetaPostProcesado-Documento-del-proyecto)
