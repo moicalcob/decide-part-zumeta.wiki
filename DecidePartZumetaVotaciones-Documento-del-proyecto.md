@@ -159,9 +159,9 @@ En todo caso, estos son los incrementos mencionados:
 
 * Elección de URLs personalizadas para las votaciones (task 012). Apartado "CustomURL" presente ahora en Voting que permite ingresar un string y que este pase a ser un identificador único de la votacion, pudiendo ser usado en la URL de acceso a la cabina de votación.
 
-* **Creación de la clase "Party" (task 013). Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
+* **Creación de la clase "Party" (Realizado por alejandro en la Task 013)**. Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
-* **Creacion de las clases Program y Plank (task 014). Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
+* **Creacion de las clases Program y Plank (Realizado por alejandro en la Task 014)**. Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
 
 ## Visión global del proceso de desarrollo
 
