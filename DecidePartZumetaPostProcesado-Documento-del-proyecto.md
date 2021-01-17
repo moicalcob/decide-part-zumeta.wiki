@@ -7,7 +7,7 @@ El algoritmo basado en la Ley Simple divide entre un mismo divisor los votos de 
 
 En resumen, al módulo de postprocesado le llegan dos datos: el número de votos por partido y el número total de escaños para la asignación, junto con el algoritmo a utilizar, nombrados anteriormente. 
 
-Por último para cerrar este apartado es que se procede a exponer el número de horas invertidas por el equipo de trabajo en cuanto al desarrollo de los incrementos realizados sobre el proyecto decide. Este número de horas total invertido por el todo el equipo ha estado entre las 50 y las 70 horas invertidas.
+Por último para cerrar este apartado es que se procede a exponer el número de horas invertidas por el equipo de trabajo en cuanto al desarrollo de los incrementos realizados sobre el proyecto decide. Este número de horas total invertido por el todo el equipo ha estado entre las 50 y las 60 horas invertidas.
 
 _INDICADORES_
 |Miembros del equipo	|Commits	|Test	|Incremento
