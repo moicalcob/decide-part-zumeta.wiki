@@ -39,24 +39,31 @@ Total de tiempo empleado en reuniones virtuales: TTRP
 ## ACTA 2021-03
 * Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
-  * Acuerdo 2020-03-01: Detectamos incidencia en el modelo de Censo.
-  * Acuerdo 2020-03-02: Decidimos reactualizar el modelo, dejando los nuevos atributos y los atributos dados inicialmente.
+  * Acuerdo 2021-03-01: Detectamos incidencia en el modelo de Censo.
+  * Acuerdo 2021-03-02: Decidimos reactualizar el modelo, dejando los nuevos atributos y los atributos dados inicialmente.
 
 ## ACTA 2021-04
 * Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
-  * Acuerdo 2020-04-01: Detectamos incidencia en el enfoque del desarrollo de filtrado y agrupación.
-  * Acuerdo 2020-04-02: Detectamos incidencias en la funcionalidad de importación y exportación.
+  * Acuerdo 2021-04-01: Detectamos incidencia en el enfoque del desarrollo de filtrado y agrupación.
+  * Acuerdo 2021-04-02: Detectamos incidencias en la funcionalidad de importación y exportación.
 
 ## ACTA 2021-05
 * Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
-  * Acuerdo 2020-05-01: Se une la integración de funcionalidad de agrupación, de cara al desarrollo del frontend completo.
-  * Acuerdo 2020-05-02: Detectamos fallos en la funcionalidad de importación y exportación.
-  * Acuerdo 2020-05-03: Detectamos incidencia en la funcionalidad de filtrado, ya que se hacía lo mismo que en agrupación.
+  * Acuerdo 2021-05-01: Se une la integración de funcionalidad de agrupación, de cara al desarrollo del frontend completo.
+  * Acuerdo 2021-05-02: Detectamos fallos en la funcionalidad de importación y exportación.
+  * Acuerdo 2021-05-03: Detectamos incidencia en la funcionalidad de filtrado, ya que se hacía lo mismo que en agrupación.
 
 ## ACTA 2021-06
 * Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
 * Acuerdos tomados:
-  * Acuerdo 2020-06-01: Se une la integración de funcionalidad de importación y exportación.
-  * Acuerdo 2020-06-02: Se une la funcionalidad de filtrado.
+  * Acuerdo 2021-06-01: Se une la integración de funcionalidad de importación y exportación.
+  * Acuerdo 2021-06-02: Se une la funcionalidad de filtrado.
+
+## ACTA 2021-07
+* Asistentes: María Casasola Calzadilla, Emilia Coleto Alcudia, Fernando Angulo Moruno, Moisés Calzado Cobo, Antonio Germán Márquez Trujillo
+* Acuerdos tomados:
+  * Acuerdo 2021-07-01: Se revisan todas las tareas de cara a unir con la rama principal del grupo (decide-part-zumeta-census) y se detectan bugs (incidencias).
+  * Acuerdo 2021-07-02: Se corrigen los errores y se solucionan los conflictos surgidos.
+  * Acuerdo 2021-07-03: Se une la funcionalidad y testing completos.
