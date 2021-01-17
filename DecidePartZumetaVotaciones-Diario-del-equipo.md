@@ -12,6 +12,7 @@
 * [Reunión del día 15/01/2021](#reunión-del-día-15012021-a-las-930)
 * [Reunión del día 15/01/2021](#reunión-del-día-15012021-a-las-1530)
 * [Reunión del día 16/01/2021](#reunión-del-día-16012021-a-las-1200)
+* [Reunión del día 17/01/2021](#reunión-del-día-17012021-a-las-1600)
 
 
 # Miembros del grupo
@@ -125,3 +126,14 @@ Posteriormente se realizó el coverage del proyecto, con resultado de 66%. Al se
 Las nuevas tareas deben ser entregadas antes del domingo a las 14:00.
 
 * Cierre del acta a las 14:00
+
+## Reunión del día 17/01/2021 a las 16:00.
+* Asistentes: Antonio Fernández Manzano, Jose Delgado Serrano, Chao Hu, Pedro Padilla Molina, Luis Rodríguez Vidosa y Alejandro González Díaz.
+* Resumen: Reunión realizada para terminar la documentación y debatir cómo dividir el trabajo en la defensa.
+* Defensa: Se debate cómo se va a hacer la defensa. La conclusión es dividir el trabajo de la siguiente manera:
+  1. Un miembro se encarga de la creación de tareas en zenhub y de actualizar la wiki.
+  2. Otros tres miembros harán la implementación, mientras uno escribe otros dos le ayudan.
+  3. De esta misma manera los dos miembros restantes hacen el test de la implementación.
+* Documentación: Mientras el equipo le asesora, Antonio Fernández redacta las guías de cómo actuar al hacer una nueva issue y una nueva incidencia. Además de estas guías se ejemplifican con una issue y una incidencia ficticias.
+* Conclusión: Jose propone como implementación que al crear una modificación se pueda decir en que comunidad autónoma fue efectuada. Es una modificación que pareció interesante porque permitiría si se quisiera una implementación con censo para que sólo votaran los usuarios de usa comunidad.
+* Cierre del acta a las 17:20
