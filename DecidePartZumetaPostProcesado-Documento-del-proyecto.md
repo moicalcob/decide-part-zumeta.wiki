@@ -84,7 +84,7 @@ Cuando uno de los miembros ha terminado una jornada de trabajo hace un commit a 
 
 Una vez están realizadas las tareas se cierran las issues y se mueven en a la columna de 'hecho'. Después, se realiza merge lo desarrollado a la rama [decide-part-zumeta-postproc](https://github.com/marcascal2/decide-part-zumeta/tree/decide-part-zumeta-postproc), solucionando los conflictos. Por último se hace la integración con otras funcionalidades si fuera necesario.
 
-En el caso expuesto era necesario integrar el algoritmo d'hondt con la ley de paridad. Para llevar a cabo la integración se mergeo la rama donde se realizó paridad, [task/feature-paridad](https://github.com/marcascal2/decide-part-zumeta/tree/task/feature-paridad), en la rama base de nuestro grupo, decide-part-zumeta-postproc, y después, se crea la rama task/DHondtParidad, especifica para realizar todos los cambios necesarios para la integración. Una vez finalizados los cambios se realiza merge a la rama base de nuevo.
+En el caso expuesto era necesario integrar el algoritmo d'hondt con la ley de paridad. Para llevar a cabo la integración se mergeo la rama donde se realizó paridad, [task/feature-paridad](https://github.com/marcascal2/decide-part-zumeta/tree/task/feature-paridad), en la rama base de nuestro grupo, decide-part-zumeta-postproc, y después, se crea la rama [task/DHondtParidad](https://github.com/moicalcob/decide-part-zumeta/tree/task/DHondtParidad), especifica para realizar todos los cambios necesarios para la integración. Una vez finalizados los cambios se realiza merge a la rama base de nuevo.
 
 Una vez hecho esto ya tenemos completado el nuevo incremento funcional de la ley d'hondt.
 
