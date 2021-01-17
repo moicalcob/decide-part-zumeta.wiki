@@ -354,6 +354,22 @@ Para integrar una funcionalidad que dependa de otra funcionalidad de otro equipo
 ### **Ejemplos**
 Un ejemplo de la gestión del equipo de Votaciones podemos verla en el commit https://github.com/marcascal2/decide-part-zumeta/commit/1ee193deec3126ad70f0c516a1fb770b81bc4c8b donde Jose Delgado Serrano realizó un commit utilizando la plantilla especificando el tipo de commit que realizaba (BUG) y una breve descripción del mismo. Como vemos también, este commit se realizó en la rama task/009/josAnt, una rama para la tarea por parejas de Jose Delgado y Antonio Fernández, en la que ambos realizaron commits. La Issue task/009/josAnt describe la funcionalidad que se implementa en esta rama.
 
+## Gestión de la construcción e integración continua
+
+Respecto a la construcción del proyecto cabe mencionar las tres ramas de cada equipo creadas a partir de la rama develop (decide-part-zumeta-votaciones, decide-part-zumeta-censo y decide-part-zumeta-post procesado). Una vez que estas tres ramas tengan sus respectivas funcionalidades implementados y funcionando. Éstas se mergean en develop, se comprueba entre todos los miembros y posteriormente se mergea develop con master.
+
+Respecto a la integración continua la herramienta utilizada es Travis CI, dado que proporciona el servicio de integración continua para proyectos software ubicados en GitHub. Éste comprueba que los tests de la aplicación se realizan correctamente cada vez que se realice alguna modificación en la rama correspondiente. Con ello se obtiene estos datos de forma continua y se facilita el trabajo de encontrar bugs o fallos del programa. Así se simplifican procesos posteriores ya que encontrar y resolver un fallo siempre es más conveniente que se realice en una fase temprana del proyecto, obteniendo una mejora en el uso de los recursos y del tiempo empleado. Teniendo cierta seguridad en el funcionamiento del código a la hora de realizar un “build”, y ya desde allí podríamos saber si dicho build tuvo éxito o no.
+
+En cuanto al despliegue de la aplicación en la nube se ha escogido la herramienta Heroku. Puesto que es una herramienta fácil de desplegar y no supone un gasto mayor para el proyecto, aunque debe ser cuidadoso en este tema. Soportando una multitud de lenguajes de programación. Y el despliegue se realizará después del procedimiento mencionado anteriormente, es decir, una vez ya habiendo pasado todos los tests y que estos mismos se ejecuten perfectamente también en la herramienta de integración cotinua Travis CI.
+
+### Indicadores de calidad
+
+1. No se encuentra código muerto: no debe haber imports, variables o funciones que no se utilicen 
+2. No se encuentra código duplicado: no debe haber dos sitios donde se realice la misma función, es decir, se extrae para crear una función donde posteriormente se llamará desde el sitio donde se necesite. Así se evita códigos ilegibles o difíciles de comprender.
+3. Intentar declarar las variables antes de entrar en un bucle, para así no crearlo en cada iteración del bucle.
+4. Éxito en superar los tests predefinidos y los nuevos creados, los miembros del equipo han creado nuevos tests para comprobar las nuevas funcionalidades que se han creado de los incrementos.
+5. Intentar no aumentar la complejidad cilomática del proyecto inicial, para   un mejor rendimiento del código.
+
 ## Gestión de liberaciones, despliegue y entregas
 En este apartado se detallan los procesos a seguir para la gestión de las liberaciones, despliegue y entregas que se realizarán en el proyecto.
 
@@ -407,18 +423,3 @@ Como conclusión final, creemos que nuestro equipo ha trabajado bien desde un pr
 
 En cuanto a trabajo futuro,  tanto readonlyvoting como multiplevoting podrian ser expandidas para acabar siendo opciones tan extensas de votacion como es el caso de Voting. Tambien se podria intentar jugar con otras ideas, como la realizacion de encuestas no anónimas que podrían dar lugar a otro tipo de votaciones, como concursos donde se repartieran premios.
 
-## Gestión de la construcción e integración continua
-
-Respecto a la construcción del proyecto cabe mencionar las tres ramas de cada equipo creadas a partir de la rama develop (decide-part-zumeta-votaciones, decide-part-zumeta-censo y decide-part-zumeta-post procesado). Una vez que estas tres ramas tengan sus respectivas funcionalidades implementados y funcionando. Éstas se mergean en develop, se comprueba entre todos los miembros y posteriormente se mergea develop con master.
-
-Respecto a la integración continua la herramienta utilizada es Travis CI, dado que proporciona el servicio de integración continua para proyectos software ubicados en GitHub. Éste comprueba que los tests de la aplicación se realizan correctamente cada vez que se realice alguna modificación en la rama correspondiente. Con ello se obtiene estos datos de forma continua y se facilita el trabajo de encontrar bugs o fallos del programa. Así se simplifican procesos posteriores ya que encontrar y resolver un fallo siempre es más conveniente que se realice en una fase temprana del proyecto, obteniendo una mejora en el uso de los recursos y del tiempo empleado. Teniendo cierta seguridad en el funcionamiento del código a la hora de realizar un “build”, y ya desde allí podríamos saber si dicho build tuvo éxito o no.
-
-En cuanto al despliegue de la aplicación en la nube se ha escogido la herramienta Heroku. Puesto que es una herramienta fácil de desplegar y no supone un gasto mayor para el proyecto, aunque debe ser cuidadoso en este tema. Soportando una multitud de lenguajes de programación. Y el despliegue se realizará después del procedimiento mencionado anteriormente, es decir, una vez ya habiendo pasado todos los tests y que estos mismos se ejecuten perfectamente también en la herramienta de integración cotinua Travis CI.
-
-### Indicadores de calidad
-
-1. No se encuentra código muerto: no debe haber imports, variables o funciones que no se utilicen 
-2. No se encuentra código duplicado: no debe haber dos sitios donde se realice la misma función, es decir, se extrae para crear una función donde posteriormente se llamará desde el sitio donde se necesite. Así se evita códigos ilegibles o difíciles de comprender.
-3. Intentar declarar las variables antes de entrar en un bucle, para así no crearlo en cada iteración del bucle.
-4. Éxito en superar los tests predefinidos y los nuevos creados, los miembros del equipo han creado nuevos tests para comprobar las nuevas funcionalidades que se han creado de los incrementos.
-5. Intentar no aumentar la complejidad cilomática del proyecto inicial, para   un mejor rendimiento del código.
