@@ -54,7 +54,7 @@ También posteriormente se implementó la custom_url y exporta la votacion. El p
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |2  |
 |   Hu, Chao  | 58  |17 | 195  | 9  | [12](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99+label%3Abug+))  |1.Start Date, 2.Age Range  |
 | Padilla Molina, Pedro | 58 | 13 | 300  | 12  |[10](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+) ([3 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |1.Readonly Voting, 2.Multiple Voting  |
-| Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| [4](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)  |2  |
+| Rodríguez Vidosa, Luis  |51  | 18  | 102 | 3| [4](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aluirodvid)  |1. URLs personalizables 2.Guardado de tally y postprocesado  |
 
 * Commits: En esta columna pondremos los commits totales de cada miembro en todos las ramas que ha participado.
 * LoC (líneas de código): Se contarán todas la líneas de códigos escritas o modificadas en su mayor parte. También se contaran las líneas escritas al realizar los test.
