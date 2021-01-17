@@ -144,7 +144,7 @@ En todo caso, estos son los incrementos mencionados:
  
 * **Predefinir fecha fin de una votación (Realizado por Jose en la Task 002):** En este incremento se busca que el administrador que crea las votaciones pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de finalización, en contrapuesto con lo que ocurre en el programa original donde la fecha de finalización se introduce al realizar su votación manualmente, dificultando la automatización. 
 
-* **Implementar votaciones de múltiples cuestiones (Realizado por Alejandro y Pedro en la Task 003):** En este incremento se busca la realización de un tipo de votaciones donde, en vez de haber una sola pregunta, pueda haber un numero indeterminado de ellas, de forma que una simple votación se convierta en una verdadera encuesta. 
+* **Implementar votaciones de múltiples cuestiones (Intentada por Alejandro y Pedro en la Task 003):** (Finalmente está task no se implementó de esta manera y pasó a ser la Task/011 realizada por Pedro)
 
 * **Predefinir la fecha de inicio de la votación (Realizado por Chao en la Task 004):** Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
 
