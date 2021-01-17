@@ -139,7 +139,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Predefinir la fecha de inicio de la votación (Realizado por Chao en la Task 004):** Al igual que ocurría con la task 002, en este incremento se busca que el administrador pueda ser capaz desde el momento de creación de la misma, de predefinir la fecha de inicio de la misma. Hasta el momento, la única forma de iniciar votaciones era realizar su inicio manualmente desde el menú de las votaciones, lo cual no es lo mejor desde el punto de vista de la automatización. 
 
-* Creación de URLS configurables para las votaciones(Task 005): En el programa original, a cada votación se le asigna de forma automática un identificador entero creciente, de forma que la primera votacion creada es la 1, la siguiente la 2, etcétera. En este incremento se busca que cada administrador pueda, en el momento de inicio de la votación 
+* **Creación de URLS configurables para las votaciones(Realizado por Luis en la Task 005):** En el programa original, a cada votación se le asigna de forma automática un identificador entero creciente, de forma que la primera votacion creada es la 1, la siguiente la 2, etcétera; y estas se usaran para acceder a la cabina mediante la url: booth/{id}. En este incremento se busca que cada administrador pueda, en el momento de creación de la votación ( o mediante edición posterior) asignarle una url a la votación para acceder a ella en lugar de usar la id.
 
 * **Votación por preferencia(Realizada por Jose y Antonio en la Task 006):** Implemento que consisten de decidir si la question elegida debe ser de tipo preferencia, donde posteriormente en cabina indicarian los valores de cada preferencia. Inicialmente iba destinada a hacer un incremento junto al equipo de post-proc, pero debido a inconvenientes del equipo post-proc no llegaron a ser usadas por ellos.
 
@@ -151,7 +151,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Votaciones fijas (Realizado por Pedro en la Task 010):** Incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
-* Almacenamiento del tally en un fichero (task 011): la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
+* **Almacenamiento del tally y postproc en un fichero (Realizado por Luis en la Task 011)**: la realización de este incremento supone que a partir de ahora el resultado del tally de la votación pueda ser almacenado en un fichero que el usuario pueda guardar y acceder al mismo cuando prefiera. 
 
 * **Creacion de nuevo tipo de votación con preguntas múltiples (Realizado por Pedro en la Task 011):** Nueva clase "MultipleVoting" con sus vistas asociadas que permite crear votaciones que tienen varias preguntas, cada una de las cuales con sus respectivas opciones.
 
