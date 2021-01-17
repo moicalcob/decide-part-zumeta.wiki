@@ -31,7 +31,7 @@
   |Rodríguez Vidosa, Luis|6|
 
 ### **Enlaces de interés:**
-    [Sistema desplegado en Heroku](http://decide-part-zumeta.herokuapp.com/admin/)
+   Sitema desplegado en [Heroku](http://decide-part-zumeta.herokuapp.com/admin/)
 
 ##  **Resumen ejecutivo** 
 En este sistema de votaciones Decide hemos realizado varia cambios para hace una aplicación con múltiples funcionalidades. Para ello hemos pensado ideas para dar diferentes usos a las votaciones y también hemos implementado ideas de otros equipo en conjunto. 
