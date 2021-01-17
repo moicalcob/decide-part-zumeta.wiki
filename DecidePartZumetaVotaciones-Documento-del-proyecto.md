@@ -289,7 +289,7 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 
 | Miembro del equipo | Código Incidencia en Zenhub | Persona/s Asignada/s | Descripción | Solución |
 | ------------- | -----------|----------- | ----------- |----------- |
-| Delgado Serrano, Jose | #69| Delgado Serrano, Jose  |  Error al realizar los tests por defecto de decide y se obtenía el error NoneType object is iterable  | Añadir una comprobación en el modelo para que en caso de que el atributo sea nulo no lo recorra|
+| Delgado Serrano, Jose | [#69](https://github.com/moicalcob/decide-part-zumeta/issues/69)| Delgado Serrano, Jose  |  Error al realizar los tests por defecto de decide y se obtenía el error NoneType object is iterable  | Añadir una comprobación en el modelo para que en caso de que el atributo sea nulo no lo recorra|
 | Delgado Serrano, Jose | #71| Fernández Manzano, Antonio  | Error al realizar los tests por defecto de decide. Se obtenía los errores "Candidate matching query does not exit" y "NotNullViolation"   | Introducir la variable escanios a los tests. Inicializar el objeto candidato|
 | Delgado Serrano, Jose | #83| Fernández Manzano, Antonio  |  Error con los test después de mergear todas las implementaciones realizadas en la rama decide-part-zumeta-votaciones. Se observan varios errores posiblemente debido a diferentes dependencias entre las nuevas implementaciones. | Se añadieron los atributos y relaciones faltantes al código|
 | Delgado Serrano, Jose | #119 | Hu, Chao  | Error a la hora de confirmar fecha sin fecha de inicio predefinida  | Se añadió una comprobación con la fecha de inicio para que pueda ser nula |
