@@ -6,19 +6,23 @@
     Grupo 2 
     Curso escolar: 2020/2021
     Asignatura: Evolución y gestión de la configuración
-    Milestone en el que se entrega la documentación: M3/M4
+    Milestone en el que se entrega la documentación: M3
 
 ## Indice
 * [Miembros del equipo](#miembros-del-equipo-en-orden-alfabético-según-apellido-escala-de-1-al-10-con-el-esfuerzo-hecho-en-el-proyecto-10-mayor-implicación-1-menor-implicación)
 * [Enlaces de interés](#enlaces-de-interés)
-* [Resumen-ejecutivo](#resumen-ejecutivo)
+* [Resumen ejecutivo](#resumen-ejecutivo)
+* [Indicadores del proyecto](#indicadores-del-proyecto)
+* [Integración con otros equipos](#integración-con-otros-equipos)
 * [Descripción del sistema](#descripción-del-sistema)
 * [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
 * [Entorno de desarollo](#entorno-de-desarollo)
 * [Gestión de incidencias](#gestión-de-incidencias)
 * [Gestión del código fuente](#gestión-del-código-fuente)
-* [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
 * [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
+* [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
+* [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
+* [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
 
 ##  Implicación de cada miembro en el proyecto
 | Miembro del equipo | Implicación|
