@@ -1,5 +1,5 @@
 # Nombre del proyecto, por ejemplo: Decide-Part-Zumeta-Postprocesado
-* Grupo 2
+* Grupo 3
 * ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
