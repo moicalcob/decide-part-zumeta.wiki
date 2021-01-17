@@ -39,7 +39,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Angulo Moruno, Fernando](https://github.com/ferangmor) | 65| XX | YY | ZZ | II | Descripción breve 
 [Calzado Cobo, Moisés](https://github.com/moicalcob) | 65 | 39 | 400 aprox| 8 | 16 | Desarrollo del frontend de censo, integración con el equipo de votaciones de forma que cada censo tuviese en cuenta la edad del usuario
 [Casasola Calzadilla, María](https://github.com/marcascal2) | 65 | XX | YY | ZZ | II | Descripción breve 
-[Coleto Alcudia, Emilia](https://github.com/emicolalc) | 65 | XX | YY | ZZ | II | Descripción breve 
+[Coleto Alcudia, Emilia](https://github.com/emicolalc) | 65 | 25 | 500 aprox | 8 | 12 | Implementación de la funcionalidad del listado de todos los censos y agrupado de censos en el frontend por fecha, adscripción y pregunta.
 [Márquez Trujillo, Antonio Germán](https://github.com/GermanMT) | 65 | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | 325 | tXX | tYY | tZZ | tII | Descripción breve 
 
