@@ -35,6 +35,12 @@ Total de reuniones: TR Total de reuniones presenciales: TRP Total de reuniones v
   * Acuerdo 03-01: Tras la revisión con el profesor, el equipo acuerda en establecer las mejoras ofrecidas por el profesor.
   * Acuerdo 03-02: Formalizamos el reparto de tareas para trabajar en los cambios sugeridos.
   * Acuerdo 03-03: Utilizamos postman como herramienta para visualizar los resultados.
+## ACTA 2020-04
+* Asistentes: Amine Chaghir Chikhaou, Alberto Cordón Arévalo, Álvaro Frías Balbuena, Sergio Pérez Capitán, José Ruiz Alba
+* Acuerdos tomados:
+  * Acuerdo 04-01: Tras la integración total de todos los incrementos en la rama develop y master, se procede a comprobar el despliegue en Heroku y en Docker.
+  * Acuerdo 04-02: Se comprueba tras la integración que todos los métodos y test funcionan.
+  * Acuerdo 04-03: Se realiza la grabación del vídeo y se rellena el formulario.
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/marcascal2/decide-part-zumeta/wiki/DecidePartZumetaPostProcesado-Documento-del-proyecto)
