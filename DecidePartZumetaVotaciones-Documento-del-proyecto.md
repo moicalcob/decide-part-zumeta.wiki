@@ -21,13 +21,13 @@
 * [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
 
 ##  Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-
-    Delgado Serrano, Jose
-    Fernández Manzano, Antonio
-    González Díaz, Alejandro
-    Hu, Chao
-    Padilla Molina, Pedro
-    Rodríguez Vidosa, Luis
+| Miembro del equipo | Implicación|
+  |  Delgado Serrano, Jose|10|
+  | Fernández Manzano, Antonio|10|
+  |González Díaz, Alejandro|5|
+  |  Hu, Chao|10|
+  |Padilla Molina, Pedro|9|
+  |Rodríguez Vidosa, Luis|6|
 
 ### **Enlaces de interés:**
     sistema desplegado
@@ -149,7 +149,7 @@ En todo caso, estos son los incrementos mencionados:
 
 * **Votaciones por ordenación del admin (Realizada por Jose y Antonio en la Task 008):** Creación de un tipo de question para realizar una votación con una ordenación diferente a la que trae Decide por defecto. A la hora de crear la question, el admin decidirá la posición en la que aparecerá question seleccionada. 
 
-* **Creación de candidatos (Realizada por Jose y Antonio Task 009. conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
+* **Creación de candidatos (Realizada por Jose y Antonio Task 009, conjunto al equipo de post-proc):** Incremento que permite usar decide como plataforma para votaciones políticas, permitiendo crear candidatos políticos, con escaños, partidos, etc y ser añadidos como elementos de las votaciones.
 
 * **Votaciones fijas (Realizado por Pedro en la Task 010):** Incremento que supone la realización de un tipo de votacion llamadas "Readonly voting" mas cortas que constan de una descripciones más cortas y obligatorias y en las que se no se puede editar ningun apartado de las mismas una vez creadas. 
 
