@@ -423,6 +423,158 @@ Usaremos la nomenclatura "vX.Y.Z" en GitHub, donde X, Y, Z son tres números que
 ## Ejercicio de propuesta de cambio
 
 Ahora explicaremos la metodología a seguir para realizar un cambio:
+El esquema a seguir para realizar un cambio de tipo incremento en el proyecto es el siguiente:
+
+1. Crear la issue y asignarla a un miembro del equipo. La issue tendrá el formato de task/XXX/miembros.
+2. El miembro asignado la actualiza a la columna In progress.
+3. Actualizar el repositorio.
+4. Generar la nueva rama feature para el cambio. La rama tendrá el mismo nombre que la issue.
+5. Generar el entorno virtual, instalar los requisitos y realizar las migraciones.
+6. Lanzar las pruebas.
+7. Hacer los cambios oportunos.
+8. Hacer los test necesarios y relanzar las pruebas.
+9. Hacer add de los cambios.
+10. Hacer commit de los cambios.
+11. Hacer push de los cambios.
+12. Comprobar que el cambio pasa los test de travis.
+13. Merge de las ramas a la rama principal.
+14. Pasar la issue del cambio a la columna Done.
+
+El esquema a seguir para realizar un cambio de tipo incidencia en el proyecto es el siguiente:
+1. Crear la issue y asignarla a un miembro del equipo. La issue tendrá el formato Error... y un título descriptivo del error/incidencia.
+2. El miembro asignado la actualiza a la columna In progress.
+3. Actualizar el repositorio.
+4. Generar la nueva rama feature para el cambio. La rama tendrá el formato Incidencia/#XXX/Miembro(s)
+5. Generar el entorno virtual, instalar los requisitos y realizar las migraciones.
+6. Lanzar las pruebas.
+7. Aislar el error descrito en la incidencia.
+8. Analizar las posibles soluciones descritas en la incidencia creada.
+9. Solucionar la incidencia.
+8. Hacer los test necesarios y relanzar las pruebas.
+9. Hacer add de los cambios.
+10. Hacer commit de los cambios.
+11. Hacer push de los cambios
+12. Comprobar si la rama pasa los test de travis
+13. Mergear con la rama principal.
+14. Actualizar la issue pasándola a la columna Done
+
+En primer lugar, vamos a realizar el incremento de modificar el atributo descripción de la votación para que sea máximo de 20 caracteres.
+
+1. Se crea la issue en github y se asigna. Supongamos que es la 128 y se le asigna a Chao y Luis. En este caso sería:
+
+Título: Task/128/ChaLui
+
+Descripicón: Modificar el atributo descripción de la votación para que sea máximo de 20 caracteres.
+
+Labels: enhancement
+
+Asignado: luirodvid, ChaoHu99
+
+2. Luis o Chao cuando comienzan su tarea, pasan la issue a la columna In Progress.
+
+3. Actualizar nuestra rama decide-part-zumeta-votaciones:
+
+> > 3.1. `git checkout decide-part-zumeta-votaciones`
+
+> > 3.2. `git pull`
+
+4. Crear a partir de nuestra rama principal actualizada, una rama con el formato indicado: git checkout -b task/128/ChaLui
+
+5. Instalar el requirements.txt en el entorno virtual por si hubiera paquetes nuevos: `source nombre/bin/activate`, `pip install -r requirements.txt`, `./manage.py makemigrations`, `./manage.py migrate`
+
+6. Lanzar las pruebas existentes del sistema para comprobar que el sistema no presenta fallos antes de iniciar el incremento: `./manage.py test voting`
+
+7. Aislar el error descrito en la incidencia. Antonio lee la incidencia y ve que el error está en: voting -> models -> desc = models.TextField(blank=True, null=True, max_length=20). 
+
+8. Analizar las posibles soluciones. Antonio lee la incidencia y ve en la descripción que una posible solución puede ser aumentar el valor máximo de caracteres para la descripción. ver el cambio, lanzar la aplicación `./manage.py runserver`
+
+8. Lanzar las pruebas para comprobar que el sistema no falla: `./manage.py test voting`
+
+9. Añadir los cambios
+> > 9.1. `git add .`
+
+10. Hacer commit de los cambios
+
+> > 10.2. `git commit`
+> > > 10.2.1 Se abrrirá la plantilla de commits, con el siguiente formato: (Implementación)Añadido incremento en la longitud de la descripción.
+Se ha añadido al atributo descripción una longitud máxima de 20 caracteres.
+
+11. Hacer push de la rama
+> > 11.1 `git push`
+
+12. Comprobar que la rama pasa travis.
+> > 12.1 Esperamos a que travis confirme que la rama ha pasado los tests
+
+13. Mergear con la rama principal.
+> > 13.1 `git checkout decide-part-zumeta-votaciones`
+> > 13.2 `git pull`
+> > 13.2 `git merge task/128/ChaLui`
+
+14. Pasar la tarea a Done. Luis o Chao actualizan su tarea en zenhub
+
+
+En segundo lugar, nos damos cuenta de que el cambio realizado no es el adecuado, por lo que vamos a solucionarlo poniendo una longitud máxima de 100.
+
+1. Se crea la issue en github y se asigna. Supongamos que es la 129 y se le asigna a Antonio. En este caso sería:
+
+Título: Error en el módulo votaciones
+
+Descripción: "Se obtuvo un error al intentar poner la siguiente descripción: Hola esto es una votación de prueba de más de 20 caracteres.
+Pasos para obtener el error:
+1. Crear una votación
+2. Poner en el campo descripción: Hola esto es una votación de prueba de más de 20 caracteres
+3. Guardar la votación
+
+Este error es debido a que la longitud máxima de la descripción es menor que el texto introducido.
+
+Posible solución: Modificar la longitud máxima del atributo descripción"
+
+Labels: bug
+
+Asignado: Antonio
+
+2. Antonio cuando comienzan su tarea pasa la issue a la columna In Progress.
+
+3. Actualizar nuestra rama decide-part-zumeta-votaciones:
+
+> > 3.1. `git checkout decide-part-zumeta-votaciones`
+
+> > 3.2. `git pull`
+
+4. Crear a partir de nuestra rama principal actualizada, una rama con el formato indicado: `git checkout -b Incidencia/#129/Antonio`
+
+5. Instalar el requirements.txt en el entorno virtual por si hubiera paquetes nuevos: `source nombre/bin/activate`, `pip install -r requirements.txt`, `./manage.py makemigrations`, `./manage.py migrate`
+
+6. Lanzar las pruebas existentes del sistema para comprobar que el sistema no presenta fallos antes de iniciar el arreglo de la incidencia: `./manage.py test voting`
+
+7. Aislar el error descrito en la incidencia. voting -> models -> desc = models.TextField(blank=True, null=True, max_length=20).
+
+8. Analizar las posibles soluciones descritas en la incidencia. Antonio lee la incidencia y ve que una de las posibles soluciones es modificar el atributo descripción.
+
+9. Solucionar la incidencia. voting -> models -> desc = models.TextField(blank=True, null=True, max_length=100). Lanzamos el servidor para ver el cambio. `./manage.py runserver`
+
+10. Relanzamos las pruebas para comprobar que la solución no ha creado ningún conflicto. `./manage.py test voting`
+
+11. Añadir los cambios
+> > 11.1. `git add .`
+
+12. Hacer commit de los cambios
+> > 12.2. `git commit`
+> > > 12.2.1 Se abrrirá la plantilla de commits, con el siguiente formato: (Incidencia #129)Arreglada incidencia al introducir descripciones grandes.
+Se ha añadido al atributo descripción una longitud máxima de 100 caracteres para solucionar la incidencia descrita
+
+13. Hacer push de la rama
+13.1 `git push`
+
+14. Comprobar que la rama pasa travis.
+14.1 Esperamos a que travis confirme que la rama ha pasado los tests
+
+15. Mergear con la rama principal.
+> > 15.1 `git checkout decide-part-zumeta-votaciones`
+> > 15.2 `git pull`
+> > 15.2 `git merge Incidencia/#129/Antonio`
+
+16. Pasar la tarea a Done. Antonio actualiza la issue a la columna Done.
 
 
 ### Conclusiones y trabajo futuro
