@@ -1,7 +1,6 @@
 ## Decide-Part-Zumeta-Censo
 
 * Grupo 1
-* ID de opera: **el número asignado al proyecto (el de la URL)**
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
@@ -16,7 +15,7 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
-* [sistema desplegado]
+* [sistema desplegado](https://decide-part-zumeta.herokuapp.com/)
 
 ## Resumen ejecutivo
 
@@ -53,8 +52,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 Nuestro equipo se ha integrado con dos equipos, aunque con uno de ellos no ha sido posible realizar ningún incremento funcionar conjunto ya que la parte de censo no afectaba a su parte y viceversa. El equipo con el que hemos podido realizar una integración ha sido el llamado decide-part-zumeta-votaciones, mientras que el equipo con el que se ha tratado de desarrollar una integración y no ha sido posible es decide-part-zumeta-postprocesado. Aún así, se ha realizado una integración con los dos equipos citados para desplegar el proyecto de forma conjunta. El repositorio de código ha sido compartido por los tres equipos aunque cada uno ha trabajado sobre su rama hasta que hemos juntado el trabajo.
 
-* [Decide-part-zumeta-votaciones](https://github.com/nombredeusuariodegithub): Funcionalidad para tener en cuenta la edad de un usuario a la hora de añadirlo al censo de una votación con límites de edad, y despliegue y desarrollo conjunto.
-* [Decide-part-zumeta-postprocesado](https://github.com/nombredeusuariodegithub): Despliegue y desarrollo conjunto
+* [Decide-part-zumeta-votaciones]: Funcionalidad para tener en cuenta la edad de un usuario a la hora de añadirlo al censo de una votación con límites de edad, y despliegue y desarrollo conjunto.
+* [Decide-part-zumeta-postprocesado]: Despliegue y desarrollo conjunto
 
 # Descripción del sistema
 El sistema está desarrollado sobre el proyecto Decide basado en "agora-voting" a partir del proyecto en GitHub https://github.com/wadobo/decide/.
