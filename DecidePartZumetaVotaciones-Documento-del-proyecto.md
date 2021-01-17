@@ -50,7 +50,7 @@ También posteriormente se implementó la custom_url y exporta la votacion. El p
 
 Finalmente, se decició expandir la funcionalidad de la clase Candidate al dotarla, primero, de una relación con la nueva clase "Party" donde se podían crear nuevos partidos políticos, y después, expandiendo la funcionalidad de estos mismos partidos al enlazarles otra nueva clase llamada Program donde se podían detallar los programas políticos de estos partidos y sus respectivas promesas electorales ("Planks", otra clase más)
 
-#### -Indicadores del proyecto
+#### **Indicadores del proyecto**
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
@@ -67,7 +67,7 @@ Finalmente, se decició expandir la funcionalidad de la clase Candidate al dotar
 * Issues: Contamos tanto las issues de implementación y documentación asignadas a cada miembro como la issues asignadas para las incidencias. 
 * Incremento: Se pondrá el número de incrementos realizado junto con su nombre, ya que más adelante habrá una pequeña descripción de cada uno.
 
-#### -Evidencias de commits y LoC
+#### **Evidencias de commits y LoC**
 Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste tiene en cuenta los espacios, imports, comentarios y otras líneas que no sean realmente "código útil". Lo mismo ocurre con los commits ya que tambien cuenta los mergeos entre ramas, que en nuestro equipo no lo hemos contado como commits. ![antcomit](https://user-images.githubusercontent.com/56026607/104818977-17bc8180-582b-11eb-8f90-c0afb6935b7e.PNG)
 ![pedrocomit](https://user-images.githubusercontent.com/56026607/104818980-18551800-582b-11eb-844d-9f6566d0ca28.PNG)
 
@@ -81,7 +81,7 @@ Como podemos aprecicar no concuerdan los datos sacados de Insights, ya que éste
 
 
  
-#### -Integración con otros equipos
+## **Integración con otros equipos**
 
 El equipo de votaciones ha realizado dos implementaciones en conjunto, una con el equipo de censo y otra con el equipo de post-proc. También hemos realizado varias implementaciones que si hubiésemos contado con el equipo de cabina de votaciones se pudiesen haber hecho en conjunto.
 
