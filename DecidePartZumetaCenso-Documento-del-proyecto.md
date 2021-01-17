@@ -18,6 +18,44 @@
 * [repositorio de código](https://github.com/moicalcob/decide-part-zumeta.git)
 * [sistema desplegado]
 
+## Resumen ejecutivo
+
+El proyecto llevado a cabo por el equipo de decide-part-zumeta-censo ha consistido en desarrollar una serie de mejoras al sistema Decide ofrecido por los profesores de la asignatura EGC. Nuestro equipo decidió antes de comenzar a implementar mejoras centrarse en la parte de censo, que es la encargada de relacionar a los usuarios inscritos en el sistema de votaciones con cada una de las votaciones del sistema. De esta forma, el censo podría entenderse como la autorización que hay que dar a un usuario para votar en una votación. Esto nos facilitaba realizar una integración con el equipo decide-part-zumeta-votaciones, ya que ellos se encargaban de desarrollar mejoras sobre la parte de votaciones.
+
+Tras identificar la parte del sistema que teníamos que mejorar, los distintos miembros del equipo nos dispusimos a analizar el código relacionado con esta parte, y a tratar de aprender cómo funciona Django, ya que no lo habíamos usado hasta ahora en ningún proyecto. Esta ha sido la parte más complicada del proyecto, ya que es una tecnología que nunca habíamos tocado, y que se fundamentada en un lenguaje de programación que apenas hemos podido ver a lo largo de la carrera.
+
+Tras mejoras nuestras habilidades con Python y Django, nos dispusimos a pensar nuevas funcionalidades para la parte de Censo. Este subsistema era bastante simple, y tampoco ha permitido al equipo desarrollar una gran cantidad de funcionalidades nuevas debido a su simple funcionamiento. Por esto, decidimos implementar un frontend que facilitase el manejo de los censos del sistema para poder tener trabajo suficiente como para desarrollar nuestros conocimientos en la asignatura. Esto nos obligaría a tocar Modelo, Controlador y Vista en Django de forma que pudiésemos exprimir al máximo la oportunidad de aprender a trabajar con este framework.
+
+Tras varios meses de trabajo, nuestro equipo ha sido capaz de implementar una interfaz gráfica amigable para manejar los diferentes censos almacenados en la base de datos, permitiendo agrupar y filtrar la información involucrada en este subsistema. Hemos desarrollado funcionalidades para importar y exportar el censo de diferentes votaciones, y se han añadido nuevos datos al modelo del censo. Con el fin de realizar una integración con el equipo decide-part-zumeta-votaciones, agregamos un nuevo modelo que permitiese almacenar los datos de un usuario. En concreto, nos interesaba registrar la edad del usuario para poder desarrollar junto a al equipo de votaciones una funcionalidad que permitiese restringir el censo de una votación por unas edades máximas y mínimas.
+
+Tras desarrollar los diferentes incrementos funcionales, testeamos cada una de las partes que el equipo implementó para asegurar el correcto funcionamiento del sistema a pesar de realizar integraciones con otros equipos. Travis CI nos ha ayudado a cerciorarnos de que cada implementación llevada a cabo cumplía con los tests existentes antes de realizar cualquier deploy de una nueva versión en Heroku.
+
+Además, nuestro equipo se ha hecho cargo de la gestión del repositorio de código compartido con los demás equipos. El despliegue y la configuración de testing y despliegue automático también ha sido parte del trabajo desarrollado por este equipo, implementando los sistemas de testing y despliegue demandados en la asignatura en su totalidad.
+
+### Indicadores del proyecto
+
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
+[Angulo Moruno, Fernando](https://github.com/ferangmor) | 65| XX | YY | ZZ | II | Descripción breve 
+[Calzado Cobo, Moisés](https://github.com/moicalcob) | 65 | XX | YY | ZZ | II | Descripción breve 
+[Casasola Calzadilla, María](https://github.com/marcascal2) | 65 | XX | YY | ZZ | II | Descripción breve 
+[Coleto Alcudia, Emilia](https://github.com/emicolalc) | 65 | XX | YY | ZZ | II | Descripción breve 
+[Márquez Trujillo, Antonio Germán](https://github.com/GermanMT) | 65 | XX | YY | ZZ | II | Descripción breve 
+**TOTAL** | 325 | tXX | tYY | tZZ | tII | Descripción breve 
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
+  * Commits: commits hechos por miembros del equipo.
+  * LoC (líneas de código): líneas producidas por el equipo.
+  * Test: test realizados por el equipo.
+  * Issues: issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto.
+
+### Integración con otros equipos
+Nuestro equipo se ha integrado con dos equipos, aunque con uno de ellos no ha sido posible realizar ningún incremento funcionar conjunto ya que la parte de censo no afectaba a su parte y viceversa. El equipo con el que hemos podido realizar una integración ha sido el llamado decide-part-zumeta-votaciones, mientras que el equipo con el que se ha tratado de desarrollar una integración y no ha sido posible es decide-part-zumeta-postprocesado. Aún así, se ha realizado una integración con los dos equipos citados para desplegar el proyecto de forma conjunta. El repositorio de código ha sido compartido por los tres equipos aunque cada uno ha trabajado sobre su rama hasta que hemos juntado el trabajo.
+
+* [Decide-part-zumeta-votaciones](https://github.com/nombredeusuariodegithub): Funcionalidad para tener en cuenta la edad de un usuario a la hora de añadirlo al censo de una votación con límites de edad, y despliegue y desarrollo conjunto.
+* [Decide-part-zumeta-postprocesado](https://github.com/nombredeusuariodegithub): Despliegue y desarrollo conjunto
+
 # Descripción del sistema
 El sistema está desarrollado sobre el proyecto Decide basado en "agora-voting" a partir del proyecto en GitHub https://github.com/wadobo/decide/.
 
