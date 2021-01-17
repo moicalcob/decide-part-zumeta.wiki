@@ -314,7 +314,6 @@ Las incidencias que se detecten en una rama "task" podrán ser resueltas sin cre
 | Padilla Molina, Pedro | [#82](https://github.com/moicalcob/decide-part-zumeta/issues/82) | Padilla Molina, Pedro | Error Votaciones Readonly voting no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
 | Padilla Molina, Pedro | [#81](https://github.com/moicalcob/decide-part-zumeta/issues/81) | Padilla Molina, Pedro | Error Votaciones Multiple votings no hace el tally correctamente  | Eliminando el tally del desplegable en "admin.py"  |
 | Padilla Molina, Pedro | [#140](https://github.com/moicalcob/decide-part-zumeta/issues/140) | Padilla Molina, Pedro | Error Votaciones coverage bajo  | Crear nuevos tests y comentar cierto código que no se usa  |
-| Rodríguez Vidosa, Luis  |X  | X  | X | X|
 
 ##  **Gestión del código fuente** 
 
