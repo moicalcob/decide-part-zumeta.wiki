@@ -50,6 +50,8 @@ También posteriormente se implementó la custom_url y exporta la votacion. El p
 
 Finalmente, se decició expandir la funcionalidad de la clase Candidate al dotarla, primero, de una relación con la nueva clase "Party" donde se podían crear nuevos partidos políticos, y después, expandiendo la funcionalidad de estos mismos partidos al enlazarles otra nueva clase llamada Program donde se podían detallar los programas políticos de estos partidos y sus respectivas promesas electorales ("Planks", otra clase más)
 
+#### -Indicadores del proyecto
+
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
 | Delgado Serrano, Jose |65 | 19  | 326  | 7 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser) ([6 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser+label%3Abug))  |1.End Date, 2.Question Option, 3.Question Prefer, 4.Candidates  |
