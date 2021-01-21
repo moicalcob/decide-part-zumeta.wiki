@@ -58,8 +58,8 @@ Finalmente, se decició expandir la funcionalidad de la clase Candidate al dotar
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |Incrementos|
 | ------------- | -----------|----------- | ----------- |----------- | ----------- |----------- |
-| Delgado Serrano, Jose |65 | 19  | 326  | 7 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser) ([6 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser+label%3Abug))  |1.End Date, 2.Question Ordering, 3.Question Prefer, 4.Candidates  |
-| Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [15](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3+label%3Abug+))  |1.Question Ordering, 2.Question Prefer, 3.Candidates|
+| Delgado Serrano, Jose |65 | 19  | 326  | 7 | [16](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser) ([6 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Ajosdelser+label%3Abug))  |1.End Date, 2.Question Ordering, 3.Question Prefer, 4.Candidates  |
+| Fernández Manzano, Antonio | 69  | 10  | 308  | 11 | [16](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aantferman3+label%3Abug+))  |1.Question Ordering, 2.Question Prefer, 3.Candidates|
 |  González Díaz, Alejandro | 48  |8 | 128 | 7 | [5](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1) ([1 Incidencia](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Aalegondia1++label%3Abug+)) |1.Party, 2.Program y Planks  |
 |   Hu, Chao  | 58  |17 | 195  | 9  | [12](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99) ([5 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3Achaohu99+label%3Abug+))  |1.Start Date, 2.Age Range  |
 | Padilla Molina, Pedro | 58 | 13 | 300  | 12  |[10](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+) ([3 Incidencias](https://github.com/moicalcob/decide-part-zumeta/issues?q=is%3Aissue+assignee%3APpadilla99+label%3Abug+)) |1.Readonly Voting, 2.Multiple Voting  |
@@ -167,6 +167,8 @@ En todo caso, estos son los incrementos mencionados:
 * **Creación de la clase "Party" (Realizado por alejandro en la Task 013)**. Clase creada para poder añadir partidos políticos no prefirados a los Candidatos, de forma que puedan elegirse más de los que ya aparecían en su lista prefijada.
 
 * **Creacion de las clases Program y Plank (Realizado por alejandro en la Task 014)**. Estas clases son creadas para trabajar, respectivamente, con programas políticos y sus respectivas promesas electorales como elementos que se relacionan con la clase Party.
+
+* **Lugar de la votación con un desplegable con las comunidades autónomas de españa (Realizado por Jose y Antonio en la Task 015)**. Creacion de un nuevo atributo de las votaciones, siendo este un desplegable con las comunidades autónomas de españa, para una futura implementacion con el grupo de censo.
 
 ## Visión global del proceso de desarrollo
 
